@@ -1,0 +1,110 @@
+{
+  "repoListReleases": [
+    "all",
+    ["test owner", "example", {"page": 2, "limit": 10, "draft": false}],
+    "GET",
+    "/git/api/v1/repos/test%20owner/example/releases?page=2&limit=10&draft=false",
+    null,
+    200,
+    [{"id": 17, "name": "fixture", "tag_name": "fixture"}]
+  ],
+  "repoGetRelease": [
+    "show",
+    ["test owner", "example", 17],
+    "GET",
+    "/git/api/v1/repos/test%20owner/example/releases/17",
+    null,
+    200,
+    {"id": 17, "name": "fixture", "tag_name": "fixture"}
+  ],
+  "repoGetLatestRelease": [
+    "latest",
+    ["test owner", "example"],
+    "GET",
+    "/git/api/v1/repos/test%20owner/example/releases/latest",
+    null,
+    200,
+    {"id": 17, "name": "fixture", "tag_name": "fixture"}
+  ],
+  "repoGetReleaseByTag": [
+    "byTag",
+    ["test owner", "example", "release/v1"],
+    "GET",
+    "/git/api/v1/repos/test%20owner/example/releases/tags/release%2Fv1",
+    null,
+    200,
+    {"id": 17, "name": "fixture", "tag_name": "fixture"}
+  ],
+  "repoListReleaseAttachments": [
+    "assets",
+    ["test owner", "example", 17],
+    "GET",
+    "/git/api/v1/repos/test%20owner/example/releases/17/assets",
+    null,
+    200,
+    [{"id": 17, "name": "fixture", "size": 17}]
+  ],
+  "repoGetReleaseAttachment": [
+    "asset",
+    ["test owner", "example", 17, 17],
+    "GET",
+    "/git/api/v1/repos/test%20owner/example/releases/17/assets/17",
+    null,
+    200,
+    {"id": 17, "name": "fixture", "size": 17}
+  ],
+  "repoCreateRelease": [
+    "create",
+    ["test owner", "example", {"tag_name": "fixture", "name": "fixture"}],
+    "POST",
+    "/git/api/v1/repos/test%20owner/example/releases",
+    {"tag_name": "fixture", "name": "fixture"},
+    201,
+    {"id": 17, "name": "fixture", "tag_name": "fixture"}
+  ],
+  "repoEditRelease": [
+    "update",
+    ["test owner", "example", 17, {"name": "fixture", "tag_name": "fixture"}],
+    "PATCH",
+    "/git/api/v1/repos/test%20owner/example/releases/17",
+    {"name": "fixture", "tag_name": "fixture"},
+    200,
+    {"id": 17, "name": "fixture", "tag_name": "fixture"}
+  ],
+  "repoDeleteRelease": [
+    "delete",
+    ["test owner", "example", 17],
+    "DELETE",
+    "/git/api/v1/repos/test%20owner/example/releases/17",
+    null,
+    204,
+    null
+  ],
+  "repoDeleteReleaseByTag": [
+    "deleteByTag",
+    ["test owner", "example", "release/v1"],
+    "DELETE",
+    "/git/api/v1/repos/test%20owner/example/releases/tags/release%2Fv1",
+    null,
+    204,
+    null
+  ],
+  "repoEditReleaseAttachment": [
+    "updateAsset",
+    ["test owner", "example", 17, 17, {"name": "fixture"}],
+    "PATCH",
+    "/git/api/v1/repos/test%20owner/example/releases/17/assets/17",
+    {"name": "fixture"},
+    201,
+    {"id": 17, "name": "fixture", "size": 17}
+  ],
+  "repoDeleteReleaseAttachment": [
+    "deleteAsset",
+    ["test owner", "example", 17, 17],
+    "DELETE",
+    "/git/api/v1/repos/test%20owner/example/releases/17/assets/17",
+    null,
+    204,
+    null
+  ]
+}

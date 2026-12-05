@@ -1,0 +1,102 @@
+{
+  "issueListIssueAttachments": [
+    "issueAttachments",
+    "forIssue",
+    ["example-owner", "example", 17],
+    "GET",
+    "/git/api/v1/repos/example-owner/example/issues/17/assets",
+    null,
+    200,
+    [{"id": 17, "name": "fixture"}]
+  ],
+  "issueGetIssueAttachment": [
+    "issueAttachments",
+    "show",
+    ["example-owner", "example", 17, 17],
+    "GET",
+    "/git/api/v1/repos/example-owner/example/issues/17/assets/17",
+    null,
+    200,
+    {"id": 17, "name": "fixture"}
+  ],
+  "issueListIssueCommentAttachments": [
+    "issueAttachments",
+    "forComment",
+    ["example-owner", "example", 17],
+    "GET",
+    "/git/api/v1/repos/example-owner/example/issues/comments/17/assets",
+    null,
+    200,
+    [{"id": 17, "name": "fixture"}]
+  ],
+  "issueGetIssueCommentAttachment": [
+    "issueAttachments",
+    "showForComment",
+    ["example-owner", "example", 17, 17],
+    "GET",
+    "/git/api/v1/repos/example-owner/example/issues/comments/17/assets/17",
+    null,
+    200,
+    {"id": 17, "name": "fixture"}
+  ],
+  "issueCreateIssueAttachment": [
+    "issueAttachments",
+    "upload",
+    ["example-owner", "example", 17, "test asset.bin"],
+    "POST",
+    "/git/api/v1/repos/example-owner/example/issues/17/assets?name=test%20asset.bin",
+    null,
+    201,
+    {"id": 17, "name": "fixture"}
+  ],
+  "issueCreateIssueCommentAttachment": [
+    "issueAttachments",
+    "uploadForComment",
+    ["example-owner", "example", 17, "test asset.bin"],
+    "POST",
+    "/git/api/v1/repos/example-owner/example/issues/comments/17/assets?name=test%20asset.bin",
+    null,
+    201,
+    {"id": 17, "name": "fixture"}
+  ],
+  "issueEditIssueAttachment": [
+    "issueAttachments",
+    "update",
+    ["example-owner", "example", 17, 17, {"name": "fixture"}],
+    "PATCH",
+    "/git/api/v1/repos/example-owner/example/issues/17/assets/17",
+    {"name": "fixture"},
+    201,
+    {"id": 17, "name": "fixture"}
+  ],
+  "issueEditIssueCommentAttachment": [
+    "issueAttachments",
+    "updateForComment",
+    ["example-owner", "example", 17, 17, {"name": "fixture"}],
+    "PATCH",
+    "/git/api/v1/repos/example-owner/example/issues/comments/17/assets/17",
+    {"name": "fixture"},
+    201,
+    {"id": 17, "name": "fixture"}
+  ],
+  "issueDeleteIssueAttachment": [
+    "issueAttachments",
+    "delete",
+    ["example-owner", "example", 17, 17],
+    "DELETE",
+    "/git/api/v1/repos/example-owner/example/issues/17/assets/17",
+    null,
+    204,
+    null
+  ],
+  "issueDeleteIssueCommentAttachment": [
+    "issueAttachments",
+    "deleteForComment",
+    ["example-owner", "example", 17, 17],
+    "DELETE",
+    "/git/api/v1/repos/example-owner/example/issues/comments/17/assets/17",
+    null,
+    204,
+    null
+  ]
+}

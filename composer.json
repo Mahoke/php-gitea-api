@@ -1,0 +1,65 @@
+{
+    "name": "mahoke/php-gitea-api",
+    "description": "A standalone Gitea REST API client for PHP",
+    "keywords": [
+        "gitea",
+        "api"
+    ],
+    "license": "MIT",
+    "authors": [
+        {
+            "name": "Mahoke",
+            "homepage": "https://github.com/Mahoke",
+            "role": "Maintainer"
+        }
+    ],
+    "require": {
+        "php": "^8.3",
+        "ext-json": "*",
+        "guzzlehttp/psr7": "^2.7",
+        "php-http/cache-plugin": "^2.0.1",
+        "php-http/client-common": "^2.7.2",
+        "php-http/discovery": "^1.20",
+        "php-http/httplug": "^2.4.1",
+        "php-http/multipart-stream-builder": "^1.4.2",
+        "psr/cache": "^2.0 || ^3.0",
+        "psr/http-client-implementation": "^1.0",
+        "psr/http-factory-implementation": "^1.0",
+        "psr/http-message": "^1.1 || ^2.0"
+    },
+    "require-dev": {
+        "friendsofphp/php-cs-fixer": "^3.95.33",
+        "guzzlehttp/guzzle": "^7.9.2",
+        "phpunit/phpunit": "^12.5",
+        "phpstan/phpdoc-parser": "^2.3",
+        "phpstan/phpstan": "^2.2",
+        "symfony/http-client": "^6.4 || ^7.0 || ^8.0"
+    },
+    "autoload": {
+        "psr-4": {
+            "Gitea\\": "src/"
+        }
+    },
+    "autoload-dev": {
+        "psr-4": {
+            "Gitea\\Tests\\": "tests/"
+        }
+    },
+    "config": {
+        "preferred-install": "dist",
+        "allow-plugins": {
+            "php-http/discovery": true
+        }
+    },
+    "scripts": {
+        "test": "phpunit",
+        "quality": "@php vendor/bin/php-cs-fixer check --diff",
+        "fix": "@php vendor/bin/php-cs-fixer fix",
+        "analyse": "phpstan analyse --no-progress",
+        "check": [
+            "@test",
+            "@quality",
+            "@analyse"
+        ]
+    }
+}

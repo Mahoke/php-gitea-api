@@ -1,0 +1,162 @@
+{
+  "orgListTeams": [
+    "teams",
+    "forOrganization",
+    ["fixture", {"page": 2, "limit": 10}],
+    "GET",
+    "/git/api/v1/orgs/fixture/teams?page=2&limit=10",
+    null,
+    200,
+    [{"id": 17, "name": "fixture"}]
+  ],
+  "teamSearch": [
+    "teams",
+    "search",
+    ["fixture", {"page": 2, "limit": 10, "q": "fixture search", "include_desc": false}],
+    "GET",
+    "/git/api/v1/orgs/fixture/teams/search?page=2&limit=10&q=fixture%20search&include_desc=false",
+    null,
+    200,
+    {"data": [{"id": 17, "name": "fixture"}], "ok": true}
+  ],
+  "userListTeams": [
+    "teams",
+    "forCurrentUser",
+    [{"page": 2, "limit": 10}],
+    "GET",
+    "/git/api/v1/user/teams?page=2&limit=10",
+    null,
+    200,
+    [{"id": 17, "name": "fixture"}]
+  ],
+  "orgGetTeam": [
+    "teams",
+    "show",
+    [17],
+    "GET",
+    "/git/api/v1/teams/17",
+    null,
+    200,
+    {"id": 17, "name": "fixture"}
+  ],
+  "orgCreateTeam": [
+    "teams",
+    "create",
+    ["fixture", {"name": "fixture"}],
+    "POST",
+    "/git/api/v1/orgs/fixture/teams",
+    {"name": "fixture"},
+    201,
+    {"id": 17, "name": "fixture"}
+  ],
+  "orgEditTeam": [
+    "teams",
+    "update",
+    [17, {"name": "fixture"}],
+    "PATCH",
+    "/git/api/v1/teams/17",
+    {"name": "fixture"},
+    200,
+    {"id": 17, "name": "fixture"}
+  ],
+  "orgDeleteTeam": [
+    "teams",
+    "delete",
+    [17],
+    "DELETE",
+    "/git/api/v1/teams/17",
+    null,
+    204,
+    null
+  ],
+  "orgListTeamActivityFeeds": [
+    "teams",
+    "activity",
+    [17, {"page": 2, "limit": 10}],
+    "GET",
+    "/git/api/v1/teams/17/activities/feeds?page=2&limit=10",
+    null,
+    200,
+    [{"id": 17, "content": "fixture"}]
+  ],
+  "orgListTeamMembers": [
+    "teams",
+    "members",
+    [17, {"page": 2, "limit": 10}],
+    "GET",
+    "/git/api/v1/teams/17/members?page=2&limit=10",
+    null,
+    200,
+    [{"id": 17, "login": "fixture", "full_name": "fixture"}]
+  ],
+  "orgListTeamMember": [
+    "teams",
+    "member",
+    [17, "fixture"],
+    "GET",
+    "/git/api/v1/teams/17/members/fixture",
+    null,
+    200,
+    {"id": 17, "login": "fixture", "full_name": "fixture"}
+  ],
+  "orgAddTeamMember": [
+    "teams",
+    "addMember",
+    [17, "fixture"],
+    "PUT",
+    "/git/api/v1/teams/17/members/fixture",
+    null,
+    204,
+    null
+  ],
+  "orgRemoveTeamMember": [
+    "teams",
+    "removeMember",
+    [17, "fixture"],
+    "DELETE",
+    "/git/api/v1/teams/17/members/fixture",
+    null,
+    204,
+    null
+  ],
+  "orgListTeamRepos": [
+    "teams",
+    "repositories",
+    [17, {"page": 2, "limit": 10}],
+    "GET",
+    "/git/api/v1/teams/17/repos?page=2&limit=10",
+    null,
+    200,
+    [{"id": 17, "name": "fixture", "full_name": "fixture", "owner": {"id": 17, "login": "fixture", "full_name": "fixture"}}]
+  ],
+  "orgListTeamRepo": [
+    "teams",
+    "repository",
+    [17, "fixture", "fixture"],
+    "GET",
+    "/git/api/v1/teams/17/repos/fixture/fixture",
+    null,
+    200,
+    {"id": 17, "name": "fixture", "full_name": "fixture", "owner": {"id": 17, "login": "fixture", "full_name": "fixture"}}
+  ],
+  "orgAddTeamRepository": [
+    "teams",
+    "addRepository",
+    [17, "fixture", "fixture"],
+    "PUT",
+    "/git/api/v1/teams/17/repos/fixture/fixture",
+    null,
+    204,
+    null
+  ],
+  "orgRemoveTeamRepository": [
+    "teams",
+    "removeRepository",
+    [17, "fixture", "fixture"],
+    "DELETE",
+    "/git/api/v1/teams/17/repos/fixture/fixture",
+    null,
+    204,
+    null
+  ]
+}

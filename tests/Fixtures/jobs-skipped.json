@@ -1,0 +1,21 @@
+{
+  "total_count": 2,
+  "jobs": [
+    {
+      "id": 100,
+      "name": "test",
+      "run_id": 42,
+      "run_attempt": 2,
+      "status": "completed",
+      "conclusion": "failure"
+    },
+    {
+      "id": 101,
+      "name": "deploy-production",
+      "run_id": 42,
+      "run_attempt": 2,
+      "status": "completed",
+      "conclusion": "skipped"
+    }
+  ]
+}

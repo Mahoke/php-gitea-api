@@ -1,0 +1,122 @@
+{
+  "getVersion": [
+    "miscellaneous",
+    "version",
+    [],
+    "GET",
+    "/git/api/v1/version",
+    null,
+    200,
+    {"version": "28.4.0"}
+  ],
+  "listGitignoresTemplates": [
+    "miscellaneous",
+    "gitignoreTemplates",
+    [],
+    "GET",
+    "/git/api/v1/gitignore/templates",
+    null,
+    200,
+    ["Ada", "Python"]
+  ],
+  "getGitignoreTemplateInfo": [
+    "miscellaneous",
+    "gitignoreTemplate",
+    ["example package"],
+    "GET",
+    "/git/api/v1/gitignore/templates/example%20package",
+    null,
+    200,
+    {"name": "example package", "source": "*.tmp\n"}
+  ],
+  "listLabelTemplates": [
+    "miscellaneous",
+    "labelTemplates",
+    [],
+    "GET",
+    "/git/api/v1/label/templates",
+    null,
+    200,
+    ["Advanced", "Default"]
+  ],
+  "getLabelTemplateInfo": [
+    "miscellaneous",
+    "labelTemplate",
+    ["example package"],
+    "GET",
+    "/git/api/v1/label/templates/example%20package",
+    null,
+    200,
+    [{"name": "bug", "color": "#ee0701", "description": "Unexpected behavior"}]
+  ],
+  "listLicenseTemplates": [
+    "miscellaneous",
+    "licenseTemplates",
+    [],
+    "GET",
+    "/git/api/v1/licenses",
+    null,
+    200,
+    [{"key": "MIT", "name": "MIT", "url": "https://gitea.example/git/api/v1/licenses/MIT"}]
+  ],
+  "getLicenseTemplateInfo": [
+    "miscellaneous",
+    "licenseTemplate",
+    ["example package"],
+    "GET",
+    "/git/api/v1/licenses/example%20package",
+    null,
+    200,
+    {"name": "fixture", "body": "fixture"}
+  ],
+  "renderMarkdown": [
+    "miscellaneous",
+    "markdown",
+    [{"Text": "# Fixture", "Mode": "markdown"}],
+    "POST",
+    "/git/api/v1/markdown",
+    {"Text": "# Fixture", "Mode": "markdown"},
+    200,
+    "<h1>Fixture</h1>"
+  ],
+  "renderMarkdownRaw": [
+    "miscellaneous",
+    "rawMarkdown",
+    ["# Fixture\n"],
+    "POST",
+    "/git/api/v1/markdown/raw",
+    "# Fixture\n",
+    200,
+    "<h1>Fixture</h1>"
+  ],
+  "renderMarkup": [
+    "miscellaneous",
+    "markup",
+    [{"Text": "# Fixture", "Mode": "file", "FilePath": "README.md"}],
+    "POST",
+    "/git/api/v1/markup",
+    {"Text": "# Fixture", "Mode": "file", "FilePath": "README.md"},
+    200,
+    "<h1>Fixture</h1>"
+  ],
+  "getSigningKey": [
+    "miscellaneous",
+    "signingGpgKey",
+    [],
+    "GET",
+    "/git/api/v1/signing-key.gpg",
+    null,
+    200,
+    "-----BEGIN PGP PUBLIC KEY BLOCK-----\nfixture\n-----END PGP PUBLIC KEY BLOCK-----\n"
+  ],
+  "getSigningKeySSH": [
+    "miscellaneous",
+    "signingSshKey",
+    [],
+    "GET",
+    "/git/api/v1/signing-key.pub",
+    null,
+    200,
+    "ssh-ed25519 fixture"
+  ]
+}

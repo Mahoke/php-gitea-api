@@ -1,0 +1,182 @@
+{
+  "userGetCurrent": [
+    "users",
+    "current",
+    [],
+    "GET",
+    "/git/api/v1/user",
+    null,
+    200,
+    {"id": 17, "login": "fixture", "full_name": "fixture"}
+  ],
+  "userSearch": [
+    "users",
+    "search",
+    [{"page": 2, "limit": 10, "q": "fixture search"}],
+    "GET",
+    "/git/api/v1/users/search?page=2&limit=10&q=fixture%20search",
+    null,
+    200,
+    {"data": [{"id": 17, "login": "fixture", "full_name": "fixture"}], "ok": true}
+  ],
+  "userGet": [
+    "users",
+    "show",
+    ["fixture"],
+    "GET",
+    "/git/api/v1/users/fixture",
+    null,
+    200,
+    {"id": 17, "login": "fixture", "full_name": "fixture"}
+  ],
+  "userGetHeatmapData": [
+    "users",
+    "heatmap",
+    ["fixture"],
+    "GET",
+    "/git/api/v1/users/fixture/heatmap",
+    null,
+    200,
+    [{"contributions": 17, "timestamp": 17}]
+  ],
+  "userListActivityFeeds": [
+    "users",
+    "activity",
+    ["fixture", {"page": 2, "limit": 10}],
+    "GET",
+    "/git/api/v1/users/fixture/activities/feeds?page=2&limit=10",
+    null,
+    200,
+    [{"id": 17, "content": "fixture"}]
+  ],
+  "userUpdateAvatar": [
+    "users",
+    "updateAvatar",
+    [{"image": "fixture"}],
+    "POST",
+    "/git/api/v1/user/avatar",
+    {"image": "fixture"},
+    204,
+    null
+  ],
+  "userDeleteAvatar": [
+    "users",
+    "deleteAvatar",
+    [],
+    "DELETE",
+    "/git/api/v1/user/avatar",
+    null,
+    204,
+    null
+  ],
+  "userListEmails": [
+    "users",
+    "emails",
+    [],
+    "GET",
+    "/git/api/v1/user/emails",
+    null,
+    200,
+    [{"username": "fixture"}]
+  ],
+  "userAddEmail": [
+    "users",
+    "addEmails",
+    [{"emails": ["fixture"]}],
+    "POST",
+    "/git/api/v1/user/emails",
+    {"emails": ["fixture"]},
+    201,
+    [{"username": "fixture"}]
+  ],
+  "userDeleteEmail": [
+    "users",
+    "deleteEmails",
+    [{"emails": ["fixture"]}],
+    "DELETE",
+    "/git/api/v1/user/emails",
+    {"emails": ["fixture"]},
+    204,
+    null
+  ],
+  "getUserSettings": [
+    "users",
+    "settings",
+    [],
+    "GET",
+    "/git/api/v1/user/settings",
+    null,
+    200,
+    {"full_name": "fixture"}
+  ],
+  "updateUserSettings": [
+    "users",
+    "updateSettings",
+    [{"full_name": "fixture"}],
+    "PATCH",
+    "/git/api/v1/user/settings",
+    {"full_name": "fixture"},
+    200,
+    {"full_name": "fixture"}
+  ],
+  "userListRepos": [
+    "users",
+    "repositories",
+    ["fixture", {"page": 2, "limit": 10}],
+    "GET",
+    "/git/api/v1/users/fixture/repos?page=2&limit=10",
+    null,
+    200,
+    [{"id": 17, "name": "fixture", "full_name": "fixture", "owner": {"id": 17, "login": "fixture", "full_name": "fixture"}}]
+  ],
+  "userListBlocks": [
+    "users",
+    "blocks",
+    [{"page": 2, "limit": 10}],
+    "GET",
+    "/git/api/v1/user/blocks?page=2&limit=10",
+    null,
+    200,
+    [{"id": 17, "login": "fixture", "full_name": "fixture"}]
+  ],
+  "userCheckUserBlock": [
+    "users",
+    "checkBlock",
+    ["fixture"],
+    "GET",
+    "/git/api/v1/user/blocks/fixture",
+    null,
+    204,
+    null
+  ],
+  "userBlockUser": [
+    "users",
+    "block",
+    ["fixture", {}],
+    "PUT",
+    "/git/api/v1/user/blocks/fixture",
+    null,
+    204,
+    null
+  ],
+  "userUnblockUser": [
+    "users",
+    "unblock",
+    ["fixture"],
+    "DELETE",
+    "/git/api/v1/user/blocks/fixture",
+    null,
+    204,
+    null
+  ],
+  "userGetStopWatches": [
+    "users",
+    "stopwatches",
+    [{"page": 2, "limit": 10}],
+    "GET",
+    "/git/api/v1/user/stopwatches?page=2&limit=10",
+    null,
+    200,
+    [{"created": "2026-02-01T10:00:00Z", "duration": "fixture"}]
+  ]
+}

@@ -1,0 +1,252 @@
+{
+  "adminCronList": [
+    "admin",
+    "cronTasks",
+    [{"page": 2, "limit": 10}],
+    "GET",
+    "/git/api/v1/admin/cron?page=2&limit=10",
+    null,
+    200,
+    [{"name": "fixture"}]
+  ],
+  "adminCronRun": [
+    "admin",
+    "runCronTask",
+    ["fixture"],
+    "POST",
+    "/git/api/v1/admin/cron/fixture",
+    null,
+    204,
+    null
+  ],
+  "adminGetAllEmails": [
+    "admin",
+    "emails",
+    [{"page": 2, "limit": 10}],
+    "GET",
+    "/git/api/v1/admin/emails?page=2&limit=10",
+    null,
+    200,
+    [{"username": "fixture"}]
+  ],
+  "adminSearchEmails": [
+    "admin",
+    "searchEmails",
+    [{"page": 2, "limit": 10, "q": "fixture search"}],
+    "GET",
+    "/git/api/v1/admin/emails/search?page=2&limit=10&q=fixture%20search",
+    null,
+    200,
+    [{"username": "fixture"}]
+  ],
+  "adminListHooks": [
+    "admin",
+    "hooks",
+    [{"page": 2, "limit": 10}],
+    "GET",
+    "/git/api/v1/admin/hooks?page=2&limit=10",
+    null,
+    200,
+    [{"id": 17, "name": "fixture"}]
+  ],
+  "adminGetHook": [
+    "admin",
+    "hook",
+    [17],
+    "GET",
+    "/git/api/v1/admin/hooks/17",
+    null,
+    200,
+    {"id": 17, "name": "fixture"}
+  ],
+  "adminCreateHook": [
+    "admin",
+    "createHook",
+    [{"type": "dingtalk", "config": {}, "name": "fixture"}],
+    "POST",
+    "/git/api/v1/admin/hooks",
+    {"type": "dingtalk", "config": {}, "name": "fixture"},
+    201,
+    {"id": 17, "name": "fixture"}
+  ],
+  "adminEditHook": [
+    "admin",
+    "updateHook",
+    [17, {"name": "fixture"}],
+    "PATCH",
+    "/git/api/v1/admin/hooks/17",
+    {"name": "fixture"},
+    200,
+    {"id": 17, "name": "fixture"}
+  ],
+  "adminDeleteHook": [
+    "admin",
+    "deleteHook",
+    [17],
+    "DELETE",
+    "/git/api/v1/admin/hooks/17",
+    null,
+    204,
+    null
+  ],
+  "adminGetAllOrgs": [
+    "admin",
+    "organizations",
+    [{"page": 2, "limit": 10}],
+    "GET",
+    "/git/api/v1/admin/orgs?page=2&limit=10",
+    null,
+    200,
+    [{"id": 17, "name": "fixture", "username": "fixture", "full_name": "fixture"}]
+  ],
+  "adminUnadoptedList": [
+    "admin",
+    "unadoptedRepositories",
+    [{"page": 2, "limit": 10, "query": "owner/repo"}],
+    "GET",
+    "/git/api/v1/admin/unadopted?page=2&limit=10&query=owner%2Frepo",
+    null,
+    200,
+    ["fixture"]
+  ],
+  "adminAdoptRepository": [
+    "admin",
+    "adoptRepository",
+    ["fixture", "fixture"],
+    "POST",
+    "/git/api/v1/admin/unadopted/fixture/fixture",
+    null,
+    204,
+    null
+  ],
+  "adminDeleteUnadoptedRepository": [
+    "admin",
+    "deleteUnadoptedRepository",
+    ["fixture", "fixture"],
+    "DELETE",
+    "/git/api/v1/admin/unadopted/fixture/fixture",
+    null,
+    204,
+    null
+  ],
+  "adminSearchUsers": [
+    "admin",
+    "users",
+    [{"page": 2, "limit": 10, "q": "fixture search", "sort": "name"}],
+    "GET",
+    "/git/api/v1/admin/users?page=2&limit=10&q=fixture%20search&sort=name",
+    null,
+    200,
+    [{"id": 17, "login": "fixture", "full_name": "fixture"}]
+  ],
+  "adminCreateUser": [
+    "admin",
+    "createUser",
+    [{"username": "fixture", "email": "fixture", "full_name": "fixture"}],
+    "POST",
+    "/git/api/v1/admin/users",
+    {"username": "fixture", "email": "fixture", "full_name": "fixture"},
+    201,
+    {"id": 17, "login": "fixture", "full_name": "fixture"}
+  ],
+  "adminEditUser": [
+    "admin",
+    "updateUser",
+    ["fixture", {"source_id": 17, "full_name": "fixture"}],
+    "PATCH",
+    "/git/api/v1/admin/users/fixture",
+    {"source_id": 17, "full_name": "fixture"},
+    200,
+    {"id": 17, "login": "fixture", "full_name": "fixture"}
+  ],
+  "adminRenameUser": [
+    "admin",
+    "renameUser",
+    ["fixture", {"new_username": "fixture"}],
+    "POST",
+    "/git/api/v1/admin/users/fixture/rename",
+    {"new_username": "fixture"},
+    204,
+    null
+  ],
+  "adminDeleteUser": [
+    "admin",
+    "deleteUser",
+    ["fixture", {"purge": false}],
+    "DELETE",
+    "/git/api/v1/admin/users/fixture?purge=false",
+    null,
+    204,
+    null
+  ],
+  "adminListUserBadges": [
+    "admin",
+    "userBadges",
+    ["fixture"],
+    "GET",
+    "/git/api/v1/admin/users/fixture/badges",
+    null,
+    200,
+    [{"id": 17}]
+  ],
+  "adminAddUserBadges": [
+    "admin",
+    "addUserBadges",
+    ["fixture", {"badge_slugs": ["fixture"]}],
+    "POST",
+    "/git/api/v1/admin/users/fixture/badges",
+    {"badge_slugs": ["fixture"]},
+    204,
+    null
+  ],
+  "adminDeleteUserBadges": [
+    "admin",
+    "deleteUserBadges",
+    ["fixture", {"badge_slugs": ["fixture"]}],
+    "DELETE",
+    "/git/api/v1/admin/users/fixture/badges",
+    {"badge_slugs": ["fixture"]},
+    204,
+    null
+  ],
+  "adminCreatePublicKey": [
+    "admin",
+    "addUserSshKey",
+    ["fixture", {"title": "fixture", "key": "fixture"}],
+    "POST",
+    "/git/api/v1/admin/users/fixture/keys",
+    {"title": "fixture", "key": "fixture"},
+    201,
+    {"id": 17, "title": "fixture"}
+  ],
+  "adminDeleteUserPublicKey": [
+    "admin",
+    "deleteUserSshKey",
+    ["fixture", 17],
+    "DELETE",
+    "/git/api/v1/admin/users/fixture/keys/17",
+    null,
+    204,
+    null
+  ],
+  "adminCreateOrg": [
+    "admin",
+    "createOrganizationForUser",
+    ["fixture", {"username": "fixture", "full_name": "fixture"}],
+    "POST",
+    "/git/api/v1/admin/users/fixture/orgs",
+    {"username": "fixture", "full_name": "fixture"},
+    201,
+    {"id": 17, "name": "fixture", "username": "fixture", "full_name": "fixture"}
+  ],
+  "adminCreateRepo": [
+    "admin",
+    "createRepositoryForUser",
+    ["fixture", {"name": "fixture"}],
+    "POST",
+    "/git/api/v1/admin/users/fixture/repos",
+    {"name": "fixture"},
+    201,
+    {"id": 17, "name": "fixture", "full_name": "fixture", "owner": {"id": 17, "login": "fixture", "full_name": "fixture"}}
+  ]
+}

@@ -1,0 +1,492 @@
+{
+  "userCurrentListProjects": [
+    "projects",
+    "all",
+    [{"page": 2, "limit": 10, "state": "all"}],
+    "GET",
+    "/git/api/v1/user/projects?page=2&limit=10&state=all",
+    null,
+    200,
+    [{"id": 17, "title": "fixture", "state": "open"}]
+  ],
+  "repoListProjects": [
+    "projects-repo",
+    "all",
+    ["example-owner", "example", {"page": 2, "limit": 10, "state": "all"}],
+    "GET",
+    "/git/api/v1/repos/example-owner/example/projects?page=2&limit=10&state=all",
+    null,
+    200,
+    [{"id": 17, "title": "fixture", "state": "open"}]
+  ],
+  "orgListProjects": [
+    "projects-org",
+    "all",
+    ["example-org", {"page": 2, "limit": 10, "state": "all"}],
+    "GET",
+    "/git/api/v1/orgs/example-org/projects?page=2&limit=10&state=all",
+    null,
+    200,
+    [{"id": 17, "title": "fixture", "state": "open"}]
+  ],
+  "userCurrentGetProject": [
+    "projects",
+    "show",
+    [17],
+    "GET",
+    "/git/api/v1/user/projects/17",
+    null,
+    200,
+    {"id": 17, "title": "fixture", "state": "open"}
+  ],
+  "repoGetProject": [
+    "projects-repo",
+    "show",
+    ["example-owner", "example", 17],
+    "GET",
+    "/git/api/v1/repos/example-owner/example/projects/17",
+    null,
+    200,
+    {"id": 17, "title": "fixture", "state": "open"}
+  ],
+  "orgGetProject": [
+    "projects-org",
+    "show",
+    ["example-org", 17],
+    "GET",
+    "/git/api/v1/orgs/example-org/projects/17",
+    null,
+    200,
+    {"id": 17, "title": "fixture", "state": "open"}
+  ],
+  "userCurrentListProjectColumns": [
+    "projects",
+    "columns",
+    [17, {"page": 2, "limit": 10}],
+    "GET",
+    "/git/api/v1/user/projects/17/columns?page=2&limit=10",
+    null,
+    200,
+    [{"id": 17, "title": "fixture"}]
+  ],
+  "repoListProjectColumns": [
+    "projects-repo",
+    "columns",
+    ["example-owner", "example", 17, {"page": 2, "limit": 10}],
+    "GET",
+    "/git/api/v1/repos/example-owner/example/projects/17/columns?page=2&limit=10",
+    null,
+    200,
+    [{"id": 17, "title": "fixture"}]
+  ],
+  "orgListProjectColumns": [
+    "projects-org",
+    "columns",
+    ["example-org", 17, {"page": 2, "limit": 10}],
+    "GET",
+    "/git/api/v1/orgs/example-org/projects/17/columns?page=2&limit=10",
+    null,
+    200,
+    [{"id": 17, "title": "fixture"}]
+  ],
+  "userCurrentGetProjectColumn": [
+    "projects",
+    "column",
+    [17, 17],
+    "GET",
+    "/git/api/v1/user/projects/17/columns/17",
+    null,
+    200,
+    {"id": 17, "title": "fixture"}
+  ],
+  "repoGetProjectColumn": [
+    "projects-repo",
+    "column",
+    ["example-owner", "example", 17, 17],
+    "GET",
+    "/git/api/v1/repos/example-owner/example/projects/17/columns/17",
+    null,
+    200,
+    {"id": 17, "title": "fixture"}
+  ],
+  "orgGetProjectColumn": [
+    "projects-org",
+    "column",
+    ["example-org", 17, 17],
+    "GET",
+    "/git/api/v1/orgs/example-org/projects/17/columns/17",
+    null,
+    200,
+    {"id": 17, "title": "fixture"}
+  ],
+  "userCurrentListProjectColumnIssues": [
+    "projects",
+    "columnIssues",
+    [17, 17, {"page": 2, "limit": 10}],
+    "GET",
+    "/git/api/v1/user/projects/17/columns/17/issues?page=2&limit=10",
+    null,
+    200,
+    [{"id": 17, "number": 17, "title": "fixture", "body": "fixture", "state": "open"}]
+  ],
+  "repoListProjectColumnIssues": [
+    "projects-repo",
+    "columnIssues",
+    ["example-owner", "example", 17, 17, {"page": 2, "limit": 10}],
+    "GET",
+    "/git/api/v1/repos/example-owner/example/projects/17/columns/17/issues?page=2&limit=10",
+    null,
+    200,
+    [{"id": 17, "number": 17, "title": "fixture", "body": "fixture", "state": "open"}]
+  ],
+  "orgListProjectColumnIssues": [
+    "projects-org",
+    "columnIssues",
+    ["example-org", 17, 17, {"page": 2, "limit": 10}],
+    "GET",
+    "/git/api/v1/orgs/example-org/projects/17/columns/17/issues?page=2&limit=10",
+    null,
+    200,
+    [{"id": 17, "number": 17, "title": "fixture", "body": "fixture", "state": "open"}]
+  ],
+  "userListProjects": [
+    "projects",
+    "forUser",
+    ["fixture", {"page": 2, "limit": 10, "state": "all"}],
+    "GET",
+    "/git/api/v1/users/fixture/projects?page=2&limit=10&state=all",
+    null,
+    200,
+    [{"id": 17, "title": "fixture", "state": "open"}]
+  ],
+  "userCurrentCreateProject": [
+    "projects",
+    "create",
+    [{"title": "fixture"}],
+    "POST",
+    "/git/api/v1/user/projects",
+    {"title": "fixture"},
+    201,
+    {"id": 17, "title": "fixture", "state": "open"}
+  ],
+  "repoCreateProject": [
+    "projects-repo",
+    "create",
+    ["example-owner", "example", {"title": "fixture"}],
+    "POST",
+    "/git/api/v1/repos/example-owner/example/projects",
+    {"title": "fixture"},
+    201,
+    {"id": 17, "title": "fixture", "state": "open"}
+  ],
+  "orgCreateProject": [
+    "projects-org",
+    "create",
+    ["example-org", {"title": "fixture"}],
+    "POST",
+    "/git/api/v1/orgs/example-org/projects",
+    {"title": "fixture"},
+    201,
+    {"id": 17, "title": "fixture", "state": "open"}
+  ],
+  "userCurrentEditProject": [
+    "projects",
+    "update",
+    [17, {"title": "fixture", "state": "open"}],
+    "PATCH",
+    "/git/api/v1/user/projects/17",
+    {"title": "fixture", "state": "open"},
+    200,
+    {"id": 17, "title": "fixture", "state": "open"}
+  ],
+  "repoEditProject": [
+    "projects-repo",
+    "update",
+    ["example-owner", "example", 17, {"title": "fixture", "state": "open"}],
+    "PATCH",
+    "/git/api/v1/repos/example-owner/example/projects/17",
+    {"title": "fixture", "state": "open"},
+    200,
+    {"id": 17, "title": "fixture", "state": "open"}
+  ],
+  "orgEditProject": [
+    "projects-org",
+    "update",
+    ["example-org", 17, {"title": "fixture", "state": "open"}],
+    "PATCH",
+    "/git/api/v1/orgs/example-org/projects/17",
+    {"title": "fixture", "state": "open"},
+    200,
+    {"id": 17, "title": "fixture", "state": "open"}
+  ],
+  "userCurrentDeleteProject": [
+    "projects",
+    "delete",
+    [17],
+    "DELETE",
+    "/git/api/v1/user/projects/17",
+    null,
+    204,
+    null
+  ],
+  "repoDeleteProject": [
+    "projects-repo",
+    "delete",
+    ["example-owner", "example", 17],
+    "DELETE",
+    "/git/api/v1/repos/example-owner/example/projects/17",
+    null,
+    204,
+    null
+  ],
+  "orgDeleteProject": [
+    "projects-org",
+    "delete",
+    ["example-org", 17],
+    "DELETE",
+    "/git/api/v1/orgs/example-org/projects/17",
+    null,
+    204,
+    null
+  ],
+  "userCurrentCreateProjectColumn": [
+    "projects",
+    "createColumn",
+    [17, {"title": "fixture"}],
+    "POST",
+    "/git/api/v1/user/projects/17/columns",
+    {"title": "fixture"},
+    201,
+    {"id": 17, "title": "fixture"}
+  ],
+  "repoCreateProjectColumn": [
+    "projects-repo",
+    "createColumn",
+    ["example-owner", "example", 17, {"title": "fixture"}],
+    "POST",
+    "/git/api/v1/repos/example-owner/example/projects/17/columns",
+    {"title": "fixture"},
+    201,
+    {"id": 17, "title": "fixture"}
+  ],
+  "orgCreateProjectColumn": [
+    "projects-org",
+    "createColumn",
+    ["example-org", 17, {"title": "fixture"}],
+    "POST",
+    "/git/api/v1/orgs/example-org/projects/17/columns",
+    {"title": "fixture"},
+    201,
+    {"id": 17, "title": "fixture"}
+  ],
+  "userCurrentEditProjectColumn": [
+    "projects",
+    "updateColumn",
+    [17, 17, {"title": "fixture"}],
+    "PATCH",
+    "/git/api/v1/user/projects/17/columns/17",
+    {"title": "fixture"},
+    200,
+    {"id": 17, "title": "fixture"}
+  ],
+  "repoEditProjectColumn": [
+    "projects-repo",
+    "updateColumn",
+    ["example-owner", "example", 17, 17, {"title": "fixture"}],
+    "PATCH",
+    "/git/api/v1/repos/example-owner/example/projects/17/columns/17",
+    {"title": "fixture"},
+    200,
+    {"id": 17, "title": "fixture"}
+  ],
+  "orgEditProjectColumn": [
+    "projects-org",
+    "updateColumn",
+    ["example-org", 17, 17, {"title": "fixture"}],
+    "PATCH",
+    "/git/api/v1/orgs/example-org/projects/17/columns/17",
+    {"title": "fixture"},
+    200,
+    {"id": 17, "title": "fixture"}
+  ],
+  "userCurrentDeleteProjectColumn": [
+    "projects",
+    "deleteColumn",
+    [17, 17],
+    "DELETE",
+    "/git/api/v1/user/projects/17/columns/17",
+    null,
+    204,
+    null
+  ],
+  "repoDeleteProjectColumn": [
+    "projects-repo",
+    "deleteColumn",
+    ["example-owner", "example", 17, 17],
+    "DELETE",
+    "/git/api/v1/repos/example-owner/example/projects/17/columns/17",
+    null,
+    204,
+    null
+  ],
+  "orgDeleteProjectColumn": [
+    "projects-org",
+    "deleteColumn",
+    ["example-org", 17, 17],
+    "DELETE",
+    "/git/api/v1/orgs/example-org/projects/17/columns/17",
+    null,
+    204,
+    null
+  ],
+  "userCurrentSetDefaultProjectColumn": [
+    "projects",
+    "setDefaultColumn",
+    [17, 17],
+    "POST",
+    "/git/api/v1/user/projects/17/columns/17/default",
+    null,
+    204,
+    null
+  ],
+  "repoSetDefaultProjectColumn": [
+    "projects-repo",
+    "setDefaultColumn",
+    ["example-owner", "example", 17, 17],
+    "POST",
+    "/git/api/v1/repos/example-owner/example/projects/17/columns/17/default",
+    null,
+    204,
+    null
+  ],
+  "orgSetDefaultProjectColumn": [
+    "projects-org",
+    "setDefaultColumn",
+    ["example-org", 17, 17],
+    "POST",
+    "/git/api/v1/orgs/example-org/projects/17/columns/17/default",
+    null,
+    204,
+    null
+  ],
+  "userCurrentMoveProjectColumns": [
+    "projects",
+    "reorderColumns",
+    [17, {"column_ids": [17]}],
+    "POST",
+    "/git/api/v1/user/projects/17/columns/move",
+    {"column_ids": [17]},
+    204,
+    null
+  ],
+  "repoMoveProjectColumns": [
+    "projects-repo",
+    "reorderColumns",
+    ["example-owner", "example", 17, {"column_ids": [17]}],
+    "POST",
+    "/git/api/v1/repos/example-owner/example/projects/17/columns/move",
+    {"column_ids": [17]},
+    204,
+    null
+  ],
+  "orgMoveProjectColumns": [
+    "projects-org",
+    "reorderColumns",
+    ["example-org", 17, {"column_ids": [17]}],
+    "POST",
+    "/git/api/v1/orgs/example-org/projects/17/columns/move",
+    {"column_ids": [17]},
+    204,
+    null
+  ],
+  "userCurrentAddIssueToProjectColumn": [
+    "projects",
+    "addIssue",
+    [17, 17, 17],
+    "POST",
+    "/git/api/v1/user/projects/17/columns/17/issues/17",
+    null,
+    201,
+    null
+  ],
+  "repoAddIssueToProjectColumn": [
+    "projects-repo",
+    "addIssue",
+    ["example-owner", "example", 17, 17, 17],
+    "POST",
+    "/git/api/v1/repos/example-owner/example/projects/17/columns/17/issues/17",
+    null,
+    201,
+    null
+  ],
+  "orgAddIssueToProjectColumn": [
+    "projects-org",
+    "addIssue",
+    ["example-org", 17, 17, 17],
+    "POST",
+    "/git/api/v1/orgs/example-org/projects/17/columns/17/issues/17",
+    null,
+    201,
+    null
+  ],
+  "userCurrentRemoveIssueFromProjectColumn": [
+    "projects",
+    "removeIssue",
+    [17, 17, 17],
+    "DELETE",
+    "/git/api/v1/user/projects/17/columns/17/issues/17",
+    null,
+    204,
+    null
+  ],
+  "repoRemoveIssueFromProjectColumn": [
+    "projects-repo",
+    "removeIssue",
+    ["example-owner", "example", 17, 17, 17],
+    "DELETE",
+    "/git/api/v1/repos/example-owner/example/projects/17/columns/17/issues/17",
+    null,
+    204,
+    null
+  ],
+  "orgRemoveIssueFromProjectColumn": [
+    "projects-org",
+    "removeIssue",
+    ["example-org", 17, 17, 17],
+    "DELETE",
+    "/git/api/v1/orgs/example-org/projects/17/columns/17/issues/17",
+    null,
+    204,
+    null
+  ],
+  "userCurrentMoveProjectIssue": [
+    "projects",
+    "moveIssue",
+    [17, 17, {"column_id": 17}],
+    "POST",
+    "/git/api/v1/user/projects/17/issues/17/move",
+    {"column_id": 17},
+    204,
+    null
+  ],
+  "repoMoveProjectIssue": [
+    "projects-repo",
+    "moveIssue",
+    ["example-owner", "example", 17, 17, {"column_id": 17}],
+    "POST",
+    "/git/api/v1/repos/example-owner/example/projects/17/issues/17/move",
+    {"column_id": 17},
+    204,
+    null
+  ],
+  "orgMoveProjectIssue": [
+    "projects-org",
+    "moveIssue",
+    ["example-org", 17, 17, {"column_id": 17}],
+    "POST",
+    "/git/api/v1/orgs/example-org/projects/17/issues/17/move",
+    {"column_id": 17},
+    204,
+    null
+  ]
+}

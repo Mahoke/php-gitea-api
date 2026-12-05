@@ -1,0 +1,110 @@
+{
+  "repoGetContentsList": [
+    "rootDirectory",
+    ["test owner", "example", {"ref": "release/production"}],
+    "GET",
+    "/git/api/v1/repos/test%20owner/example/contents?ref=release%2Fproduction",
+    null,
+    200,
+    [{"name": "fixture", "sha": "fixture", "path": "fixture", "content": "Zml4dHVyZQo=", "size": 17}]
+  ],
+  "repoGetContentsExt": [
+    "extended",
+    ["test owner", "example", "docs/read me.md", {"ref": "release/production"}],
+    "GET",
+    "/git/api/v1/repos/test%20owner/example/contents-ext/docs/read%20me.md?ref=release%2Fproduction",
+    null,
+    200,
+    {"dir_contents": [{"name": "fixture", "sha": "fixture", "path": "fixture", "content": "Zml4dHVyZQo=", "size": 17}], "file_contents": {"name": "fixture", "sha": "fixture", "path": "fixture", "content": "Zml4dHVyZQo=", "size": 17}}
+  ],
+  "repoGetRawFile": [
+    "raw",
+    ["test owner", "example", "docs/read me.md", {"ref": "release/production"}],
+    "GET",
+    "/git/api/v1/repos/test%20owner/example/raw/docs/read%20me.md?ref=release%2Fproduction",
+    null,
+    200,
+    "binary\u0000fixture\n"
+  ],
+  "repoGetRawFileOrLFS": [
+    "media",
+    ["test owner", "example", "docs/read me.md", {"ref": "release/production"}],
+    "GET",
+    "/git/api/v1/repos/test%20owner/example/media/docs/read%20me.md?ref=release%2Fproduction",
+    null,
+    200,
+    "binary\u0000fixture\n"
+  ],
+  "repoGetEditorConfig": [
+    "editorConfig",
+    ["test owner", "example", "Dockerfile", {"ref": "release/production"}],
+    "GET",
+    "/git/api/v1/repos/test%20owner/example/editorconfig/Dockerfile?ref=release%2Fproduction",
+    null,
+    200,
+    "text fixture"
+  ],
+  "repoGetFileContents": [
+    "files",
+    ["test owner", "example", ["README.md", "docs/read me.md"], "release/production"],
+    "GET",
+    "/git/api/v1/repos/test%20owner/example/file-contents?ref=release%2Fproduction&body=%7B%22files%22%3A%5B%22README.md%22%2C%22docs%5C%2Fread%20me.md%22%5D%7D",
+    null,
+    200,
+    [{"name": "fixture", "sha": "fixture", "path": "fixture", "content": "Zml4dHVyZQo=", "size": 17}]
+  ],
+  "repoGetFileContentsPost": [
+    "filesViaPost",
+    ["test owner", "example", ["README.md", "docs/read me.md"], "release/production"],
+    "POST",
+    "/git/api/v1/repos/test%20owner/example/file-contents?ref=release%2Fproduction",
+    {"files": ["README.md", "docs/read me.md"]},
+    200,
+    [{"name": "fixture", "sha": "fixture", "path": "fixture", "content": "Zml4dHVyZQo=", "size": 17}]
+  ],
+  "repoChangeFiles": [
+    "changeFiles",
+    ["test owner", "example", {"files": [{"operation": "create", "path": "fixture", "sha": "fixture", "content": "Zml4dHVyZQo="}]}],
+    "POST",
+    "/git/api/v1/repos/test%20owner/example/contents",
+    {"files": [{"operation": "create", "path": "fixture", "sha": "fixture", "content": "Zml4dHVyZQo="}]},
+    201,
+    {"commit": {"sha": "fixture", "tree": {"sha": "fixture"}}, "files": [{"name": "fixture", "sha": "fixture", "path": "fixture", "content": "Zml4dHVyZQo=", "size": 17}]}
+  ],
+  "repoCreateFile": [
+    "createFile",
+    ["test owner", "example", "docs/read me.md", {"content": "Zml4dHVyZQo="}],
+    "POST",
+    "/git/api/v1/repos/test%20owner/example/contents/docs/read%20me.md",
+    {"content": "Zml4dHVyZQo="},
+    201,
+    {"content": {"name": "fixture", "sha": "fixture", "path": "fixture", "content": "Zml4dHVyZQo=", "size": 17}}
+  ],
+  "repoUpdateFile": [
+    "updateFile",
+    ["test owner", "example", "docs/read me.md", {"content": "Zml4dHVyZQo=", "sha": "fixture"}],
+    "PUT",
+    "/git/api/v1/repos/test%20owner/example/contents/docs/read%20me.md",
+    {"content": "Zml4dHVyZQo=", "sha": "fixture"},
+    200,
+    {"content": {"name": "fixture", "sha": "fixture", "path": "fixture", "content": "Zml4dHVyZQo=", "size": 17}}
+  ],
+  "repoDeleteFile": [
+    "deleteFile",
+    ["test owner", "example", "docs/read me.md", {"sha": "fixture"}],
+    "DELETE",
+    "/git/api/v1/repos/test%20owner/example/contents/docs/read%20me.md",
+    {"sha": "fixture"},
+    200,
+    {"content": "Zml4dHVyZQo="}
+  ],
+  "repoApplyDiffPatch": [
+    "applyPatch",
+    ["test owner", "example", {"content": "Zml4dHVyZQo="}],
+    "POST",
+    "/git/api/v1/repos/test%20owner/example/diffpatch",
+    {"content": "Zml4dHVyZQo="},
+    200,
+    {"content": {"name": "fixture", "sha": "fixture", "path": "fixture", "content": "Zml4dHVyZQo=", "size": 17}}
+  ]
+}

@@ -1,0 +1,9 @@
+{
+  "name": ".deploy-production.yml",
+  "path": ".gitea/workflows/.deploy-production.yml",
+  "type": "file",
+  "sha": "cafe",
+  "encoding": "base64",
+  "content": "bmFtZTogRGVwbG95Cm9uOiBwdXNoCg==",
+  "size": 22
+}

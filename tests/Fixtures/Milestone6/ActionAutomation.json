@@ -1,0 +1,312 @@
+{
+  "ActionsGetWorkflow": [
+    "actionAutomation",
+    "workflow",
+    ["example-owner", "example", ".deploy-production.yml"],
+    "GET",
+    "/git/api/v1/repos/example-owner/example/actions/workflows/.deploy-production.yml",
+    null,
+    200,
+    {"id": "fixture", "name": "fixture"}
+  ],
+  "ActionsEnableWorkflow": [
+    "actionAutomation",
+    "enableWorkflow",
+    ["example-owner", "example", ".deploy-production.yml"],
+    "PUT",
+    "/git/api/v1/repos/example-owner/example/actions/workflows/.deploy-production.yml/enable",
+    null,
+    204,
+    null
+  ],
+  "ActionsDisableWorkflow": [
+    "actionAutomation",
+    "disableWorkflow",
+    ["example-owner", "example", ".deploy-production.yml"],
+    "PUT",
+    "/git/api/v1/repos/example-owner/example/actions/workflows/.deploy-production.yml/disable",
+    null,
+    204,
+    null
+  ],
+  "ActionsDispatchWorkflow": [
+    "actionAutomation",
+    "dispatchWorkflow",
+    ["example-owner", "example", ".deploy-production.yml", {"ref": "fixture"}, {"return_run_details": true}],
+    "POST",
+    "/git/api/v1/repos/example-owner/example/actions/workflows/.deploy-production.yml/dispatches?return_run_details=true",
+    {"ref": "fixture"},
+    200,
+    {"html_url": "fixture", "run_url": "fixture"}
+  ],
+  "ActionsDispatchWorkflow-empty": [
+    "actionAutomation",
+    "dispatchWorkflow",
+    ["example-owner", "example", ".deploy-production.yml", {"ref": "fixture"}, {"return_run_details": true}],
+    "POST",
+    "/git/api/v1/repos/example-owner/example/actions/workflows/.deploy-production.yml/dispatches?return_run_details=true",
+    {"ref": "fixture"},
+    204,
+    null
+  ],
+  "getWorkflowRuns": [
+    "actionAutomation",
+    "repositoryRuns",
+    ["example-owner", "example", {"page": 2, "limit": 10, "branch": "release/production"}],
+    "GET",
+    "/git/api/v1/repos/example-owner/example/actions/runs?page=2&limit=10&branch=release%2Fproduction",
+    null,
+    200,
+    {"total_count": 17, "workflow_runs": [{"id": 17, "status": "fixture", "conclusion": "fixture"}]}
+  ],
+  "getOrgWorkflowRuns": [
+    "actionAutomation",
+    "organizationRuns",
+    ["fixture", {"page": 2, "limit": 10, "branch": "release/production"}],
+    "GET",
+    "/git/api/v1/orgs/fixture/actions/runs?page=2&limit=10&branch=release%2Fproduction",
+    null,
+    200,
+    {"total_count": 17, "workflow_runs": [{"id": 17, "status": "fixture", "conclusion": "fixture"}]}
+  ],
+  "getUserWorkflowRuns": [
+    "actionAutomation",
+    "userRuns",
+    [{"page": 2, "limit": 10, "branch": "release/production"}],
+    "GET",
+    "/git/api/v1/user/actions/runs?page=2&limit=10&branch=release%2Fproduction",
+    null,
+    200,
+    {"total_count": 17, "workflow_runs": [{"id": 17, "status": "fixture", "conclusion": "fixture"}]}
+  ],
+  "listAdminWorkflowRuns": [
+    "actionAutomation",
+    "adminRuns",
+    [{"page": 2, "limit": 10, "branch": "release/production"}],
+    "GET",
+    "/git/api/v1/admin/actions/runs?page=2&limit=10&branch=release%2Fproduction",
+    null,
+    200,
+    {"total_count": 17, "workflow_runs": [{"id": 17, "status": "fixture", "conclusion": "fixture"}]}
+  ],
+  "listWorkflowJobs": [
+    "actionAutomation",
+    "repositoryJobs",
+    ["example-owner", "example", {"page": 2, "limit": 10, "sort": "name"}],
+    "GET",
+    "/git/api/v1/repos/example-owner/example/actions/jobs?page=2&limit=10&sort=name",
+    null,
+    200,
+    {"total_count": 17, "jobs": [{"id": 17, "name": "fixture", "status": "fixture", "conclusion": "fixture"}]}
+  ],
+  "getOrgWorkflowJobs": [
+    "actionAutomation",
+    "organizationJobs",
+    ["fixture", {"page": 2, "limit": 10}],
+    "GET",
+    "/git/api/v1/orgs/fixture/actions/jobs?page=2&limit=10",
+    null,
+    200,
+    {"total_count": 17, "jobs": [{"id": 17, "name": "fixture", "status": "fixture", "conclusion": "fixture"}]}
+  ],
+  "getUserWorkflowJobs": [
+    "actionAutomation",
+    "userJobs",
+    [{"page": 2, "limit": 10, "sort": "name"}],
+    "GET",
+    "/git/api/v1/user/actions/jobs?page=2&limit=10&sort=name",
+    null,
+    200,
+    {"total_count": 17, "jobs": [{"id": 17, "name": "fixture", "status": "fixture", "conclusion": "fixture"}]}
+  ],
+  "listAdminWorkflowJobs": [
+    "actionAutomation",
+    "adminJobs",
+    [{"page": 2, "limit": 10, "sort": "name"}],
+    "GET",
+    "/git/api/v1/admin/actions/jobs?page=2&limit=10&sort=name",
+    null,
+    200,
+    {"total_count": 17, "jobs": [{"id": 17, "name": "fixture", "status": "fixture", "conclusion": "fixture"}]}
+  ],
+  "getWorkflowJob": [
+    "actionAutomation",
+    "job",
+    ["example-owner", "example", 17],
+    "GET",
+    "/git/api/v1/repos/example-owner/example/actions/jobs/17",
+    null,
+    200,
+    {"id": 17, "name": "fixture", "status": "fixture", "conclusion": "fixture"}
+  ],
+  "ListActionTasks": [
+    "actionAutomation",
+    "tasks",
+    ["example-owner", "example", {"page": 2, "limit": 10}],
+    "GET",
+    "/git/api/v1/repos/example-owner/example/actions/tasks?page=2&limit=10",
+    null,
+    200,
+    {"total_count": 17, "workflow_runs": [{"id": 17, "name": "fixture", "status": "fixture"}]}
+  ],
+  "getWorkflowRunAttempt": [
+    "actionAutomation",
+    "attempt",
+    ["example-owner", "example", 17, 17],
+    "GET",
+    "/git/api/v1/repos/example-owner/example/actions/runs/17/attempts/17",
+    null,
+    200,
+    {"id": 17, "status": "fixture", "conclusion": "fixture"}
+  ],
+  "listWorkflowRunAttemptJobs": [
+    "actionAutomation",
+    "attemptJobs",
+    ["example-owner", "example", 17, 17, {"page": 2, "limit": 10}],
+    "GET",
+    "/git/api/v1/repos/example-owner/example/actions/runs/17/attempts/17/jobs?page=2&limit=10",
+    null,
+    200,
+    {"total_count": 17, "jobs": [{"id": 17, "name": "fixture", "status": "fixture", "conclusion": "fixture"}]}
+  ],
+  "deleteActionRun": [
+    "actionAutomation",
+    "deleteRun",
+    ["example-owner", "example", 17],
+    "DELETE",
+    "/git/api/v1/repos/example-owner/example/actions/runs/17",
+    null,
+    204,
+    null
+  ],
+  "approveWorkflowRun": [
+    "actionAutomation",
+    "approveRun",
+    ["example-owner", "example", 17],
+    "POST",
+    "/git/api/v1/repos/example-owner/example/actions/runs/17/approve",
+    null,
+    200,
+    {"id": 17, "status": "fixture", "conclusion": "fixture"}
+  ],
+  "cancelWorkflowRun": [
+    "actionAutomation",
+    "cancelRun",
+    ["example-owner", "example", 17],
+    "POST",
+    "/git/api/v1/repos/example-owner/example/actions/runs/17/cancel",
+    null,
+    200,
+    {"id": 17, "status": "fixture", "conclusion": "fixture"}
+  ],
+  "forceCancelWorkflowRun": [
+    "actionAutomation",
+    "forceCancelRun",
+    ["example-owner", "example", 17],
+    "POST",
+    "/git/api/v1/repos/example-owner/example/actions/runs/17/force-cancel",
+    null,
+    200,
+    {"id": 17, "status": "fixture", "conclusion": "fixture"}
+  ],
+  "rerunWorkflowRun": [
+    "actionAutomation",
+    "rerun",
+    ["example-owner", "example", 17],
+    "POST",
+    "/git/api/v1/repos/example-owner/example/actions/runs/17/rerun",
+    null,
+    201,
+    {"id": 17, "status": "fixture", "conclusion": "fixture"}
+  ],
+  "rerunFailedWorkflowRun": [
+    "actionAutomation",
+    "rerunFailedJobs",
+    ["example-owner", "example", 17],
+    "POST",
+    "/git/api/v1/repos/example-owner/example/actions/runs/17/rerun-failed-jobs",
+    null,
+    201,
+    null
+  ],
+  "rerunWorkflowJob": [
+    "actionAutomation",
+    "rerunJob",
+    ["example-owner", "example", 17, 17],
+    "POST",
+    "/git/api/v1/repos/example-owner/example/actions/runs/17/jobs/17/rerun",
+    null,
+    201,
+    {"id": 17, "name": "fixture", "status": "fixture", "conclusion": "fixture"}
+  ],
+  "getArtifacts": [
+    "actionAutomation",
+    "artifacts",
+    ["example-owner", "example", {"name": "build package"}],
+    "GET",
+    "/git/api/v1/repos/example-owner/example/actions/artifacts?name=build%20package",
+    null,
+    200,
+    {"total_count": 17, "artifacts": [{"id": 17, "name": "fixture"}]}
+  ],
+  "getArtifactsOfRun": [
+    "actionAutomation",
+    "runArtifacts",
+    ["example-owner", "example", 17, {"name": "build package"}],
+    "GET",
+    "/git/api/v1/repos/example-owner/example/actions/runs/17/artifacts?name=build%20package",
+    null,
+    200,
+    {"total_count": 17, "artifacts": [{"id": 17, "name": "fixture"}]}
+  ],
+  "getArtifact": [
+    "actionAutomation",
+    "artifact",
+    ["example-owner", "example", 17],
+    "GET",
+    "/git/api/v1/repos/example-owner/example/actions/artifacts/17",
+    null,
+    200,
+    {"id": 17, "name": "fixture"}
+  ],
+  "downloadArtifact": [
+    "actionAutomation",
+    "downloadArtifact",
+    ["example-owner", "example", 17],
+    "GET",
+    "/git/api/v1/repos/example-owner/example/actions/artifacts/17/zip",
+    null,
+    200,
+    "PK\u0000fixture\n"
+  ],
+  "deleteArtifact": [
+    "actionAutomation",
+    "deleteArtifact",
+    ["example-owner", "example", 17],
+    "DELETE",
+    "/git/api/v1/repos/example-owner/example/actions/artifacts/17",
+    null,
+    204,
+    null
+  ],
+  "downloadActionsRunJobLogs": [
+    "actionAutomation",
+    "jobLogs",
+    ["example-owner", "example", 17],
+    "GET",
+    "/git/api/v1/repos/example-owner/example/actions/jobs/17/logs",
+    null,
+    200,
+    "PK\u0000fixture\n"
+  ],
+  "getWorkflowRunLogs": [
+    "actionAutomation",
+    "runLogs",
+    ["example-owner", "example", 17],
+    "GET",
+    "/git/api/v1/repos/example-owner/example/actions/runs/17/logs",
+    null,
+    200,
+    "PK\u0000fixture\n"
+  ]
+}

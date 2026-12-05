@@ -1,0 +1,14 @@
+{
+  "total_count": 1,
+  "workflows": [
+    {
+      "id": ".deploy-production.yml",
+      "name": "Deploy",
+      "path": ".gitea/workflows/.deploy-production.yml",
+      "state": "active",
+      "created_at": "2026-01-02T03:04:05Z",
+      "updated_at": "2026-01-02T04:04:05Z",
+      "html_url": "https://gitea.example/git/example/application/actions?workflow=.deploy-production.yml"
+    }
+  ]
+}

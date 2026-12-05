@@ -1,0 +1,252 @@
+{
+  "repoListActionsSecrets": [
+    "actionConfiguration",
+    "repositorySecrets",
+    ["example-owner", "example", {"page": 2, "limit": 10}],
+    "GET",
+    "/git/api/v1/repos/example-owner/example/actions/secrets?page=2&limit=10",
+    null,
+    200,
+    [{"name": "fixture"}]
+  ],
+  "updateRepoSecret": [
+    "actionConfiguration",
+    "putRepositorySecret",
+    ["example-owner", "example", "APP_TOKEN", {"data": "fixture"}],
+    "PUT",
+    "/git/api/v1/repos/example-owner/example/actions/secrets/APP_TOKEN",
+    {"data": "fixture"},
+    201,
+    null
+  ],
+  "deleteRepoSecret": [
+    "actionConfiguration",
+    "deleteRepositorySecret",
+    ["example-owner", "example", "APP_TOKEN"],
+    "DELETE",
+    "/git/api/v1/repos/example-owner/example/actions/secrets/APP_TOKEN",
+    null,
+    204,
+    null
+  ],
+  "orgListActionsSecrets": [
+    "actionConfiguration",
+    "organizationSecrets",
+    ["fixture", {"page": 2, "limit": 10}],
+    "GET",
+    "/git/api/v1/orgs/fixture/actions/secrets?page=2&limit=10",
+    null,
+    200,
+    [{"name": "fixture"}]
+  ],
+  "updateOrgSecret": [
+    "actionConfiguration",
+    "putOrganizationSecret",
+    ["fixture", "APP_TOKEN", {"data": "fixture"}],
+    "PUT",
+    "/git/api/v1/orgs/fixture/actions/secrets/APP_TOKEN",
+    {"data": "fixture"},
+    201,
+    null
+  ],
+  "deleteOrgSecret": [
+    "actionConfiguration",
+    "deleteOrganizationSecret",
+    ["fixture", "APP_TOKEN"],
+    "DELETE",
+    "/git/api/v1/orgs/fixture/actions/secrets/APP_TOKEN",
+    null,
+    204,
+    null
+  ],
+  "updateUserSecret": [
+    "actionConfiguration",
+    "putUserSecret",
+    ["APP_TOKEN", {"data": "fixture"}],
+    "PUT",
+    "/git/api/v1/user/actions/secrets/APP_TOKEN",
+    {"data": "fixture"},
+    201,
+    null
+  ],
+  "deleteUserSecret": [
+    "actionConfiguration",
+    "deleteUserSecret",
+    ["APP_TOKEN"],
+    "DELETE",
+    "/git/api/v1/user/actions/secrets/APP_TOKEN",
+    null,
+    204,
+    null
+  ],
+  "getRepoVariablesList": [
+    "actionConfiguration",
+    "repositoryVariables",
+    ["example-owner", "example", {"page": 2, "limit": 10}],
+    "GET",
+    "/git/api/v1/repos/example-owner/example/actions/variables?page=2&limit=10",
+    null,
+    200,
+    [{"name": "fixture", "data": "fixture"}]
+  ],
+  "getRepoVariable": [
+    "actionConfiguration",
+    "repositoryVariable",
+    ["example-owner", "example", "DEPLOY_ENV"],
+    "GET",
+    "/git/api/v1/repos/example-owner/example/actions/variables/DEPLOY_ENV",
+    null,
+    200,
+    {"name": "fixture", "data": "fixture"}
+  ],
+  "createRepoVariable": [
+    "actionConfiguration",
+    "createRepositoryVariable",
+    ["example-owner", "example", "DEPLOY_ENV", {"value": "fixture"}],
+    "POST",
+    "/git/api/v1/repos/example-owner/example/actions/variables/DEPLOY_ENV",
+    {"value": "fixture"},
+    201,
+    null
+  ],
+  "updateRepoVariable": [
+    "actionConfiguration",
+    "updateRepositoryVariable",
+    ["example-owner", "example", "DEPLOY_ENV", {"value": "fixture", "name": "fixture"}],
+    "PUT",
+    "/git/api/v1/repos/example-owner/example/actions/variables/DEPLOY_ENV",
+    {"value": "fixture", "name": "fixture"},
+    201,
+    null
+  ],
+  "deleteRepoVariable": [
+    "actionConfiguration",
+    "deleteRepositoryVariable",
+    ["example-owner", "example", "DEPLOY_ENV"],
+    "DELETE",
+    "/git/api/v1/repos/example-owner/example/actions/variables/DEPLOY_ENV",
+    null,
+    200,
+    {"name": "fixture", "data": "fixture"}
+  ],
+  "deleteRepoVariable-empty": [
+    "actionConfiguration",
+    "deleteRepositoryVariable",
+    ["example-owner", "example", "DEPLOY_ENV"],
+    "DELETE",
+    "/git/api/v1/repos/example-owner/example/actions/variables/DEPLOY_ENV",
+    null,
+    204,
+    null
+  ],
+  "getOrgVariablesList": [
+    "actionConfiguration",
+    "organizationVariables",
+    ["fixture", {"page": 2, "limit": 10}],
+    "GET",
+    "/git/api/v1/orgs/fixture/actions/variables?page=2&limit=10",
+    null,
+    200,
+    [{"name": "fixture", "data": "fixture"}]
+  ],
+  "getOrgVariable": [
+    "actionConfiguration",
+    "organizationVariable",
+    ["fixture", "DEPLOY_ENV"],
+    "GET",
+    "/git/api/v1/orgs/fixture/actions/variables/DEPLOY_ENV",
+    null,
+    200,
+    {"name": "fixture", "data": "fixture"}
+  ],
+  "createOrgVariable": [
+    "actionConfiguration",
+    "createOrganizationVariable",
+    ["fixture", "DEPLOY_ENV", {"value": "fixture"}],
+    "POST",
+    "/git/api/v1/orgs/fixture/actions/variables/DEPLOY_ENV",
+    {"value": "fixture"},
+    201,
+    null
+  ],
+  "updateOrgVariable": [
+    "actionConfiguration",
+    "updateOrganizationVariable",
+    ["fixture", "DEPLOY_ENV", {"value": "fixture", "name": "fixture"}],
+    "PUT",
+    "/git/api/v1/orgs/fixture/actions/variables/DEPLOY_ENV",
+    {"value": "fixture", "name": "fixture"},
+    201,
+    null
+  ],
+  "deleteOrgVariable": [
+    "actionConfiguration",
+    "deleteOrganizationVariable",
+    ["fixture", "DEPLOY_ENV"],
+    "DELETE",
+    "/git/api/v1/orgs/fixture/actions/variables/DEPLOY_ENV",
+    null,
+    200,
+    {"name": "fixture", "data": "fixture"}
+  ],
+  "deleteOrgVariable-empty": [
+    "actionConfiguration",
+    "deleteOrganizationVariable",
+    ["fixture", "DEPLOY_ENV"],
+    "DELETE",
+    "/git/api/v1/orgs/fixture/actions/variables/DEPLOY_ENV",
+    null,
+    204,
+    null
+  ],
+  "getUserVariablesList": [
+    "actionConfiguration",
+    "userVariables",
+    [{"page": 2, "limit": 10}],
+    "GET",
+    "/git/api/v1/user/actions/variables?page=2&limit=10",
+    null,
+    200,
+    [{"name": "fixture", "data": "fixture"}]
+  ],
+  "getUserVariable": [
+    "actionConfiguration",
+    "userVariable",
+    ["DEPLOY_ENV"],
+    "GET",
+    "/git/api/v1/user/actions/variables/DEPLOY_ENV",
+    null,
+    200,
+    {"name": "fixture", "data": "fixture"}
+  ],
+  "createUserVariable": [
+    "actionConfiguration",
+    "createUserVariable",
+    ["DEPLOY_ENV", {"value": "fixture"}],
+    "POST",
+    "/git/api/v1/user/actions/variables/DEPLOY_ENV",
+    {"value": "fixture"},
+    201,
+    null
+  ],
+  "updateUserVariable": [
+    "actionConfiguration",
+    "updateUserVariable",
+    ["DEPLOY_ENV", {"value": "fixture", "name": "fixture"}],
+    "PUT",
+    "/git/api/v1/user/actions/variables/DEPLOY_ENV",
+    {"value": "fixture", "name": "fixture"},
+    201,
+    null
+  ],
+  "deleteUserVariable": [
+    "actionConfiguration",
+    "deleteUserVariable",
+    ["DEPLOY_ENV"],
+    "DELETE",
+    "/git/api/v1/user/actions/variables/DEPLOY_ENV",
+    null,
+    201,
+    null
+  ]
+}

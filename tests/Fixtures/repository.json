@@ -1,0 +1,7 @@
+{
+  "id": 17,
+  "name": "application",
+  "full_name": "example/application",
+  "default_branch": "main",
+  "html_url": "https://gitea.example/git/example/application"
+}

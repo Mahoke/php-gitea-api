@@ -1,0 +1,282 @@
+{
+  "repoListPullRequests": [
+    "pullRequests",
+    "all",
+    ["example-owner", "example", {"page": 2, "limit": 10, "state": "all"}],
+    "GET",
+    "/git/api/v1/repos/example-owner/example/pulls?page=2&limit=10&state=all",
+    null,
+    200,
+    [{"id": 17, "number": 17, "title": "fixture", "body": "fixture", "state": "open"}]
+  ],
+  "repoGetPullRequest": [
+    "pullRequests",
+    "show",
+    ["example-owner", "example", 17],
+    "GET",
+    "/git/api/v1/repos/example-owner/example/pulls/17",
+    null,
+    200,
+    {"id": 17, "number": 17, "title": "fixture", "body": "fixture", "state": "open"}
+  ],
+  "repoGetCommitPullRequest": [
+    "pullRequests",
+    "forCommit",
+    ["example-owner", "example", "abcdef12"],
+    "GET",
+    "/git/api/v1/repos/example-owner/example/commits/abcdef12/pull",
+    null,
+    200,
+    {"id": 17, "number": 17, "title": "fixture", "body": "fixture", "state": "open"}
+  ],
+  "repoGetPullRequestByBaseHead": [
+    "pullRequests",
+    "byBaseAndHead",
+    ["example-owner", "example", "release/stable", "feature/fix"],
+    "GET",
+    "/git/api/v1/repos/example-owner/example/pulls/release%2Fstable/feature/fix",
+    null,
+    200,
+    {"id": 17, "number": 17, "title": "fixture", "body": "fixture", "state": "open"}
+  ],
+  "repoListPinnedPullRequests": [
+    "pullRequests",
+    "pinned",
+    ["example-owner", "example"],
+    "GET",
+    "/git/api/v1/repos/example-owner/example/pulls/pinned",
+    null,
+    200,
+    [{"id": 17, "number": 17, "title": "fixture", "body": "fixture", "state": "open"}]
+  ],
+  "repoGetReviewers": [
+    "pullRequests",
+    "availableReviewers",
+    ["example-owner", "example"],
+    "GET",
+    "/git/api/v1/repos/example-owner/example/reviewers",
+    null,
+    200,
+    [{"id": 17, "login": "fixture"}]
+  ],
+  "repoGetPullRequestCommits": [
+    "pullRequests",
+    "commits",
+    ["example-owner", "example", 17, {"page": 2, "limit": 10, "verification": false}],
+    "GET",
+    "/git/api/v1/repos/example-owner/example/pulls/17/commits?page=2&limit=10&verification=false",
+    null,
+    200,
+    [{"author": {"id": 17, "login": "fixture"}}]
+  ],
+  "repoGetPullRequestFiles": [
+    "pullRequests",
+    "files",
+    ["example-owner", "example", 17, {"page": 2, "limit": 10}],
+    "GET",
+    "/git/api/v1/repos/example-owner/example/pulls/17/files?page=2&limit=10",
+    null,
+    200,
+    [{"additions": 17}]
+  ],
+  "repoDownloadPullDiffOrPatch": [
+    "pullRequests",
+    "diff",
+    ["example-owner", "example", 17, "patch", {"binary": true}],
+    "GET",
+    "/git/api/v1/repos/example-owner/example/pulls/17.patch?binary=true",
+    null,
+    200,
+    "diff --git a/file b/file\n"
+  ],
+  "repoPullRequestIsMerged": [
+    "pullRequests",
+    "isMerged",
+    ["example-owner", "example", 17],
+    "GET",
+    "/git/api/v1/repos/example-owner/example/pulls/17/merge",
+    null,
+    204,
+    true
+  ],
+  "repoListPullReviews": [
+    "pullRequests",
+    "reviews",
+    ["example-owner", "example", 17, {"page": 2, "limit": 10}],
+    "GET",
+    "/git/api/v1/repos/example-owner/example/pulls/17/reviews?page=2&limit=10",
+    null,
+    200,
+    [{"id": 17, "body": "fixture", "state": "APPROVED"}]
+  ],
+  "repoGetPullReview": [
+    "pullRequests",
+    "review",
+    ["example-owner", "example", 17, 17],
+    "GET",
+    "/git/api/v1/repos/example-owner/example/pulls/17/reviews/17",
+    null,
+    200,
+    {"id": 17, "body": "fixture", "state": "APPROVED"}
+  ],
+  "repoGetPullReviewComments": [
+    "pullRequests",
+    "reviewComments",
+    ["example-owner", "example", 17, 17],
+    "GET",
+    "/git/api/v1/repos/example-owner/example/pulls/17/reviews/17/comments",
+    null,
+    200,
+    [{"id": 17, "body": "fixture"}]
+  ],
+  "repoCreatePullRequest": [
+    "pullRequests",
+    "create",
+    ["example-owner", "example", {"title": "fixture", "body": "fixture", "due_date": "2026-02-01T10:00:00Z"}],
+    "POST",
+    "/git/api/v1/repos/example-owner/example/pulls",
+    {"title": "fixture", "body": "fixture", "due_date": "2026-02-01T10:00:00Z"},
+    201,
+    {"id": 17, "number": 17, "title": "fixture", "body": "fixture", "state": "open"}
+  ],
+  "repoEditPullRequest": [
+    "pullRequests",
+    "update",
+    ["example-owner", "example", 17, {"title": "fixture", "body": "fixture", "state": "fixture", "due_date": "2026-02-01T10:00:00Z"}],
+    "PATCH",
+    "/git/api/v1/repos/example-owner/example/pulls/17",
+    {"title": "fixture", "body": "fixture", "state": "fixture", "due_date": "2026-02-01T10:00:00Z"},
+    201,
+    {"id": 17, "number": 17, "title": "fixture", "body": "fixture", "state": "open"}
+  ],
+  "repoUpdatePullRequest": [
+    "pullRequests",
+    "updateBranch",
+    ["example-owner", "example", 17, {"style": "rebase"}],
+    "POST",
+    "/git/api/v1/repos/example-owner/example/pulls/17/update?style=rebase",
+    null,
+    200,
+    null
+  ],
+  "repoMergePullRequest": [
+    "pullRequests",
+    "merge",
+    ["example-owner", "example", 17, {"do": "merge"}],
+    "POST",
+    "/git/api/v1/repos/example-owner/example/pulls/17/merge",
+    {"do": "merge"},
+    200,
+    null
+  ],
+  "repoCancelScheduledAutoMerge": [
+    "pullRequests",
+    "cancelScheduledMerge",
+    ["example-owner", "example", 17],
+    "DELETE",
+    "/git/api/v1/repos/example-owner/example/pulls/17/merge",
+    null,
+    204,
+    null
+  ],
+  "repoCreatePullReviewRequests": [
+    "pullRequests",
+    "requestReviewers",
+    ["example-owner", "example", 17, {"reviewers": ["fixture"]}],
+    "POST",
+    "/git/api/v1/repos/example-owner/example/pulls/17/requested_reviewers",
+    {"reviewers": ["fixture"]},
+    201,
+    [{"id": 17, "body": "fixture", "state": "APPROVED"}]
+  ],
+  "repoDeletePullReviewRequests": [
+    "pullRequests",
+    "removeRequestedReviewers",
+    ["example-owner", "example", 17, {"reviewers": ["fixture"]}],
+    "DELETE",
+    "/git/api/v1/repos/example-owner/example/pulls/17/requested_reviewers",
+    {"reviewers": ["fixture"]},
+    204,
+    null
+  ],
+  "repoCreatePullReview": [
+    "pullRequests",
+    "createReview",
+    ["example-owner", "example", 17, {"body": "fixture"}],
+    "POST",
+    "/git/api/v1/repos/example-owner/example/pulls/17/reviews",
+    {"body": "fixture"},
+    200,
+    {"id": 17, "body": "fixture", "state": "APPROVED"}
+  ],
+  "repoSubmitPullReview": [
+    "pullRequests",
+    "submitReview",
+    ["example-owner", "example", 17, 17, {"body": "fixture"}],
+    "POST",
+    "/git/api/v1/repos/example-owner/example/pulls/17/reviews/17",
+    {"body": "fixture"},
+    200,
+    {"id": 17, "body": "fixture", "state": "APPROVED"}
+  ],
+  "repoDeletePullReview": [
+    "pullRequests",
+    "deleteReview",
+    ["example-owner", "example", 17, 17],
+    "DELETE",
+    "/git/api/v1/repos/example-owner/example/pulls/17/reviews/17",
+    null,
+    204,
+    null
+  ],
+  "repoDismissPullReview": [
+    "pullRequests",
+    "dismissReview",
+    ["example-owner", "example", 17, 17, {"message": "fixture"}],
+    "POST",
+    "/git/api/v1/repos/example-owner/example/pulls/17/reviews/17/dismissals",
+    {"message": "fixture"},
+    200,
+    {"id": 17, "body": "fixture", "state": "APPROVED"}
+  ],
+  "repoUnDismissPullReview": [
+    "pullRequests",
+    "restoreReview",
+    ["example-owner", "example", 17, 17],
+    "POST",
+    "/git/api/v1/repos/example-owner/example/pulls/17/reviews/17/undismissals",
+    null,
+    200,
+    {"id": 17, "body": "fixture", "state": "APPROVED"}
+  ],
+  "repoCreatePullReviewCommentReply": [
+    "pullRequests",
+    "replyToReviewComment",
+    ["example-owner", "example", 17, 17, {"body": "fixture"}],
+    "POST",
+    "/git/api/v1/repos/example-owner/example/pulls/17/comments/17/replies",
+    {"body": "fixture"},
+    201,
+    {"id": 17, "body": "fixture"}
+  ],
+  "repoResolvePullReviewComment": [
+    "pullRequests",
+    "resolveReviewComment",
+    ["example-owner", "example", 17],
+    "POST",
+    "/git/api/v1/repos/example-owner/example/pulls/comments/17/resolve",
+    null,
+    204,
+    null
+  ],
+  "repoUnresolvePullReviewComment": [
+    "pullRequests",
+    "unresolveReviewComment",
+    ["example-owner", "example", 17],
+    "POST",
+    "/git/api/v1/repos/example-owner/example/pulls/comments/17/unresolve",
+    null,
+    204,
+    null
+  ]
+}

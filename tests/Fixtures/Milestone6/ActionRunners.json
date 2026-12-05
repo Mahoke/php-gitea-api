@@ -1,0 +1,202 @@
+{
+  "getRepoRunners": [
+    "actionRunners",
+    "repositoryRunners",
+    ["example-owner", "example", {"disabled": false}],
+    "GET",
+    "/git/api/v1/repos/example-owner/example/actions/runners?disabled=false",
+    null,
+    200,
+    {"total_count": 17, "runners": [{"id": 17, "name": "fixture", "status": "fixture"}]}
+  ],
+  "getRepoRunner": [
+    "actionRunners",
+    "repositoryRunner",
+    ["example-owner", "example", 17],
+    "GET",
+    "/git/api/v1/repos/example-owner/example/actions/runners/17",
+    null,
+    200,
+    {"id": 17, "name": "fixture", "status": "fixture"}
+  ],
+  "repoCreateRunnerRegistrationToken": [
+    "actionRunners",
+    "createRepositoryRegistrationToken",
+    ["example-owner", "example"],
+    "POST",
+    "/git/api/v1/repos/example-owner/example/actions/runners/registration-token",
+    null,
+    200,
+    {"token": "fixture-registration-token"}
+  ],
+  "updateRepoRunner": [
+    "actionRunners",
+    "updateRepositoryRunner",
+    ["example-owner", "example", 17, {"disabled": true}],
+    "PATCH",
+    "/git/api/v1/repos/example-owner/example/actions/runners/17",
+    {"disabled": true},
+    200,
+    {"id": 17, "name": "fixture", "status": "fixture"}
+  ],
+  "deleteRepoRunner": [
+    "actionRunners",
+    "deleteRepositoryRunner",
+    ["example-owner", "example", 17],
+    "DELETE",
+    "/git/api/v1/repos/example-owner/example/actions/runners/17",
+    null,
+    204,
+    null
+  ],
+  "getOrgRunners": [
+    "actionRunners",
+    "organizationRunners",
+    ["fixture", {"disabled": false}],
+    "GET",
+    "/git/api/v1/orgs/fixture/actions/runners?disabled=false",
+    null,
+    200,
+    {"total_count": 17, "runners": [{"id": 17, "name": "fixture", "status": "fixture"}]}
+  ],
+  "getOrgRunner": [
+    "actionRunners",
+    "organizationRunner",
+    ["fixture", 17],
+    "GET",
+    "/git/api/v1/orgs/fixture/actions/runners/17",
+    null,
+    200,
+    {"id": 17, "name": "fixture", "status": "fixture"}
+  ],
+  "orgCreateRunnerRegistrationToken": [
+    "actionRunners",
+    "createOrganizationRegistrationToken",
+    ["fixture"],
+    "POST",
+    "/git/api/v1/orgs/fixture/actions/runners/registration-token",
+    null,
+    200,
+    {"token": "fixture-registration-token"}
+  ],
+  "updateOrgRunner": [
+    "actionRunners",
+    "updateOrganizationRunner",
+    ["fixture", 17, {"disabled": true}],
+    "PATCH",
+    "/git/api/v1/orgs/fixture/actions/runners/17",
+    {"disabled": true},
+    200,
+    {"id": 17, "name": "fixture", "status": "fixture"}
+  ],
+  "deleteOrgRunner": [
+    "actionRunners",
+    "deleteOrganizationRunner",
+    ["fixture", 17],
+    "DELETE",
+    "/git/api/v1/orgs/fixture/actions/runners/17",
+    null,
+    204,
+    null
+  ],
+  "getUserRunners": [
+    "actionRunners",
+    "userRunners",
+    [{"disabled": false}],
+    "GET",
+    "/git/api/v1/user/actions/runners?disabled=false",
+    null,
+    200,
+    {"total_count": 17, "runners": [{"id": 17, "name": "fixture", "status": "fixture"}]}
+  ],
+  "getUserRunner": [
+    "actionRunners",
+    "userRunner",
+    [17],
+    "GET",
+    "/git/api/v1/user/actions/runners/17",
+    null,
+    200,
+    {"id": 17, "name": "fixture", "status": "fixture"}
+  ],
+  "userCreateRunnerRegistrationToken": [
+    "actionRunners",
+    "createUserRegistrationToken",
+    [],
+    "POST",
+    "/git/api/v1/user/actions/runners/registration-token",
+    null,
+    200,
+    {"token": "fixture-registration-token"}
+  ],
+  "updateUserRunner": [
+    "actionRunners",
+    "updateUserRunner",
+    [17, {"disabled": true}],
+    "PATCH",
+    "/git/api/v1/user/actions/runners/17",
+    {"disabled": true},
+    200,
+    {"id": 17, "name": "fixture", "status": "fixture"}
+  ],
+  "deleteUserRunner": [
+    "actionRunners",
+    "deleteUserRunner",
+    [17],
+    "DELETE",
+    "/git/api/v1/user/actions/runners/17",
+    null,
+    204,
+    null
+  ],
+  "getAdminRunners": [
+    "actionRunners",
+    "adminRunners",
+    [{"disabled": false}],
+    "GET",
+    "/git/api/v1/admin/actions/runners?disabled=false",
+    null,
+    200,
+    {"total_count": 17, "runners": [{"id": 17, "name": "fixture", "status": "fixture"}]}
+  ],
+  "getAdminRunner": [
+    "actionRunners",
+    "adminRunner",
+    [17],
+    "GET",
+    "/git/api/v1/admin/actions/runners/17",
+    null,
+    200,
+    {"id": 17, "name": "fixture", "status": "fixture"}
+  ],
+  "adminCreateRunnerRegistrationToken": [
+    "actionRunners",
+    "createAdminRegistrationToken",
+    [],
+    "POST",
+    "/git/api/v1/admin/actions/runners/registration-token",
+    null,
+    200,
+    {"token": "fixture-registration-token"}
+  ],
+  "updateAdminRunner": [
+    "actionRunners",
+    "updateAdminRunner",
+    [17, {"disabled": true}],
+    "PATCH",
+    "/git/api/v1/admin/actions/runners/17",
+    {"disabled": true},
+    200,
+    {"id": 17, "name": "fixture", "status": "fixture"}
+  ],
+  "deleteAdminRunner": [
+    "actionRunners",
+    "deleteAdminRunner",
+    [17],
+    "DELETE",
+    "/git/api/v1/admin/actions/runners/17",
+    null,
+    204,
+    null
+  ]
+}

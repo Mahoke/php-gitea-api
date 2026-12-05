@@ -1,0 +1,42 @@
+{
+  "getGeneralAPISettings": [
+    "settings",
+    "api",
+    [],
+    "GET",
+    "/git/api/v1/settings/api",
+    null,
+    200,
+    {"default_git_trees_per_page": 17, "default_max_blob_size": 17}
+  ],
+  "getGeneralAttachmentSettings": [
+    "settings",
+    "attachments",
+    [],
+    "GET",
+    "/git/api/v1/settings/attachment",
+    null,
+    200,
+    {"allowed_types": "fixture", "enabled": true}
+  ],
+  "getGeneralRepositorySettings": [
+    "settings",
+    "repositories",
+    [],
+    "GET",
+    "/git/api/v1/settings/repository",
+    null,
+    200,
+    {"http_git_disabled": true, "lfs_disabled": true}
+  ],
+  "getGeneralUISettings": [
+    "settings",
+    "ui",
+    [],
+    "GET",
+    "/git/api/v1/settings/ui",
+    null,
+    200,
+    {"allowed_reactions": ["fixture"], "custom_emojis": ["fixture"]}
+  ]
+}

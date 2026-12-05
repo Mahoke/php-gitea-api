@@ -1,0 +1,326 @@
+{
+  "repoListBranches": [
+    "branches",
+    ["test owner", "example", {"page": 2, "limit": 10, "q": "test filter"}],
+    "GET",
+    "/git/api/v1/repos/test%20owner/example/branches?page=2&limit=10&q=test%20filter",
+    null,
+    200,
+    [{"name": "fixture"}]
+  ],
+  "repoGetBranch": [
+    "branch",
+    ["test owner", "example", "release/production"],
+    "GET",
+    "/git/api/v1/repos/test%20owner/example/branches/release/production",
+    null,
+    200,
+    {"name": "fixture"}
+  ],
+  "repoListBranchProtection": [
+    "branchProtections",
+    ["test owner", "example"],
+    "GET",
+    "/git/api/v1/repos/test%20owner/example/branch_protections",
+    null,
+    200,
+    [{"approvals_whitelist_teams": ["fixture"], "approvals_whitelist_username": ["fixture"]}]
+  ],
+  "repoGetBranchProtection": [
+    "branchProtection",
+    ["test owner", "example", "fixture"],
+    "GET",
+    "/git/api/v1/repos/test%20owner/example/branch_protections/fixture",
+    null,
+    200,
+    {"approvals_whitelist_teams": ["fixture"], "approvals_whitelist_username": ["fixture"]}
+  ],
+  "repoListTagProtection": [
+    "tagProtections",
+    ["test owner", "example"],
+    "GET",
+    "/git/api/v1/repos/test%20owner/example/tag_protections",
+    null,
+    200,
+    [{"id": 17}]
+  ],
+  "repoGetTagProtection": [
+    "tagProtection",
+    ["test owner", "example", 17],
+    "GET",
+    "/git/api/v1/repos/test%20owner/example/tag_protections/17",
+    null,
+    200,
+    {"id": 17}
+  ],
+  "repoListTags": [
+    "tags",
+    ["test owner", "example", {"page": 2, "limit": 10}],
+    "GET",
+    "/git/api/v1/repos/test%20owner/example/tags?page=2&limit=10",
+    null,
+    200,
+    [{"id": "fixture", "name": "fixture"}]
+  ],
+  "repoGetTag": [
+    "tag",
+    ["test owner", "example", "release/v1"],
+    "GET",
+    "/git/api/v1/repos/test%20owner/example/tags/release/v1",
+    null,
+    200,
+    {"id": "fixture", "name": "fixture"}
+  ],
+  "repoGetAllCommits": [
+    "commits",
+    ["test owner", "example", {"page": 2, "limit": 10, "verification": false, "path": "docs/a b"}],
+    "GET",
+    "/git/api/v1/repos/test%20owner/example/commits?page=2&limit=10&verification=false&path=docs%2Fa%20b",
+    null,
+    200,
+    [{"sha": "fixture"}]
+  ],
+  "repoGetSingleCommit": [
+    "commit",
+    ["test owner", "example", "deadbeef", {"verification": false}],
+    "GET",
+    "/git/api/v1/repos/test%20owner/example/git/commits/deadbeef?verification=false",
+    null,
+    200,
+    {"sha": "fixture"}
+  ],
+  "repoGetCombinedStatusByRef": [
+    "combinedStatus",
+    ["test owner", "example", "heads/release/production", {"page": 2, "limit": 10}],
+    "GET",
+    "/git/api/v1/repos/test%20owner/example/commits/heads/release/production/status?page=2&limit=10",
+    null,
+    200,
+    {"sha": "fixture", "state": "pending", "statuses": [{"id": 17}], "total_count": 17}
+  ],
+  "repoListStatusesByRef": [
+    "statusesByRef",
+    ["test owner", "example", "heads/release/production", {"page": 2, "limit": 10}],
+    "GET",
+    "/git/api/v1/repos/test%20owner/example/commits/heads/release/production/statuses?page=2&limit=10",
+    null,
+    200,
+    [{"id": 17}]
+  ],
+  "repoListStatuses": [
+    "statuses",
+    ["test owner", "example", "deadbeef", {"page": 2, "limit": 10}],
+    "GET",
+    "/git/api/v1/repos/test%20owner/example/statuses/deadbeef?page=2&limit=10",
+    null,
+    200,
+    [{"id": 17}]
+  ],
+  "repoCompareDiff": [
+    "compare",
+    ["test owner", "example", "main...release/production", {"verification": false}],
+    "GET",
+    "/git/api/v1/repos/test%20owner/example/compare/main...release/production?verification=false",
+    null,
+    200,
+    {"commits": [{"sha": "fixture"}], "total_commits": 17}
+  ],
+  "repoDownloadCommitDiffOrPatch": [
+    "commitDiff",
+    ["test owner", "example", "deadbeef", "patch"],
+    "GET",
+    "/git/api/v1/repos/test%20owner/example/git/commits/deadbeef.patch",
+    null,
+    200,
+    "text fixture"
+  ],
+  "repoGetArchive": [
+    "archive",
+    ["test owner", "example", "release/production.zip", {"path": ["docs/a b", "README.md"]}],
+    "GET",
+    "/git/api/v1/repos/test%20owner/example/archive/release/production.zip?path=docs%2Fa%20b&path=README.md",
+    null,
+    200,
+    "binary\u0000fixture\n"
+  ],
+  "repoListAllGitRefs": [
+    "refs",
+    ["test owner", "example"],
+    "GET",
+    "/git/api/v1/repos/test%20owner/example/git/refs",
+    null,
+    200,
+    [{"ref": "fixture"}]
+  ],
+  "repoListGitRefs": [
+    "refsMatching",
+    ["test owner", "example", "heads/release/production"],
+    "GET",
+    "/git/api/v1/repos/test%20owner/example/git/refs/heads/release/production",
+    null,
+    200,
+    [{"ref": "fixture"}]
+  ],
+  "GetBlob": [
+    "blob",
+    ["test owner", "example", "deadbeef"],
+    "GET",
+    "/git/api/v1/repos/test%20owner/example/git/blobs/deadbeef",
+    null,
+    200,
+    {"sha": "fixture", "content": "Zml4dHVyZQo=", "size": 17}
+  ],
+  "GetTree": [
+    "tree",
+    ["test owner", "example", "deadbeef", {"page": 2, "per_page": 10, "recursive": true}],
+    "GET",
+    "/git/api/v1/repos/test%20owner/example/git/trees/deadbeef?page=2&per_page=10&recursive=true",
+    null,
+    200,
+    {"sha": "fixture", "tree": [{"sha": "fixture", "path": "fixture", "size": 17}], "total_count": 17}
+  ],
+  "GetAnnotatedTag": [
+    "annotatedTag",
+    ["test owner", "example", "deadbeef"],
+    "GET",
+    "/git/api/v1/repos/test%20owner/example/git/tags/deadbeef",
+    null,
+    200,
+    {"sha": "fixture"}
+  ],
+  "repoGetNote": [
+    "note",
+    ["test owner", "example", "deadbeef", {"verification": false}],
+    "GET",
+    "/git/api/v1/repos/test%20owner/example/git/notes/deadbeef?verification=false",
+    null,
+    200,
+    {"commit": {"sha": "fixture"}, "message": "fixture"}
+  ],
+  "repoCreateBranch": [
+    "createBranch",
+    ["test owner", "example", {"new_branch_name": "fixture"}],
+    "POST",
+    "/git/api/v1/repos/test%20owner/example/branches",
+    {"new_branch_name": "fixture"},
+    201,
+    {"name": "fixture"}
+  ],
+  "repoUpdateBranch": [
+    "updateBranch",
+    ["test owner", "example", "release/production", {"new_commit_id": "fixture"}],
+    "PUT",
+    "/git/api/v1/repos/test%20owner/example/branches/release/production",
+    {"new_commit_id": "fixture"},
+    204,
+    null
+  ],
+  "repoRenameBranch": [
+    "renameBranch",
+    ["test owner", "example", "release/production", {"name": "fixture"}],
+    "PATCH",
+    "/git/api/v1/repos/test%20owner/example/branches/release/production",
+    {"name": "fixture"},
+    204,
+    null
+  ],
+  "repoDeleteBranch": [
+    "deleteBranch",
+    ["test owner", "example", "release/production"],
+    "DELETE",
+    "/git/api/v1/repos/test%20owner/example/branches/release/production",
+    null,
+    204,
+    null
+  ],
+  "repoCreateBranchProtection": [
+    "createBranchProtection",
+    ["test owner", "example", {"approvals_whitelist_teams": ["fixture"], "approvals_whitelist_username": ["fixture"]}],
+    "POST",
+    "/git/api/v1/repos/test%20owner/example/branch_protections",
+    {"approvals_whitelist_teams": ["fixture"], "approvals_whitelist_username": ["fixture"]},
+    201,
+    {"approvals_whitelist_teams": ["fixture"], "approvals_whitelist_username": ["fixture"]}
+  ],
+  "repoEditBranchProtection": [
+    "updateBranchProtection",
+    ["test owner", "example", "fixture", {"approvals_whitelist_teams": ["fixture"], "approvals_whitelist_username": ["fixture"]}],
+    "PATCH",
+    "/git/api/v1/repos/test%20owner/example/branch_protections/fixture",
+    {"approvals_whitelist_teams": ["fixture"], "approvals_whitelist_username": ["fixture"]},
+    200,
+    {"approvals_whitelist_teams": ["fixture"], "approvals_whitelist_username": ["fixture"]}
+  ],
+  "repoDeleteBranchProtection": [
+    "deleteBranchProtection",
+    ["test owner", "example", "fixture"],
+    "DELETE",
+    "/git/api/v1/repos/test%20owner/example/branch_protections/fixture",
+    null,
+    204,
+    null
+  ],
+  "repoUpdateBranchProtectionPriories": [
+    "reorderBranchProtections",
+    ["test owner", "example", {"ids": [17]}],
+    "POST",
+    "/git/api/v1/repos/test%20owner/example/branch_protections/priority",
+    {"ids": [17]},
+    204,
+    null
+  ],
+  "repoCreateTagProtection": [
+    "createTagProtection",
+    ["test owner", "example", {"name_pattern": "fixture", "whitelist_teams": ["fixture"]}],
+    "POST",
+    "/git/api/v1/repos/test%20owner/example/tag_protections",
+    {"name_pattern": "fixture", "whitelist_teams": ["fixture"]},
+    201,
+    {"id": 17}
+  ],
+  "repoEditTagProtection": [
+    "updateTagProtection",
+    ["test owner", "example", 17, {"name_pattern": "fixture", "whitelist_teams": ["fixture"]}],
+    "PATCH",
+    "/git/api/v1/repos/test%20owner/example/tag_protections/17",
+    {"name_pattern": "fixture", "whitelist_teams": ["fixture"]},
+    200,
+    {"id": 17}
+  ],
+  "repoDeleteTagProtection": [
+    "deleteTagProtection",
+    ["test owner", "example", 17],
+    "DELETE",
+    "/git/api/v1/repos/test%20owner/example/tag_protections/17",
+    null,
+    204,
+    null
+  ],
+  "repoCreateTag": [
+    "createTag",
+    ["test owner", "example", {"tag_name": "fixture"}],
+    "POST",
+    "/git/api/v1/repos/test%20owner/example/tags",
+    {"tag_name": "fixture"},
+    200,
+    {"id": "fixture", "name": "fixture"}
+  ],
+  "repoDeleteTag": [
+    "deleteTag",
+    ["test owner", "example", "release/v1"],
+    "DELETE",
+    "/git/api/v1/repos/test%20owner/example/tags/release/v1",
+    null,
+    204,
+    null
+  ],
+  "repoCreateStatus": [
+    "createStatus",
+    ["test owner", "example", "deadbeef", {"state": "pending"}],
+    "POST",
+    "/git/api/v1/repos/test%20owner/example/statuses/deadbeef",
+    {"state": "pending"},
+    201,
+    {"id": 17}
+  ]
+}

@@ -1,0 +1,26 @@
+name: Tests and code quality
+on: [push, pull_request]
+permissions:
+  contents: read
+jobs:
+  tests:
+    runs-on: ubuntu-latest
+    strategy:
+      matrix:
+        php: ['8.3', '8.4', '8.5', '8.6']
+    steps:
+      - uses: actions/checkout@v6
+      - uses: shivammathur/setup-php@v2
+        with:
+          php-version: ${{ matrix.php }}
+          coverage: none
+          tools: composer:v2
+      - run: composer validate --strict
+      - run: composer update --no-interaction --prefer-dist
+      - name: Run PHPUnit
+        run: composer test
+      - name: Check formatting with PHP CS Fixer
+        if: matrix.php == '8.3'
+        run: composer quality
+      - name: Run PHPStan
+        run: composer analyse

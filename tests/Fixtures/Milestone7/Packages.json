@@ -1,0 +1,102 @@
+{
+  "listPackages": [
+    "packages",
+    "all",
+    ["fixture", {"page": 2, "limit": 10, "q": "fixture search"}],
+    "GET",
+    "/git/api/v1/packages/fixture?page=2&limit=10&q=fixture%20search",
+    null,
+    200,
+    [{"id": 17, "name": "fixture", "owner": {"id": 17, "login": "fixture", "full_name": "fixture"}}]
+  ],
+  "listPackageVersions": [
+    "packages",
+    "versions",
+    ["fixture", "generic", "example package", {"page": 2, "limit": 10}],
+    "GET",
+    "/git/api/v1/packages/fixture/generic/example%20package?page=2&limit=10",
+    null,
+    200,
+    [{"id": 17, "name": "fixture", "owner": {"id": 17, "login": "fixture", "full_name": "fixture"}}]
+  ],
+  "getLatestPackageVersion": [
+    "packages",
+    "latest",
+    ["fixture", "generic", "example package"],
+    "GET",
+    "/git/api/v1/packages/fixture/generic/example%20package/-/latest",
+    null,
+    200,
+    {"id": 17, "name": "fixture", "owner": {"id": 17, "login": "fixture", "full_name": "fixture"}}
+  ],
+  "getPackage": [
+    "packages",
+    "show",
+    ["fixture", "generic", "example package", "v1.2.3+build"],
+    "GET",
+    "/git/api/v1/packages/fixture/generic/example%20package/v1.2.3%2Bbuild",
+    null,
+    200,
+    {"id": 17, "name": "fixture", "owner": {"id": 17, "login": "fixture", "full_name": "fixture"}}
+  ],
+  "listPackageFiles": [
+    "packages",
+    "files",
+    ["fixture", "generic", "example package", "v1.2.3+build"],
+    "GET",
+    "/git/api/v1/packages/fixture/generic/example%20package/v1.2.3%2Bbuild/files",
+    null,
+    200,
+    [{"id": 17, "name": "fixture"}]
+  ],
+  "deletePackage": [
+    "packages",
+    "delete",
+    ["fixture", "generic", "example package"],
+    "DELETE",
+    "/git/api/v1/packages/fixture/generic/example%20package",
+    null,
+    204,
+    null
+  ],
+  "deletePackageVersion": [
+    "packages",
+    "deleteVersion",
+    ["fixture", "generic", "example package", "v1.2.3+build"],
+    "DELETE",
+    "/git/api/v1/packages/fixture/generic/example%20package/v1.2.3%2Bbuild",
+    null,
+    204,
+    null
+  ],
+  "linkPackage": [
+    "packages",
+    "link",
+    ["fixture", "generic", "example package", "fixture"],
+    "POST",
+    "/git/api/v1/packages/fixture/generic/example%20package/-/link/fixture",
+    null,
+    201,
+    null
+  ],
+  "unlinkPackage": [
+    "packages",
+    "unlink",
+    ["fixture", "generic", "example package"],
+    "POST",
+    "/git/api/v1/packages/fixture/generic/example%20package/-/unlink",
+    null,
+    201,
+    null
+  ],
+  "adminListPackages": [
+    "packages",
+    "adminPackages",
+    [{"page": 2, "limit": 10, "q": "fixture search"}],
+    "GET",
+    "/git/api/v1/admin/packages?page=2&limit=10&q=fixture%20search",
+    null,
+    200,
+    [{"id": 17, "name": "fixture", "owner": {"id": 17, "login": "fixture", "full_name": "fixture"}}]
+  ]
+}

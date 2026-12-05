@@ -1,0 +1,152 @@
+{
+  "issueGetRepoComments": [
+    "issueComments",
+    "forRepository",
+    ["example-owner", "example", {"page": 2, "limit": 10, "since": "2026-01-01T00:00:00Z"}],
+    "GET",
+    "/git/api/v1/repos/example-owner/example/issues/comments?page=2&limit=10&since=2026-01-01T00%3A00%3A00Z",
+    null,
+    200,
+    [{"id": 17, "body": "fixture"}]
+  ],
+  "issueGetComments": [
+    "issueComments",
+    "forIssue",
+    ["example-owner", "example", 17, {"since": "2026-01-01T00:00:00Z"}],
+    "GET",
+    "/git/api/v1/repos/example-owner/example/issues/17/comments?since=2026-01-01T00%3A00%3A00Z",
+    null,
+    200,
+    [{"id": 17, "body": "fixture"}]
+  ],
+  "issueGetCommentsAndTimeline": [
+    "issueComments",
+    "timeline",
+    ["example-owner", "example", 17, {"page": 2, "limit": 10, "since": "2026-01-01T00:00:00Z"}],
+    "GET",
+    "/git/api/v1/repos/example-owner/example/issues/17/timeline?page=2&limit=10&since=2026-01-01T00%3A00%3A00Z",
+    null,
+    200,
+    [{"id": 17, "body": "fixture"}]
+  ],
+  "issueGetComment": [
+    "issueComments",
+    "show",
+    ["example-owner", "example", 17],
+    "GET",
+    "/git/api/v1/repos/example-owner/example/issues/comments/17",
+    null,
+    200,
+    {"id": 17, "body": "fixture"}
+  ],
+  "issueGetComment-empty": [
+    "issueComments",
+    "show",
+    ["example-owner", "example", 17],
+    "GET",
+    "/git/api/v1/repos/example-owner/example/issues/comments/17",
+    null,
+    204,
+    null
+  ],
+  "issueGetCommentReactions": [
+    "issueComments",
+    "reactions",
+    ["example-owner", "example", 17],
+    "GET",
+    "/git/api/v1/repos/example-owner/example/issues/comments/17/reactions",
+    null,
+    200,
+    [{"content": "fixture"}]
+  ],
+  "issueCreateComment": [
+    "issueComments",
+    "create",
+    ["example-owner", "example", 17, {"body": "fixture"}],
+    "POST",
+    "/git/api/v1/repos/example-owner/example/issues/17/comments",
+    {"body": "fixture"},
+    201,
+    {"id": 17, "body": "fixture"}
+  ],
+  "issueEditComment": [
+    "issueComments",
+    "update",
+    ["example-owner", "example", 17, {"body": "fixture"}],
+    "PATCH",
+    "/git/api/v1/repos/example-owner/example/issues/comments/17",
+    {"body": "fixture"},
+    200,
+    {"id": 17, "body": "fixture"}
+  ],
+  "issueEditComment-empty": [
+    "issueComments",
+    "update",
+    ["example-owner", "example", 17, {"body": "fixture"}],
+    "PATCH",
+    "/git/api/v1/repos/example-owner/example/issues/comments/17",
+    {"body": "fixture"},
+    204,
+    null
+  ],
+  "issueDeleteComment": [
+    "issueComments",
+    "delete",
+    ["example-owner", "example", 17],
+    "DELETE",
+    "/git/api/v1/repos/example-owner/example/issues/comments/17",
+    null,
+    204,
+    null
+  ],
+  "issueEditCommentDeprecated": [
+    "issueComments",
+    "updateByIssue",
+    ["example-owner", "example", 17, 17, {"body": "fixture"}],
+    "PATCH",
+    "/git/api/v1/repos/example-owner/example/issues/17/comments/17",
+    {"body": "fixture"},
+    200,
+    {"id": 17, "body": "fixture"}
+  ],
+  "issueEditCommentDeprecated-empty": [
+    "issueComments",
+    "updateByIssue",
+    ["example-owner", "example", 17, 17, {"body": "fixture"}],
+    "PATCH",
+    "/git/api/v1/repos/example-owner/example/issues/17/comments/17",
+    {"body": "fixture"},
+    204,
+    null
+  ],
+  "issueDeleteCommentDeprecated": [
+    "issueComments",
+    "deleteByIssue",
+    ["example-owner", "example", 17, 17],
+    "DELETE",
+    "/git/api/v1/repos/example-owner/example/issues/17/comments/17",
+    null,
+    204,
+    null
+  ],
+  "issuePostCommentReaction": [
+    "issueComments",
+    "addReaction",
+    ["example-owner", "example", 17, {"content": "fixture"}],
+    "POST",
+    "/git/api/v1/repos/example-owner/example/issues/comments/17/reactions",
+    {"content": "fixture"},
+    200,
+    {"content": "fixture"}
+  ],
+  "issueDeleteCommentReaction": [
+    "issueComments",
+    "removeReaction",
+    ["example-owner", "example", 17, {"content": "fixture"}],
+    "DELETE",
+    "/git/api/v1/repos/example-owner/example/issues/comments/17/reactions",
+    {"content": "fixture"},
+    204,
+    null
+  ]
+}

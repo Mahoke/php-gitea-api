@@ -1,0 +1,4252 @@
+{
+  "errors": {
+    "APIError": {
+      "fixture_model": "APIError"
+    }
+  },
+  "models": {
+    "APIError": {
+      "message": "Gitea could not complete this request.",
+      "url": "https://gitea.example/api/swagger"
+    },
+    "AccessToken": {
+      "created_at": "2026-07-14T09:30:00Z",
+      "id": 17,
+      "last_used_at": "2026-07-14T09:30:00Z",
+      "name": "dashboard-reader",
+      "scopes": [
+        "read:repository"
+      ],
+      "sha1": "6412ed9b309dbfa094412efae0416bb4815b9852",
+      "token_last_eight": "adc8f742"
+    },
+    "ActionArtifact": {
+      "archive_download_url": "https://gitea.example/studio/weather-station",
+      "created_at": "2026-07-14T09:30:00Z",
+      "expired": false,
+      "expires_at": "2026-07-14T09:30:00Z",
+      "id": 17,
+      "name": "dashboard-linux-x64",
+      "size_in_bytes": 42863,
+      "updated_at": "2026-07-14T09:30:00Z",
+      "url": "https://gitea.example/studio/weather-station",
+      "workflow_run": {
+        "fixture_model": "ActionWorkflowRun"
+      }
+    },
+    "ActionArtifactsResponse": {
+      "artifacts": [
+        {
+          "fixture_model": "ActionArtifact"
+        }
+      ],
+      "total_count": 2
+    },
+    "ActionRunner": {
+      "busy": true,
+      "disabled": false,
+      "ephemeral": true,
+      "id": 17,
+      "labels": [
+        {
+          "fixture_model": "ActionRunnerLabel"
+        }
+      ],
+      "name": "weather-station",
+      "status": "completed"
+    },
+    "ActionRunnerLabel": {
+      "id": 17,
+      "name": "weather-station",
+      "type": "file"
+    },
+    "ActionRunnersResponse": {
+      "runners": [
+        {
+          "fixture_model": "ActionRunner"
+        }
+      ],
+      "total_count": 2
+    },
+    "ActionTask": {
+      "created_at": "2026-07-14T09:30:00Z",
+      "display_title": "Deploy sensor dashboard",
+      "event": "workflow_dispatch",
+      "head_branch": "release/production",
+      "head_sha": "6412ed9b309dbfa094412efae0416bb4815b9852",
+      "id": 17,
+      "name": "weather-station",
+      "run_number": 17,
+      "run_started_at": "2026-07-14T09:30:00Z",
+      "status": "completed",
+      "updated_at": "2026-07-14T09:30:00Z",
+      "url": "https://gitea.example/studio/weather-station",
+      "workflow_id": "deploy.yml"
+    },
+    "ActionTaskResponse": {
+      "total_count": 2,
+      "workflow_runs": [
+        {
+          "fixture_model": "ActionTask"
+        }
+      ]
+    },
+    "ActionVariable": {
+      "data": "Data",
+      "description": "Weather station dashboard and sensor collector.",
+      "name": "weather-station",
+      "owner_id": 17,
+      "repo_id": 17
+    },
+    "ActionWorkflow": {
+      "badge_url": "https://gitea.example/studio/weather-station",
+      "created_at": "2026-07-14T09:30:00Z",
+      "deleted_at": "2026-07-14T09:30:00Z",
+      "html_url": "https://gitea.example/studio/weather-station",
+      "id": "deploy.yml",
+      "name": "Deploy",
+      "path": ".gitea/workflows/deploy.yml",
+      "state": "active",
+      "updated_at": "2026-07-14T09:30:00Z",
+      "url": "https://gitea.example/studio/weather-station"
+    },
+    "ActionWorkflowJob": {
+      "completed_at": "2026-07-14T09:30:00Z",
+      "conclusion": "success",
+      "created_at": "2026-07-14T09:30:00Z",
+      "head_branch": "release/production",
+      "head_sha": "6412ed9b309dbfa094412efae0416bb4815b9852",
+      "html_url": "https://gitea.example/studio/weather-station",
+      "id": 17,
+      "labels": [
+        "Labels"
+      ],
+      "name": "deploy-staging",
+      "run_attempt": 17,
+      "run_id": 17,
+      "run_url": "https://gitea.example/studio/weather-station",
+      "runner_id": 17,
+      "runner_name": "linux-x64",
+      "started_at": "2026-07-14T09:30:00Z",
+      "status": "completed",
+      "steps": [
+        {
+          "fixture_model": "ActionWorkflowStep"
+        }
+      ],
+      "url": "https://gitea.example/studio/weather-station"
+    },
+    "ActionWorkflowJobsResponse": {
+      "jobs": [
+        {
+          "fixture_model": "ActionWorkflowJob"
+        }
+      ],
+      "total_count": 2
+    },
+    "ActionWorkflowResponse": {
+      "total_count": 2,
+      "workflows": [
+        {
+          "fixture_model": "ActionWorkflow"
+        }
+      ]
+    },
+    "ActionWorkflowRun": {
+      "actor": {
+        "fixture_model": "User"
+      },
+      "artifacts_url": "https://gitea.example/studio/weather-station",
+      "cancel_url": "https://gitea.example/studio/weather-station",
+      "completed_at": "2026-07-14T09:30:00Z",
+      "conclusion": "success",
+      "created_at": "2026-07-14T09:30:00Z",
+      "display_title": "Deploy sensor dashboard",
+      "event": "workflow_dispatch",
+      "head_branch": "release/production",
+      "head_repository": {
+        "fixture_model": "Repository"
+      },
+      "head_sha": "6412ed9b309dbfa094412efae0416bb4815b9852",
+      "html_url": "https://gitea.example/studio/weather-station",
+      "id": 17,
+      "jobs_url": "https://gitea.example/studio/weather-station",
+      "logs_url": "https://gitea.example/studio/weather-station",
+      "path": ".gitea/workflows/deploy.yml",
+      "previous_attempt_url": null,
+      "pull_requests": [
+        {
+          "fixture_model": "PullRequestMinimal"
+        }
+      ],
+      "repository": {
+        "fixture_model": "Repository"
+      },
+      "repository_id": 17,
+      "rerun_url": "https://gitea.example/studio/weather-station",
+      "run_attempt": 1,
+      "run_number": 17,
+      "started_at": "2026-07-14T09:30:00Z",
+      "status": "completed",
+      "trigger_actor": {
+        "fixture_model": "User"
+      },
+      "updated_at": "2026-07-14T09:30:00Z",
+      "url": "https://gitea.example/studio/weather-station"
+    },
+    "ActionWorkflowRunsResponse": {
+      "total_count": 2,
+      "workflow_runs": [
+        {
+          "fixture_model": "ActionWorkflowRun"
+        }
+      ]
+    },
+    "ActionWorkflowStep": {
+      "completed_at": "2026-07-14T09:30:00Z",
+      "conclusion": "success",
+      "name": "Publish dashboard",
+      "number": 17,
+      "started_at": "2026-07-14T09:30:00Z",
+      "status": "completed"
+    },
+    "Activity": {
+      "act_user": {
+        "fixture_model": "User"
+      },
+      "act_user_id": 17,
+      "comment": {
+        "fixture_model": "Comment"
+      },
+      "comment_id": 17,
+      "content": "Fixture content for the weather station.",
+      "created": "2026-07-14T09:30:00Z",
+      "id": 17,
+      "is_private": true,
+      "op_type": "create_repo",
+      "ref_name": "Ref name",
+      "repo": {
+        "fixture_model": "Repository"
+      },
+      "repo_id": 17,
+      "user_id": 17
+    },
+    "AddCollaboratorOption": {
+      "permission": "read"
+    },
+    "AddTimeOption": {
+      "created": "2026-07-14T09:30:00Z",
+      "time": 17,
+      "user_name": "User name"
+    },
+    "AnnotatedTag": {
+      "message": "Add sensor calibration workflow",
+      "object": {
+        "fixture_model": "AnnotatedTagObject"
+      },
+      "sha": "6412ed9b309dbfa094412efae0416bb4815b9852",
+      "tag": "Tag",
+      "tagger": {
+        "fixture_model": "CommitUser"
+      },
+      "url": "https://gitea.example/studio/weather-station",
+      "verification": {
+        "fixture_model": "PayloadCommitVerification"
+      }
+    },
+    "AnnotatedTagObject": {
+      "sha": "6412ed9b309dbfa094412efae0416bb4815b9852",
+      "type": "file",
+      "url": "https://gitea.example/studio/weather-station"
+    },
+    "ApplyDiffPatchFileOptions": {
+      "author": {
+        "fixture_model": "Identity"
+      },
+      "branch": "release/production",
+      "committer": {
+        "fixture_model": "Identity"
+      },
+      "content": "Fixture content for the weather station.",
+      "dates": {
+        "fixture_model": "CommitDateOptions"
+      },
+      "force_push": true,
+      "message": "Add sensor calibration workflow",
+      "new_branch": "New branch",
+      "signoff": true
+    },
+    "Attachment": {
+      "browser_download_url": "https://gitea.example/studio/weather-station",
+      "created_at": "2026-07-14T09:30:00Z",
+      "download_count": 2,
+      "id": 17,
+      "name": "weather-station",
+      "size": 17,
+      "uuid": "Uuid"
+    },
+    "Badge": {
+      "description": "Weather station dashboard and sensor collector.",
+      "id": 17,
+      "image_url": "https://gitea.example/studio/weather-station",
+      "slug": "Slug"
+    },
+    "Branch": {
+      "commit": {
+        "fixture_model": "PayloadCommit"
+      },
+      "effective_branch_protection_name": "Effective branch protection name",
+      "enable_status_check": true,
+      "name": "weather-station",
+      "protected": true,
+      "required_approvals": 17,
+      "status_check_contexts": [
+        "Status check contexts"
+      ],
+      "user_can_merge": true,
+      "user_can_push": true
+    },
+    "BranchProtection": {
+      "approvals_whitelist_teams": [
+        "Approvals whitelist teams"
+      ],
+      "approvals_whitelist_username": [
+        "Approvals whitelist username"
+      ],
+      "block_admin_merge_override": true,
+      "block_on_codeowner_reviews": true,
+      "block_on_official_review_requests": true,
+      "block_on_outdated_branch": true,
+      "block_on_rejected_reviews": true,
+      "branch_name": "Branch name",
+      "bypass_allowlist_teams": [
+        "Bypass allowlist teams"
+      ],
+      "bypass_allowlist_usernames": [
+        "Bypass allowlist usernames"
+      ],
+      "created_at": "2026-07-14T09:30:00Z",
+      "dismiss_stale_approvals": true,
+      "enable_approvals_whitelist": true,
+      "enable_bypass_allowlist": true,
+      "enable_force_push": true,
+      "enable_force_push_allowlist": true,
+      "enable_merge_whitelist": true,
+      "enable_push": true,
+      "enable_push_whitelist": true,
+      "enable_status_check": true,
+      "force_push_allowlist_deploy_keys": true,
+      "force_push_allowlist_teams": [
+        "Force push allowlist teams"
+      ],
+      "force_push_allowlist_usernames": [
+        "Force push allowlist usernames"
+      ],
+      "ignore_stale_approvals": true,
+      "merge_whitelist_teams": [
+        "Merge whitelist teams"
+      ],
+      "merge_whitelist_usernames": [
+        "Merge whitelist usernames"
+      ],
+      "priority": 17,
+      "protected_file_patterns": "Protected file patterns",
+      "push_whitelist_deploy_keys": true,
+      "push_whitelist_teams": [
+        "Push whitelist teams"
+      ],
+      "push_whitelist_usernames": [
+        "Push whitelist usernames"
+      ],
+      "require_signed_commits": true,
+      "required_approvals": 17,
+      "rule_name": "Rule name",
+      "status_check_contexts": [
+        "Status check contexts"
+      ],
+      "unprotected_file_patterns": "Unprotected file patterns",
+      "updated_at": "2026-07-14T09:30:00Z"
+    },
+    "ChangeFileOperation": {
+      "content": "Fixture content for the weather station.",
+      "from_path": "From path",
+      "operation": "create",
+      "path": ".gitea/workflows/deploy.yml",
+      "sha": "6412ed9b309dbfa094412efae0416bb4815b9852"
+    },
+    "ChangeFilesOptions": {
+      "author": {
+        "fixture_model": "Identity"
+      },
+      "branch": "release/production",
+      "committer": {
+        "fixture_model": "Identity"
+      },
+      "dates": {
+        "fixture_model": "CommitDateOptions"
+      },
+      "files": [
+        {
+          "fixture_model": "ChangeFileOperation"
+        }
+      ],
+      "force_push": true,
+      "message": "Add sensor calibration workflow",
+      "new_branch": "New branch",
+      "signoff": true
+    },
+    "ChangedFile": {
+      "additions": 17,
+      "changes": 17,
+      "contents_url": "https://gitea.example/studio/weather-station",
+      "deletions": 17,
+      "filename": "dashboard.zip",
+      "html_url": "https://gitea.example/studio/weather-station",
+      "previous_filename": "Previous filename",
+      "raw_url": "https://gitea.example/studio/weather-station",
+      "status": "completed"
+    },
+    "CombinedStatus": {
+      "commit_url": "https://gitea.example/studio/weather-station",
+      "repository": {
+        "fixture_model": "Repository"
+      },
+      "sha": "6412ed9b309dbfa094412efae0416bb4815b9852",
+      "state": "pending",
+      "statuses": [
+        {
+          "fixture_model": "CommitStatus"
+        }
+      ],
+      "total_count": 2,
+      "url": "https://gitea.example/studio/weather-station"
+    },
+    "Comment": {
+      "assets": [
+        {
+          "fixture_model": "Attachment"
+        }
+      ],
+      "body": "Deploy the sensor dashboard to staging.",
+      "created_at": "2026-07-14T09:30:00Z",
+      "html_url": "https://gitea.example/studio/weather-station",
+      "id": 17,
+      "issue_url": "https://gitea.example/studio/weather-station",
+      "original_author": "Original author",
+      "original_author_id": 17,
+      "pull_request_url": "https://gitea.example/studio/weather-station",
+      "updated_at": "2026-07-14T09:30:00Z",
+      "user": {
+        "fixture_model": "User"
+      }
+    },
+    "Commit": {
+      "author": {
+        "fixture_model": "User"
+      },
+      "commit": {
+        "fixture_model": "RepoCommit"
+      },
+      "committer": {
+        "fixture_model": "User"
+      },
+      "created": "2026-07-14T09:30:00Z",
+      "files": [
+        {
+          "fixture_model": "CommitAffectedFiles"
+        }
+      ],
+      "html_url": "https://gitea.example/studio/weather-station",
+      "parents": [
+        {
+          "fixture_model": "CommitMeta"
+        }
+      ],
+      "sha": "6412ed9b309dbfa094412efae0416bb4815b9852",
+      "stats": {
+        "fixture_model": "CommitStats"
+      },
+      "url": "https://gitea.example/studio/weather-station"
+    },
+    "CommitAffectedFiles": {
+      "filename": "dashboard.zip",
+      "status": "completed"
+    },
+    "CommitDateOptions": {
+      "author": "2026-07-14T09:30:00Z",
+      "committer": "2026-07-14T09:30:00Z"
+    },
+    "CommitMeta": {
+      "created": "2026-07-14T09:30:00Z",
+      "sha": "6412ed9b309dbfa094412efae0416bb4815b9852",
+      "url": "https://gitea.example/studio/weather-station"
+    },
+    "CommitStats": {
+      "additions": 17,
+      "deletions": 17,
+      "total": 2
+    },
+    "CommitStatus": {
+      "context": "Context",
+      "created_at": "2026-07-14T09:30:00Z",
+      "creator": {
+        "fixture_model": "User"
+      },
+      "description": "Weather station dashboard and sensor collector.",
+      "id": 17,
+      "status": "pending",
+      "target_url": "https://gitea.example/studio/weather-station",
+      "updated_at": "2026-07-14T09:30:00Z",
+      "url": "https://gitea.example/studio/weather-station"
+    },
+    "CommitUser": {
+      "date": "Date",
+      "email": "morgan@example.invalid",
+      "name": "weather-station"
+    },
+    "Compare": {
+      "commits": [
+        {
+          "fixture_model": "Commit"
+        }
+      ],
+      "total_commits": 17
+    },
+    "ContentsExtResponse": {
+      "dir_contents": [
+        {
+          "fixture_model": "ContentsResponse"
+        }
+      ]
+    },
+    "ContentsResponse": {
+      "_links": {
+        "fixture_model": "FileLinksResponse"
+      },
+      "content": "bmFtZTogRGVwbG95Cm9uOiB3b3JrZmxvd19kaXNwYXRjaApqb2JzOiB7fQo=",
+      "download_url": "https://gitea.example/studio/weather-station",
+      "encoding": "base64",
+      "git_url": "https://gitea.example/studio/weather-station",
+      "html_url": "https://gitea.example/studio/weather-station",
+      "last_author_date": "2026-07-14T09:30:00Z",
+      "last_commit_message": "Last commit message",
+      "last_commit_sha": "6412ed9b309dbfa094412efae0416bb4815b9852",
+      "last_committer_date": "2026-07-14T09:30:00Z",
+      "lfs_oid": "Lfs oid",
+      "lfs_size": 17,
+      "mode": "100644",
+      "name": "deploy.yml",
+      "path": ".gitea/workflows/deploy.yml",
+      "sha": "6412ed9b309dbfa094412efae0416bb4815b9852",
+      "size": 17,
+      "submodule_git_url": null,
+      "target": null,
+      "type": "file",
+      "url": "https://gitea.example/studio/weather-station"
+    },
+    "CreateAccessTokenOption": {
+      "name": "weather-station",
+      "scopes": [
+        "Scopes"
+      ]
+    },
+    "CreateActionWorkflowDispatch": {
+      "inputs": {
+        "PHP": "Bytes"
+      },
+      "ref": "release/production"
+    },
+    "CreateBranchProtectionOption": {
+      "approvals_whitelist_teams": [
+        "Approvals whitelist teams"
+      ],
+      "approvals_whitelist_username": [
+        "Approvals whitelist username"
+      ],
+      "block_admin_merge_override": true,
+      "block_on_codeowner_reviews": true,
+      "block_on_official_review_requests": true,
+      "block_on_outdated_branch": true,
+      "block_on_rejected_reviews": true,
+      "branch_name": "Branch name",
+      "bypass_allowlist_teams": [
+        "Bypass allowlist teams"
+      ],
+      "bypass_allowlist_usernames": [
+        "Bypass allowlist usernames"
+      ],
+      "dismiss_stale_approvals": true,
+      "enable_approvals_whitelist": true,
+      "enable_bypass_allowlist": true,
+      "enable_force_push": true,
+      "enable_force_push_allowlist": true,
+      "enable_merge_whitelist": true,
+      "enable_push": true,
+      "enable_push_whitelist": true,
+      "enable_status_check": true,
+      "force_push_allowlist_deploy_keys": true,
+      "force_push_allowlist_teams": [
+        "Force push allowlist teams"
+      ],
+      "force_push_allowlist_usernames": [
+        "Force push allowlist usernames"
+      ],
+      "ignore_stale_approvals": true,
+      "merge_whitelist_teams": [
+        "Merge whitelist teams"
+      ],
+      "merge_whitelist_usernames": [
+        "Merge whitelist usernames"
+      ],
+      "priority": 17,
+      "protected_file_patterns": "Protected file patterns",
+      "push_whitelist_deploy_keys": true,
+      "push_whitelist_teams": [
+        "Push whitelist teams"
+      ],
+      "push_whitelist_usernames": [
+        "Push whitelist usernames"
+      ],
+      "require_signed_commits": true,
+      "required_approvals": 17,
+      "rule_name": "Rule name",
+      "status_check_contexts": [
+        "Status check contexts"
+      ],
+      "unprotected_file_patterns": "Unprotected file patterns"
+    },
+    "CreateBranchRepoOption": {
+      "new_branch_name": "New branch name",
+      "old_branch_name": "Old branch name",
+      "old_ref_name": "Old ref name"
+    },
+    "CreateDeployKeyTokenOption": {
+      "read_only": true,
+      "title": "Calibrate outdoor sensors"
+    },
+    "CreateEmailOption": {
+      "emails": [
+        "Emails"
+      ]
+    },
+    "CreateFileOptions": {
+      "author": {
+        "fixture_model": "Identity"
+      },
+      "branch": "release/production",
+      "committer": {
+        "fixture_model": "Identity"
+      },
+      "content": "Fixture content for the weather station.",
+      "dates": {
+        "fixture_model": "CommitDateOptions"
+      },
+      "force_push": true,
+      "message": "Add sensor calibration workflow",
+      "new_branch": "New branch",
+      "signoff": true
+    },
+    "CreateForkOption": {
+      "name": "weather-station",
+      "organization": "Organization"
+    },
+    "CreateGPGKeyOption": {
+      "armored_public_key": "Armored public key",
+      "armored_signature": "Armored signature"
+    },
+    "CreateHookOption": {
+      "active": true,
+      "authorization_header": "Authorization header",
+      "branch_filter": "Branch filter",
+      "config": {
+        "fixture_model": "CreateHookOptionConfig"
+      },
+      "events": [
+        "Events"
+      ],
+      "name": "weather-station",
+      "type": "dingtalk"
+    },
+    "CreateHookOptionConfig": {
+      "PHP": "Bytes"
+    },
+    "CreateIssueCommentOption": {
+      "body": "Deploy the sensor dashboard to staging."
+    },
+    "CreateIssueOption": {
+      "assignee": "Assignee",
+      "assignees": [
+        "Assignees"
+      ],
+      "body": "Deploy the sensor dashboard to staging.",
+      "closed": true,
+      "due_date": "2026-07-14T09:30:00Z",
+      "labels": [
+        17
+      ],
+      "milestone": 17,
+      "projects": [
+        17
+      ],
+      "ref": "release/production",
+      "title": "Calibrate outdoor sensors"
+    },
+    "CreateKeyOption": {
+      "key": "Key",
+      "read_only": true,
+      "title": "Calibrate outdoor sensors"
+    },
+    "CreateLabelOption": {
+      "color": "1d76db",
+      "description": "Weather station dashboard and sensor collector.",
+      "exclusive": true,
+      "is_archived": false,
+      "name": "weather-station"
+    },
+    "CreateMilestoneOption": {
+      "description": "Weather station dashboard and sensor collector.",
+      "due_on": "2026-07-14T09:30:00Z",
+      "state": "open",
+      "title": "Calibrate outdoor sensors"
+    },
+    "CreateOAuth2ApplicationOptions": {
+      "confidential_client": true,
+      "name": "weather-station",
+      "redirect_uris": [
+        "Redirect uris"
+      ],
+      "skip_secondary_authorization": true
+    },
+    "CreateOrUpdateSecretOption": {
+      "data": "Data",
+      "description": "Weather station dashboard and sensor collector."
+    },
+    "CreateOrgOption": {
+      "description": "Weather station dashboard and sensor collector.",
+      "email": "morgan@example.invalid",
+      "full_name": "Morgan Rivers",
+      "location": "Location",
+      "repo_admin_change_team_access": true,
+      "username": "morgan",
+      "visibility": "public",
+      "website": "https://gitea.example/studio/weather-station"
+    },
+    "CreateProjectColumnOption": {
+      "color": "1d76db",
+      "title": "Calibrate outdoor sensors"
+    },
+    "CreateProjectOption": {
+      "card_type": "Card type",
+      "description": "Weather station dashboard and sensor collector.",
+      "template_type": "Template type",
+      "title": "Calibrate outdoor sensors"
+    },
+    "CreatePullRequestOption": {
+      "allow_maintainer_edit": true,
+      "assignee": "Assignee",
+      "assignees": [
+        "Assignees"
+      ],
+      "base": "Base",
+      "body": "Deploy the sensor dashboard to staging.",
+      "due_date": "2026-07-14T09:30:00Z",
+      "head": "Head",
+      "labels": [
+        17
+      ],
+      "milestone": 17,
+      "reviewers": [
+        "Reviewers"
+      ],
+      "team_reviewers": [
+        "Team reviewers"
+      ],
+      "title": "Calibrate outdoor sensors"
+    },
+    "CreatePullReviewComment": {
+      "body": "Deploy the sensor dashboard to staging.",
+      "new_position": 17,
+      "old_position": 17,
+      "path": ".gitea/workflows/deploy.yml"
+    },
+    "CreatePullReviewCommentReplyOptions": {
+      "body": "Deploy the sensor dashboard to staging."
+    },
+    "CreatePullReviewOptions": {
+      "body": "Deploy the sensor dashboard to staging.",
+      "comments": [
+        {
+          "fixture_model": "CreatePullReviewComment"
+        }
+      ],
+      "commit_id": "Commit id",
+      "event": "APPROVED"
+    },
+    "CreatePushMirrorOption": {
+      "interval": "Interval",
+      "remote_address": "Remote address",
+      "remote_password": "Remote password",
+      "remote_username": "Remote username",
+      "sync_on_commit": true
+    },
+    "CreateReleaseOption": {
+      "body": "Deploy the sensor dashboard to staging.",
+      "draft": true,
+      "name": "weather-station",
+      "prerelease": true,
+      "tag_message": "Tag message",
+      "tag_name": "v1.4.0",
+      "target_commitish": "Target commitish"
+    },
+    "CreateRepoOption": {
+      "auto_init": true,
+      "default_branch": "Default branch",
+      "description": "Weather station dashboard and sensor collector.",
+      "gitignores": "Gitignores",
+      "issue_labels": "Issue labels",
+      "license": "License",
+      "name": "weather-station",
+      "object_format_name": "sha1",
+      "private": true,
+      "readme": "Readme",
+      "template": true,
+      "trust_model": "default"
+    },
+    "CreateStatusOption": {
+      "context": "Context",
+      "description": "Weather station dashboard and sensor collector.",
+      "state": "pending",
+      "target_url": "https://gitea.example/studio/weather-station"
+    },
+    "CreateTagOption": {
+      "message": "Add sensor calibration workflow",
+      "tag_name": "v1.4.0",
+      "target": "Target"
+    },
+    "CreateTagProtectionOption": {
+      "name_pattern": "Name pattern",
+      "whitelist_teams": [
+        "Whitelist teams"
+      ],
+      "whitelist_usernames": [
+        "Whitelist usernames"
+      ]
+    },
+    "CreateTeamOption": {
+      "can_create_org_repo": true,
+      "description": "Weather station dashboard and sensor collector.",
+      "includes_all_repositories": true,
+      "name": "weather-station",
+      "permission": "read",
+      "units": [
+        "Units"
+      ],
+      "units_map": {
+        "PHP": "Bytes"
+      },
+      "visibility": "public"
+    },
+    "CreateUserOption": {
+      "created_at": "2026-07-14T09:30:00Z",
+      "email": "morgan@example.invalid",
+      "full_name": "Morgan Rivers",
+      "login_name": "morgan",
+      "must_change_password": true,
+      "password": "Password",
+      "restricted": true,
+      "send_notify": true,
+      "source_id": 17,
+      "username": "morgan",
+      "visibility": "public"
+    },
+    "CreateVariableOption": {
+      "description": "Weather station dashboard and sensor collector.",
+      "value": "Value"
+    },
+    "CreateWikiPageOptions": {
+      "content_base64": "bmFtZTogRGVwbG95Cm9uOiB3b3JrZmxvd19kaXNwYXRjaApqb2JzOiB7fQo=",
+      "message": "Add sensor calibration workflow",
+      "title": "Calibrate outdoor sensors"
+    },
+    "Cron": {
+      "exec_times": 17,
+      "name": "weather-station",
+      "next": "2026-07-14T09:30:00Z",
+      "prev": "2026-07-14T09:30:00Z",
+      "schedule": "Schedule"
+    },
+    "CurrentAccessToken": {
+      "created_at": "2026-07-14T09:30:00Z",
+      "id": 17,
+      "last_used_at": "2026-07-14T09:30:00Z",
+      "name": "weather-station",
+      "scopes": [
+        "Scopes"
+      ],
+      "user": {
+        "fixture_model": "UserMeta"
+      }
+    },
+    "DeleteEmailOption": {
+      "emails": [
+        "Emails"
+      ]
+    },
+    "DeleteFileOptions": {
+      "author": {
+        "fixture_model": "Identity"
+      },
+      "branch": "release/production",
+      "committer": {
+        "fixture_model": "Identity"
+      },
+      "dates": {
+        "fixture_model": "CommitDateOptions"
+      },
+      "force_push": true,
+      "message": "Add sensor calibration workflow",
+      "new_branch": "New branch",
+      "sha": "6412ed9b309dbfa094412efae0416bb4815b9852",
+      "signoff": true
+    },
+    "DeployKey": {
+      "created_at": "2026-07-14T09:30:00Z",
+      "fingerprint": "Fingerprint",
+      "id": 17,
+      "key": "Key",
+      "key_id": 17,
+      "key_type": "ssh",
+      "read_only": true,
+      "repository": {
+        "fixture_model": "Repository"
+      },
+      "title": "Calibrate outdoor sensors",
+      "token": "synthetic-runner-token",
+      "url": "https://gitea.example/studio/weather-station"
+    },
+    "DismissPullReviewOptions": {
+      "message": "Add sensor calibration workflow",
+      "priors": true
+    },
+    "EditActionRunnerOption": {
+      "disabled": false
+    },
+    "EditAttachmentOptions": {
+      "name": "weather-station"
+    },
+    "EditBranchProtectionOption": {
+      "approvals_whitelist_teams": [
+        "Approvals whitelist teams"
+      ],
+      "approvals_whitelist_username": [
+        "Approvals whitelist username"
+      ],
+      "block_admin_merge_override": true,
+      "block_on_codeowner_reviews": true,
+      "block_on_official_review_requests": true,
+      "block_on_outdated_branch": true,
+      "block_on_rejected_reviews": true,
+      "bypass_allowlist_teams": [
+        "Bypass allowlist teams"
+      ],
+      "bypass_allowlist_usernames": [
+        "Bypass allowlist usernames"
+      ],
+      "dismiss_stale_approvals": true,
+      "enable_approvals_whitelist": true,
+      "enable_bypass_allowlist": true,
+      "enable_force_push": true,
+      "enable_force_push_allowlist": true,
+      "enable_merge_whitelist": true,
+      "enable_push": true,
+      "enable_push_whitelist": true,
+      "enable_status_check": true,
+      "force_push_allowlist_deploy_keys": true,
+      "force_push_allowlist_teams": [
+        "Force push allowlist teams"
+      ],
+      "force_push_allowlist_usernames": [
+        "Force push allowlist usernames"
+      ],
+      "ignore_stale_approvals": true,
+      "merge_whitelist_teams": [
+        "Merge whitelist teams"
+      ],
+      "merge_whitelist_usernames": [
+        "Merge whitelist usernames"
+      ],
+      "priority": 17,
+      "protected_file_patterns": "Protected file patterns",
+      "push_whitelist_deploy_keys": true,
+      "push_whitelist_teams": [
+        "Push whitelist teams"
+      ],
+      "push_whitelist_usernames": [
+        "Push whitelist usernames"
+      ],
+      "require_signed_commits": true,
+      "required_approvals": 17,
+      "status_check_contexts": [
+        "Status check contexts"
+      ],
+      "unprotected_file_patterns": "Unprotected file patterns"
+    },
+    "EditDeadlineOption": {
+      "due_date": "2026-07-14T09:30:00Z"
+    },
+    "EditGitHookOption": {
+      "content": "Fixture content for the weather station."
+    },
+    "EditHookOption": {
+      "active": true,
+      "authorization_header": "Authorization header",
+      "branch_filter": "Branch filter",
+      "config": {
+        "PHP": "Bytes"
+      },
+      "events": [
+        "Events"
+      ],
+      "name": "weather-station"
+    },
+    "EditIssueCommentOption": {
+      "body": "Deploy the sensor dashboard to staging."
+    },
+    "EditIssueOption": {
+      "assignee": "Assignee",
+      "assignees": [
+        "Assignees"
+      ],
+      "body": "Deploy the sensor dashboard to staging.",
+      "content_version": 17,
+      "due_date": "2026-07-14T09:30:00Z",
+      "milestone": 17,
+      "projects": [
+        17
+      ],
+      "ref": "release/production",
+      "state": "State",
+      "title": "Calibrate outdoor sensors",
+      "unset_due_date": true
+    },
+    "EditLabelOption": {
+      "color": "1d76db",
+      "description": "Weather station dashboard and sensor collector.",
+      "exclusive": true,
+      "is_archived": false,
+      "name": "weather-station"
+    },
+    "EditMilestoneOption": {
+      "description": "Weather station dashboard and sensor collector.",
+      "due_on": "2026-07-14T09:30:00Z",
+      "state": "open",
+      "title": "Calibrate outdoor sensors"
+    },
+    "EditOrgOption": {
+      "description": "Weather station dashboard and sensor collector.",
+      "email": "morgan@example.invalid",
+      "full_name": "Morgan Rivers",
+      "location": "Location",
+      "repo_admin_change_team_access": true,
+      "visibility": "public",
+      "website": "https://gitea.example/studio/weather-station"
+    },
+    "EditProjectColumnOption": {
+      "color": "1d76db",
+      "sorting": 17,
+      "title": "Calibrate outdoor sensors"
+    },
+    "EditProjectOption": {
+      "card_type": "Card type",
+      "description": "Weather station dashboard and sensor collector.",
+      "state": "open",
+      "title": "Calibrate outdoor sensors"
+    },
+    "EditPullRequestOption": {
+      "allow_maintainer_edit": true,
+      "assignee": "Assignee",
+      "assignees": [
+        "Assignees"
+      ],
+      "base": "Base",
+      "body": "Deploy the sensor dashboard to staging.",
+      "content_version": 17,
+      "due_date": "2026-07-14T09:30:00Z",
+      "labels": [
+        17
+      ],
+      "milestone": 17,
+      "state": "State",
+      "title": "Calibrate outdoor sensors",
+      "unset_due_date": true
+    },
+    "EditReactionOption": {
+      "content": "Fixture content for the weather station."
+    },
+    "EditReleaseOption": {
+      "body": "Deploy the sensor dashboard to staging.",
+      "draft": true,
+      "name": "weather-station",
+      "prerelease": true,
+      "tag_name": "v1.4.0",
+      "target_commitish": "Target commitish"
+    },
+    "EditRepoOption": {
+      "allow_fast_forward_only_merge": true,
+      "allow_manual_merge": true,
+      "allow_merge_commits": true,
+      "allow_merge_update": true,
+      "allow_rebase": true,
+      "allow_rebase_explicit": true,
+      "allow_rebase_update": true,
+      "allow_squash_merge": true,
+      "archived": false,
+      "autodetect_manual_merge": true,
+      "default_allow_maintainer_edit": true,
+      "default_branch": "Default branch",
+      "default_delete_branch_after_merge": true,
+      "default_merge_style": "Default merge style",
+      "default_update_style": "Default update style",
+      "description": "Weather station dashboard and sensor collector.",
+      "enable_prune": true,
+      "external_tracker": {
+        "fixture_model": "ExternalTracker"
+      },
+      "external_wiki": {
+        "fixture_model": "ExternalWiki"
+      },
+      "has_actions": true,
+      "has_code": true,
+      "has_issues": true,
+      "has_packages": true,
+      "has_projects": true,
+      "has_pull_requests": true,
+      "has_releases": true,
+      "has_wiki": true,
+      "ignore_whitespace_conflicts": true,
+      "internal_tracker": {
+        "fixture_model": "InternalTracker"
+      },
+      "mirror_interval": "Mirror interval",
+      "mirror_password": "Mirror password",
+      "mirror_token": "Mirror token",
+      "mirror_username": "Mirror username",
+      "name": "weather-station",
+      "private": true,
+      "projects_mode": "Projects mode",
+      "template": true,
+      "website": "https://gitea.example/studio/weather-station"
+    },
+    "EditTagProtectionOption": {
+      "name_pattern": "Name pattern",
+      "whitelist_teams": [
+        "Whitelist teams"
+      ],
+      "whitelist_usernames": [
+        "Whitelist usernames"
+      ]
+    },
+    "EditTeamOption": {
+      "can_create_org_repo": true,
+      "description": "Weather station dashboard and sensor collector.",
+      "includes_all_repositories": true,
+      "name": "weather-station",
+      "permission": "read",
+      "units": [
+        "Units"
+      ],
+      "units_map": {
+        "PHP": "Bytes"
+      },
+      "visibility": "public"
+    },
+    "EditUserOption": {
+      "active": true,
+      "admin": true,
+      "allow_create_organization": true,
+      "allow_git_hook": true,
+      "allow_import_local": true,
+      "description": "Weather station dashboard and sensor collector.",
+      "email": "morgan@example.invalid",
+      "full_name": "Morgan Rivers",
+      "location": "Location",
+      "login_name": "morgan",
+      "max_repo_creation": 17,
+      "must_change_password": true,
+      "password": "Password",
+      "prohibit_login": true,
+      "restricted": true,
+      "source_id": 17,
+      "type": "User",
+      "visibility": "public",
+      "website": "https://gitea.example/studio/weather-station"
+    },
+    "Email": {
+      "email": "morgan@example.invalid",
+      "primary": true,
+      "user_id": 17,
+      "username": "morgan",
+      "verified": true
+    },
+    "ExternalTracker": {
+      "external_tracker_format": "External tracker format",
+      "external_tracker_regexp_pattern": "External tracker regexp pattern",
+      "external_tracker_style": "External tracker style",
+      "external_tracker_url": "https://gitea.example/studio/weather-station"
+    },
+    "ExternalWiki": {
+      "external_wiki_url": "https://gitea.example/studio/weather-station"
+    },
+    "FileCommitResponse": {
+      "author": {
+        "fixture_model": "CommitUser"
+      },
+      "committer": {
+        "fixture_model": "CommitUser"
+      },
+      "created": "2026-07-14T09:30:00Z",
+      "html_url": "https://gitea.example/studio/weather-station",
+      "message": "Add sensor calibration workflow",
+      "parents": [
+        {
+          "fixture_model": "CommitMeta"
+        }
+      ],
+      "sha": "6412ed9b309dbfa094412efae0416bb4815b9852",
+      "tree": {
+        "fixture_model": "CommitMeta"
+      },
+      "url": "https://gitea.example/studio/weather-station"
+    },
+    "FileDeleteResponse": {
+      "commit": {
+        "fixture_model": "FileCommitResponse"
+      },
+      "content": null,
+      "verification": {
+        "fixture_model": "PayloadCommitVerification"
+      }
+    },
+    "FileLinksResponse": {
+      "git": "https://gitea.example/studio/weather-station",
+      "html": "https://gitea.example/studio/weather-station",
+      "self": "https://gitea.example/studio/weather-station"
+    },
+    "FileResponse": {
+      "commit": {
+        "fixture_model": "FileCommitResponse"
+      },
+      "content": {
+        "fixture_model": "ContentsResponse"
+      },
+      "verification": {
+        "fixture_model": "PayloadCommitVerification"
+      }
+    },
+    "FilesResponse": {
+      "commit": {
+        "fixture_model": "FileCommitResponse"
+      },
+      "files": [
+        {
+          "fixture_model": "ContentsResponse"
+        }
+      ],
+      "verification": {
+        "fixture_model": "PayloadCommitVerification"
+      }
+    },
+    "GPGKey": {
+      "can_certify": true,
+      "can_encrypt_comms": true,
+      "can_encrypt_storage": true,
+      "can_sign": true,
+      "created_at": "2026-07-14T09:30:00Z",
+      "emails": [
+        {
+          "fixture_model": "GPGKeyEmail"
+        }
+      ],
+      "expires_at": "2026-07-14T09:30:00Z",
+      "id": 17,
+      "key_id": "Key id",
+      "primary_key_id": "Primary key id",
+      "public_key": "Public key",
+      "subkeys": [
+        {
+          "fixture_model": "GPGKey"
+        }
+      ],
+      "verified": true
+    },
+    "GPGKeyEmail": {
+      "email": "morgan@example.invalid",
+      "verified": true
+    },
+    "GeneralAPISettings": {
+      "default_git_trees_per_page": 17,
+      "default_max_blob_size": 17,
+      "default_max_response_size": 17,
+      "default_paging_num": 30,
+      "max_response_items": 50
+    },
+    "GeneralAttachmentSettings": {
+      "allowed_types": "image/png,image/jpeg,application/pdf",
+      "enabled": true,
+      "max_files": 5,
+      "max_size": 17
+    },
+    "GeneralRepoSettings": {
+      "http_git_disabled": true,
+      "lfs_disabled": true,
+      "migrations_disabled": true,
+      "mirrors_disabled": true,
+      "stars_disabled": true,
+      "time_tracking_disabled": true
+    },
+    "GeneralUISettings": {
+      "allowed_reactions": [
+        "Allowed reactions"
+      ],
+      "custom_emojis": [
+        "Custom emojis"
+      ],
+      "default_theme": "Default theme"
+    },
+    "GenerateRepoOption": {
+      "avatar": true,
+      "default_branch": "Default branch",
+      "description": "Weather station dashboard and sensor collector.",
+      "git_content": true,
+      "git_hooks": true,
+      "labels": true,
+      "name": "weather-station",
+      "owner": "Owner",
+      "private": true,
+      "protected_branch": true,
+      "topics": true,
+      "webhooks": true
+    },
+    "GetFilesOptions": {
+      "files": [
+        ".gitea/workflows/deploy.yml",
+        "docs/calibration.md"
+      ]
+    },
+    "GitBlobResponse": {
+      "content": "Fixture content for the weather station.",
+      "encoding": "base64",
+      "lfs_oid": "Lfs oid",
+      "lfs_size": 17,
+      "sha": "6412ed9b309dbfa094412efae0416bb4815b9852",
+      "size": 17,
+      "url": "https://gitea.example/studio/weather-station"
+    },
+    "GitEntry": {
+      "mode": "100644",
+      "path": ".gitea/workflows/deploy.yml",
+      "sha": "6412ed9b309dbfa094412efae0416bb4815b9852",
+      "size": 17,
+      "type": "file",
+      "url": "https://gitea.example/studio/weather-station"
+    },
+    "GitHook": {
+      "content": "Fixture content for the weather station.",
+      "is_active": true,
+      "name": "weather-station"
+    },
+    "GitObject": {
+      "sha": "6412ed9b309dbfa094412efae0416bb4815b9852",
+      "type": "file",
+      "url": "https://gitea.example/studio/weather-station"
+    },
+    "GitTreeResponse": {
+      "page": 17,
+      "sha": "6412ed9b309dbfa094412efae0416bb4815b9852",
+      "total_count": 2,
+      "tree": [
+        {
+          "fixture_model": "GitEntry"
+        }
+      ],
+      "truncated": true,
+      "url": "https://gitea.example/studio/weather-station"
+    },
+    "GitignoreTemplateInfo": {
+      "name": "weather-station",
+      "source": "Source"
+    },
+    "Hook": {
+      "active": true,
+      "authorization_header": "Authorization header",
+      "branch_filter": "Branch filter",
+      "config": {
+        "PHP": "Bytes"
+      },
+      "created_at": "2026-07-14T09:30:00Z",
+      "events": [
+        "Events"
+      ],
+      "id": 17,
+      "name": "weather-station",
+      "type": "file",
+      "updated_at": "2026-07-14T09:30:00Z"
+    },
+    "Identity": {
+      "email": "morgan@example.invalid",
+      "name": "weather-station"
+    },
+    "InternalTracker": {
+      "allow_only_contributors_to_track_time": true,
+      "enable_issue_dependencies": true,
+      "enable_time_tracker": true
+    },
+    "Issue": {
+      "assets": [
+        {
+          "fixture_model": "Attachment"
+        }
+      ],
+      "assignee": {
+        "fixture_model": "User"
+      },
+      "assignees": [
+        {
+          "fixture_model": "User"
+        }
+      ],
+      "body": "Readings drift by two degrees.",
+      "closed_at": "2026-07-14T09:30:00Z",
+      "comments": 17,
+      "content_version": 17,
+      "created_at": "2026-07-14T09:30:00Z",
+      "due_date": "2026-07-14T09:30:00Z",
+      "html_url": "https://gitea.example/studio/weather-station",
+      "id": 17,
+      "is_locked": true,
+      "labels": [
+        {
+          "fixture_model": "Label"
+        }
+      ],
+      "milestone": {
+        "fixture_model": "Milestone"
+      },
+      "number": 17,
+      "original_author": "Original author",
+      "original_author_id": 17,
+      "pin_order": 17,
+      "projects": [
+        {
+          "fixture_model": "Project"
+        }
+      ],
+      "pull_request": {
+        "fixture_model": "PullRequestMeta"
+      },
+      "ref": "release/production",
+      "repository": {
+        "fixture_model": "RepositoryMeta"
+      },
+      "state": "open",
+      "time_estimate": 17,
+      "title": "Calibrate outdoor sensors",
+      "updated_at": "2026-07-14T09:30:00Z",
+      "url": "https://gitea.example/studio/weather-station",
+      "user": {
+        "fixture_model": "User"
+      }
+    },
+    "IssueAssigneesOption": {
+      "assignees": [
+        "Assignees"
+      ]
+    },
+    "IssueConfig": {
+      "blank_issues_enabled": true,
+      "contact_links": [
+        {
+          "fixture_model": "IssueConfigContactLink"
+        }
+      ]
+    },
+    "IssueConfigContactLink": {
+      "about": "About",
+      "name": "weather-station",
+      "url": "https://gitea.example/studio/weather-station"
+    },
+    "IssueConfigValidation": {
+      "message": "Add sensor calibration workflow",
+      "valid": true
+    },
+    "IssueDeadline": {
+      "due_date": "2026-07-14T09:30:00Z"
+    },
+    "IssueFormField": {
+      "attributes": {
+        "PHP": null
+      },
+      "id": "Id",
+      "type": "markdown",
+      "validations": {
+        "PHP": null
+      },
+      "visible": [
+        "form"
+      ]
+    },
+    "IssueLabelsOption": {
+      "labels": [
+        null
+      ]
+    },
+    "IssueMeta": {
+      "index": 17,
+      "owner": "Owner",
+      "repo": "Repo"
+    },
+    "IssueTemplate": {
+      "about": "About",
+      "assignees": {
+        "fixture_model": "IssueTemplateStringSlice"
+      },
+      "body": [
+        {
+          "fixture_model": "IssueFormField"
+        }
+      ],
+      "content": "Fixture content for the weather station.",
+      "file_name": "dashboard.zip",
+      "labels": {
+        "fixture_model": "IssueTemplateStringSlice"
+      },
+      "name": "weather-station",
+      "ref": "release/production",
+      "title": "Calibrate outdoor sensors"
+    },
+    "IssueTemplateStringSlice": [
+      "Issuetemplatestringslice"
+    ],
+    "Label": {
+      "color": "1d76db",
+      "description": "Weather station dashboard and sensor collector.",
+      "exclusive": true,
+      "id": 17,
+      "is_archived": false,
+      "name": "weather-station",
+      "url": "https://gitea.example/studio/weather-station"
+    },
+    "LabelTemplate": {
+      "color": "1d76db",
+      "description": "Weather station dashboard and sensor collector.",
+      "exclusive": true,
+      "name": "weather-station"
+    },
+    "LicenseTemplateInfo": {
+      "body": "Deploy the sensor dashboard to staging.",
+      "implementation": "Implementation",
+      "key": "Key",
+      "name": "weather-station",
+      "url": "https://gitea.example/studio/weather-station"
+    },
+    "LicensesTemplateListEntry": {
+      "key": "Key",
+      "name": "weather-station",
+      "url": "https://gitea.example/studio/weather-station"
+    },
+    "LockIssueOption": {
+      "lock_reason": "Lock reason"
+    },
+    "MarkdownOption": {
+      "Context": "Context",
+      "Mode": "Mode",
+      "Text": "Text",
+      "Wiki": true
+    },
+    "MarkupOption": {
+      "Context": "Context",
+      "FilePath": "Filepath",
+      "Mode": "Mode",
+      "Text": "Text",
+      "Wiki": true
+    },
+    "MergePullRequestOption": {
+      "delete_branch_after_merge": true,
+      "do": "merge",
+      "force_merge": true,
+      "head_commit_id": "6412ed9b309dbfa094412efae0416bb4815b9852",
+      "merge_commit_id": "6412ed9b309dbfa094412efae0416bb4815b9852",
+      "merge_message_field": "Merge message field",
+      "merge_title_field": "Merge title field",
+      "merge_when_checks_succeed": true
+    },
+    "MergeUpstreamRequest": {
+      "branch": "release/production",
+      "ff_only": true
+    },
+    "MergeUpstreamResponse": {
+      "merge_type": "Merge type"
+    },
+    "MigrateRepoOptions": {
+      "auth_password": "Auth password",
+      "auth_token": "Auth token",
+      "auth_username": "Auth username",
+      "aws_access_key_id": "Aws access key id",
+      "aws_secret_access_key": "Aws secret access key",
+      "clone_addr": "Clone addr",
+      "description": "Weather station dashboard and sensor collector.",
+      "issues": true,
+      "labels": true,
+      "lfs": true,
+      "lfs_endpoint": "Lfs endpoint",
+      "milestones": true,
+      "mirror": false,
+      "mirror_interval": "Mirror interval",
+      "private": true,
+      "pull_requests": true,
+      "releases": true,
+      "repo_name": "Repo name",
+      "repo_owner": "Repo owner",
+      "service": "git",
+      "uid": 17,
+      "wiki": true
+    },
+    "Milestone": {
+      "closed_at": "2026-07-14T09:30:00Z",
+      "closed_issues": 17,
+      "created_at": "2026-07-14T09:30:00Z",
+      "description": "Weather station dashboard and sensor collector.",
+      "due_on": "2026-07-14T09:30:00Z",
+      "id": 17,
+      "open_issues": 17,
+      "state": "open",
+      "title": "Calibrate outdoor sensors",
+      "updated_at": "2026-07-14T09:30:00Z"
+    },
+    "MoveProjectColumnsOption": {
+      "column_ids": [
+        17
+      ]
+    },
+    "MoveProjectIssueOption": {
+      "column_id": 17,
+      "sorting": 17
+    },
+    "NewIssuePinsAllowed": {
+      "issues": true,
+      "pull_requests": true
+    },
+    "Note": {
+      "commit": {
+        "fixture_model": "Commit"
+      },
+      "message": "Add sensor calibration workflow"
+    },
+    "NotificationCount": {
+      "new": 17
+    },
+    "NotificationSubject": {
+      "html_url": "https://gitea.example/studio/weather-station",
+      "latest_comment_html_url": "https://gitea.example/studio/weather-station",
+      "latest_comment_url": "https://gitea.example/studio/weather-station",
+      "state": "open",
+      "title": "Calibrate outdoor sensors",
+      "type": "Issue",
+      "url": "https://gitea.example/studio/weather-station"
+    },
+    "NotificationThread": {
+      "id": 17,
+      "pinned": true,
+      "repository": {
+        "fixture_model": "Repository"
+      },
+      "subject": {
+        "fixture_model": "NotificationSubject"
+      },
+      "unread": true,
+      "updated_at": "2026-07-14T09:30:00Z",
+      "url": "https://gitea.example/studio/weather-station"
+    },
+    "OAuth2Application": {
+      "client_id": "Client id",
+      "client_secret": "Client secret",
+      "confidential_client": true,
+      "created": "2026-07-14T09:30:00Z",
+      "id": 17,
+      "name": "weather-station",
+      "redirect_uris": [
+        "Redirect uris"
+      ],
+      "skip_secondary_authorization": true
+    },
+    "Organization": {
+      "avatar_url": "https://gitea.example/studio/weather-station",
+      "description": "Weather station dashboard and sensor collector.",
+      "email": "morgan@example.invalid",
+      "full_name": "Morgan Rivers",
+      "id": 17,
+      "location": "Location",
+      "name": "weather-station",
+      "repo_admin_change_team_access": true,
+      "username": "morgan",
+      "visibility": "public",
+      "website": "https://gitea.example/studio/weather-station"
+    },
+    "OrganizationPermissions": {
+      "can_create_repository": true,
+      "can_read": true,
+      "can_write": true,
+      "is_admin": true,
+      "is_owner": true
+    },
+    "PRBranchInfo": {
+      "label": "Label",
+      "ref": "release/production",
+      "repo": {
+        "fixture_model": "Repository"
+      },
+      "repo_id": 17,
+      "sha": "6412ed9b309dbfa094412efae0416bb4815b9852"
+    },
+    "Package": {
+      "created_at": "2026-07-14T09:30:00Z",
+      "creator": {
+        "fixture_model": "User"
+      },
+      "html_url": "https://gitea.example/studio/weather-station",
+      "id": 17,
+      "name": "sensor-dashboard",
+      "owner": {
+        "fixture_model": "User"
+      },
+      "repository": {
+        "fixture_model": "Repository"
+      },
+      "type": "generic",
+      "version": "1.4.0"
+    },
+    "PackageFile": {
+      "id": 17,
+      "md5": "Md5",
+      "name": "weather-station",
+      "sha1": "6412ed9b309dbfa094412efae0416bb4815b9852",
+      "sha256": "6412ed9b309dbfa094412efae0416bb4815b9852",
+      "sha512": "6412ed9b309dbfa094412efae0416bb4815b9852",
+      "size": 17
+    },
+    "PayloadCommit": {
+      "added": [
+        "Added"
+      ],
+      "author": {
+        "fixture_model": "PayloadUser"
+      },
+      "committer": {
+        "fixture_model": "PayloadUser"
+      },
+      "id": "Id",
+      "message": "Add sensor calibration workflow",
+      "modified": [
+        "Modified"
+      ],
+      "removed": [
+        "Removed"
+      ],
+      "timestamp": "2026-07-14T09:30:00Z",
+      "url": "https://gitea.example/studio/weather-station",
+      "verification": {
+        "fixture_model": "PayloadCommitVerification"
+      }
+    },
+    "PayloadCommitVerification": {
+      "payload": "Payload",
+      "reason": "Reason",
+      "signature": "Signature",
+      "signer": {
+        "fixture_model": "PayloadUser"
+      },
+      "verified": true
+    },
+    "PayloadUser": {
+      "email": "morgan@example.invalid",
+      "name": "weather-station",
+      "username": "morgan"
+    },
+    "Permission": {
+      "admin": true,
+      "pull": true,
+      "push": true
+    },
+    "Project": {
+      "card_type": "Card type",
+      "closed_at": "2026-07-14T09:30:00Z",
+      "created_at": "2026-07-14T09:30:00Z",
+      "creator": {
+        "fixture_model": "User"
+      },
+      "creator_id": 17,
+      "description": "Weather station dashboard and sensor collector.",
+      "html_url": "https://gitea.example/studio/weather-station",
+      "id": 17,
+      "is_closed": true,
+      "num_closed_issues": 17,
+      "num_issues": 17,
+      "num_open_issues": 17,
+      "owner_id": 17,
+      "repo_id": 17,
+      "state": "open",
+      "template_type": "Template type",
+      "title": "Calibrate outdoor sensors",
+      "type": "file",
+      "updated_at": "2026-07-14T09:30:00Z"
+    },
+    "ProjectColumn": {
+      "color": "1d76db",
+      "created_at": "2026-07-14T09:30:00Z",
+      "creator": {
+        "fixture_model": "User"
+      },
+      "default": true,
+      "id": 17,
+      "project_id": 17,
+      "sorting": 17,
+      "title": "Calibrate outdoor sensors",
+      "updated_at": "2026-07-14T09:30:00Z"
+    },
+    "PublicKey": {
+      "created_at": "2026-07-14T09:30:00Z",
+      "fingerprint": "Fingerprint",
+      "id": 17,
+      "key": "Key",
+      "key_type": "Key type",
+      "last_used_at": "2026-07-14T09:30:00Z",
+      "read_only": true,
+      "title": "Calibrate outdoor sensors",
+      "url": "https://gitea.example/studio/weather-station",
+      "user": {
+        "fixture_model": "User"
+      }
+    },
+    "PullRequest": {
+      "additions": 17,
+      "allow_maintainer_edit": true,
+      "assignee": {
+        "fixture_model": "User"
+      },
+      "assignees": [
+        {
+          "fixture_model": "User"
+        }
+      ],
+      "base": {
+        "fixture_model": "PRBranchInfo"
+      },
+      "body": "Deploy the sensor dashboard to staging.",
+      "changed_files": 17,
+      "closed_at": "2026-07-14T09:30:00Z",
+      "comments": 17,
+      "content_version": 17,
+      "created_at": "2026-07-14T09:30:00Z",
+      "deletions": 17,
+      "diff_url": "https://gitea.example/studio/weather-station",
+      "draft": true,
+      "due_date": "2026-07-14T09:30:00Z",
+      "head": {
+        "fixture_model": "PRBranchInfo"
+      },
+      "html_url": "https://gitea.example/studio/weather-station",
+      "id": 17,
+      "is_locked": true,
+      "labels": [
+        {
+          "fixture_model": "Label"
+        }
+      ],
+      "merge_base": "Merge base",
+      "merge_commit_sha": "6412ed9b309dbfa094412efae0416bb4815b9852",
+      "mergeable": true,
+      "merged": true,
+      "merged_at": "2026-07-14T09:30:00Z",
+      "merged_by": {
+        "fixture_model": "User"
+      },
+      "milestone": {
+        "fixture_model": "Milestone"
+      },
+      "number": 17,
+      "patch_url": "https://gitea.example/studio/weather-station",
+      "pin_order": 17,
+      "requested_reviewers": [
+        {
+          "fixture_model": "User"
+        }
+      ],
+      "requested_reviewers_teams": [
+        {
+          "fixture_model": "Team"
+        }
+      ],
+      "review_comments": 17,
+      "state": "closed",
+      "title": "Publish the new dashboard",
+      "updated_at": "2026-07-14T09:30:00Z",
+      "url": "https://gitea.example/studio/weather-station",
+      "user": {
+        "fixture_model": "User"
+      }
+    },
+    "PullRequestMeta": {
+      "draft": true,
+      "html_url": "https://gitea.example/studio/weather-station",
+      "merged": true,
+      "merged_at": "2026-07-14T09:30:00Z"
+    },
+    "PullRequestMinimal": {
+      "base": {
+        "fixture_model": "PullRequestMinimalHead"
+      },
+      "head": {
+        "fixture_model": "PullRequestMinimalHead"
+      },
+      "id": 17,
+      "number": 17,
+      "url": "https://gitea.example/studio/weather-station"
+    },
+    "PullRequestMinimalHead": {
+      "ref": "release/production",
+      "repo": {
+        "fixture_model": "PullRequestMinimalHeadRepo"
+      },
+      "sha": "6412ed9b309dbfa094412efae0416bb4815b9852"
+    },
+    "PullRequestMinimalHeadRepo": {
+      "id": 17,
+      "name": "weather-station",
+      "url": "https://gitea.example/studio/weather-station"
+    },
+    "PullReview": {
+      "body": "Deploy the sensor dashboard to staging.",
+      "comments_count": 2,
+      "commit_id": "Commit id",
+      "dismissed": true,
+      "html_url": "https://gitea.example/studio/weather-station",
+      "id": 17,
+      "official": true,
+      "pull_request_url": "https://gitea.example/studio/weather-station",
+      "stale": true,
+      "state": "APPROVED",
+      "submitted_at": "2026-07-14T09:30:00Z",
+      "team": {
+        "fixture_model": "Team"
+      },
+      "updated_at": "2026-07-14T09:30:00Z",
+      "user": {
+        "fixture_model": "User"
+      }
+    },
+    "PullReviewComment": {
+      "body": "Deploy the sensor dashboard to staging.",
+      "commit_id": "Commit id",
+      "created_at": "2026-07-14T09:30:00Z",
+      "diff_hunk": "Diff hunk",
+      "html_url": "https://gitea.example/studio/weather-station",
+      "id": 17,
+      "original_commit_id": "6412ed9b309dbfa094412efae0416bb4815b9852",
+      "original_position": 17,
+      "path": ".gitea/workflows/deploy.yml",
+      "position": 17,
+      "pull_request_review_id": 17,
+      "pull_request_url": "https://gitea.example/studio/weather-station",
+      "resolver": {
+        "fixture_model": "User"
+      },
+      "updated_at": "2026-07-14T09:30:00Z",
+      "user": {
+        "fixture_model": "User"
+      }
+    },
+    "PullReviewRequestOptions": {
+      "reviewers": [
+        "Reviewers"
+      ],
+      "team_reviewers": [
+        "Team reviewers"
+      ]
+    },
+    "PushMirror": {
+      "created": "2026-07-14T09:30:00Z",
+      "interval": "Interval",
+      "last_error": "Last error",
+      "last_update": "2026-07-14T09:30:00Z",
+      "remote_address": "Remote address",
+      "remote_name": "Remote name",
+      "repo_name": "Repo name",
+      "sync_on_commit": true
+    },
+    "Reaction": {
+      "content": "Fixture content for the weather station.",
+      "created_at": "2026-07-14T09:30:00Z",
+      "user": {
+        "fixture_model": "User"
+      }
+    },
+    "Reference": {
+      "object": {
+        "fixture_model": "GitObject"
+      },
+      "ref": "release/production",
+      "url": "https://gitea.example/studio/weather-station"
+    },
+    "Release": {
+      "assets": [
+        {
+          "fixture_model": "Attachment"
+        }
+      ],
+      "author": {
+        "fixture_model": "User"
+      },
+      "body": "Deploy the sensor dashboard to staging.",
+      "created_at": "2026-07-14T09:30:00Z",
+      "draft": true,
+      "html_url": "https://gitea.example/studio/weather-station",
+      "id": 17,
+      "name": "weather-station",
+      "prerelease": true,
+      "published_at": "2026-07-14T09:30:00Z",
+      "tag_name": "v1.4.0",
+      "tarball_url": "https://gitea.example/studio/weather-station",
+      "target_commitish": "Target commitish",
+      "upload_url": "https://gitea.example/studio/weather-station",
+      "url": "https://gitea.example/studio/weather-station",
+      "zipball_url": "https://gitea.example/studio/weather-station"
+    },
+    "RenameBranchRepoOption": {
+      "name": "weather-station"
+    },
+    "RenameOrgOption": {
+      "new_name": "New name"
+    },
+    "RenameUserOption": {
+      "new_username": "New username"
+    },
+    "RepoCollaboratorPermission": {
+      "permission": "none",
+      "role_name": "Role name",
+      "user": {
+        "fixture_model": "User"
+      }
+    },
+    "RepoCommit": {
+      "author": {
+        "fixture_model": "CommitUser"
+      },
+      "committer": {
+        "fixture_model": "CommitUser"
+      },
+      "message": "Add sensor calibration workflow",
+      "tree": {
+        "fixture_model": "CommitMeta"
+      },
+      "url": "https://gitea.example/studio/weather-station",
+      "verification": {
+        "fixture_model": "PayloadCommitVerification"
+      }
+    },
+    "RepoTopicOptions": {
+      "topics": [
+        "Topics"
+      ]
+    },
+    "RepoTransfer": {
+      "doer": {
+        "fixture_model": "User"
+      },
+      "recipient": {
+        "fixture_model": "User"
+      },
+      "teams": [
+        {
+          "fixture_model": "Team"
+        }
+      ]
+    },
+    "Repository": {
+      "allow_fast_forward_only_merge": true,
+      "allow_manual_merge": true,
+      "allow_merge_commits": true,
+      "allow_merge_update": true,
+      "allow_rebase": true,
+      "allow_rebase_explicit": true,
+      "allow_rebase_update": true,
+      "allow_squash_merge": true,
+      "archived": false,
+      "archived_at": "2026-07-14T09:30:00Z",
+      "autodetect_manual_merge": true,
+      "avatar_url": "https://gitea.example/studio/weather-station",
+      "branch_count": 2,
+      "clone_url": "https://gitea.example/studio/weather-station.git",
+      "created_at": "2026-07-14T09:30:00Z",
+      "default_allow_maintainer_edit": true,
+      "default_branch": "main",
+      "default_delete_branch_after_merge": true,
+      "default_merge_style": "Default merge style",
+      "default_target_branch": "Default target branch",
+      "default_update_style": "Default update style",
+      "description": "Weather station dashboard and sensor collector.",
+      "empty": false,
+      "external_tracker": {
+        "fixture_model": "ExternalTracker"
+      },
+      "external_wiki": {
+        "fixture_model": "ExternalWiki"
+      },
+      "fork": false,
+      "forks_count": 2,
+      "full_name": "studio/weather-station",
+      "has_actions": true,
+      "has_code": true,
+      "has_issues": true,
+      "has_packages": true,
+      "has_projects": true,
+      "has_pull_requests": true,
+      "has_releases": true,
+      "has_wiki": true,
+      "html_url": "https://gitea.example/studio/weather-station",
+      "id": 17,
+      "ignore_whitespace_conflicts": true,
+      "internal": true,
+      "internal_tracker": {
+        "fixture_model": "InternalTracker"
+      },
+      "language": "en-US",
+      "languages_url": "https://gitea.example/studio/weather-station",
+      "licenses": [
+        "Licenses"
+      ],
+      "link": "https://gitea.example/studio/weather-station",
+      "mirror": false,
+      "mirror_interval": "Mirror interval",
+      "mirror_last_sync_at": "2026-07-14T09:30:00Z",
+      "mirror_updated": "2026-07-14T09:30:00Z",
+      "name": "weather-station",
+      "object_format_name": "sha1",
+      "open_issues_count": 2,
+      "open_pr_counter": 17,
+      "original_url": "https://gitea.example/studio/weather-station",
+      "owner": {
+        "fixture_model": "User"
+      },
+      "parent": {
+        "fixture_model": "Repository"
+      },
+      "permissions": {
+        "fixture_model": "Permission"
+      },
+      "private": true,
+      "projects_mode": "Projects mode",
+      "release_counter": 17,
+      "repo_transfer": {
+        "fixture_model": "RepoTransfer"
+      },
+      "size": 17,
+      "ssh_url": "git@gitea.example:studio/weather-station.git",
+      "stars_count": 2,
+      "template": true,
+      "topics": [
+        "Topics"
+      ],
+      "updated_at": "2026-07-14T09:30:00Z",
+      "url": "https://gitea.example/studio/weather-station",
+      "watchers_count": 2,
+      "website": "https://gitea.example/studio/weather-station"
+    },
+    "RepositoryMeta": {
+      "full_name": "Morgan Rivers",
+      "id": 17,
+      "name": "weather-station",
+      "owner": "Owner"
+    },
+    "RunDetails": {
+      "html_url": "https://gitea.example/studio/weather-station",
+      "run_url": "https://gitea.example/studio/weather-station",
+      "workflow_run_id": 17
+    },
+    "SearchResults": {
+      "data": [
+        {
+          "fixture_model": "Repository"
+        }
+      ],
+      "ok": true
+    },
+    "Secret": {
+      "created_at": "2026-07-14T09:30:00Z",
+      "description": "Weather station dashboard and sensor collector.",
+      "name": "weather-station"
+    },
+    "ServerVersion": {
+      "version": "28.4.0"
+    },
+    "StopWatch": {
+      "created": "2026-07-14T09:30:00Z",
+      "duration": "Duration",
+      "issue_index": 17,
+      "issue_title": "Issue title",
+      "repo_name": "Repo name",
+      "repo_owner_name": "Repo owner name",
+      "seconds": 17
+    },
+    "SubmitPullReviewOptions": {
+      "body": "Deploy the sensor dashboard to staging.",
+      "event": "APPROVED"
+    },
+    "Tag": {
+      "commit": {
+        "fixture_model": "CommitMeta"
+      },
+      "id": "Id",
+      "message": "Add sensor calibration workflow",
+      "name": "weather-station",
+      "tarball_url": "https://gitea.example/studio/weather-station",
+      "zipball_url": "https://gitea.example/studio/weather-station"
+    },
+    "TagProtection": {
+      "created_at": "2026-07-14T09:30:00Z",
+      "id": 17,
+      "name_pattern": "Name pattern",
+      "updated_at": "2026-07-14T09:30:00Z",
+      "whitelist_teams": [
+        "Whitelist teams"
+      ],
+      "whitelist_usernames": [
+        "Whitelist usernames"
+      ]
+    },
+    "Team": {
+      "can_create_org_repo": true,
+      "description": "Weather station dashboard and sensor collector.",
+      "id": 17,
+      "includes_all_repositories": true,
+      "name": "weather-station",
+      "organization": {
+        "fixture_model": "Organization"
+      },
+      "permission": "none",
+      "units": [
+        "Units"
+      ],
+      "units_map": {
+        "PHP": "Bytes"
+      },
+      "visibility": "public"
+    },
+    "TimeStamp": 17,
+    "TimelineComment": {
+      "assignee": {
+        "fixture_model": "User"
+      },
+      "assignee_team": {
+        "fixture_model": "Team"
+      },
+      "body": "Deploy the sensor dashboard to staging.",
+      "created_at": "2026-07-14T09:30:00Z",
+      "dependent_issue": {
+        "fixture_model": "Issue"
+      },
+      "html_url": "https://gitea.example/studio/weather-station",
+      "id": 17,
+      "issue_url": "https://gitea.example/studio/weather-station",
+      "label": {
+        "fixture_model": "Label"
+      },
+      "milestone": {
+        "fixture_model": "Milestone"
+      },
+      "new_ref": "New ref",
+      "new_title": "New title",
+      "old_milestone": {
+        "fixture_model": "Milestone"
+      },
+      "old_project_id": 17,
+      "old_ref": "Old ref",
+      "old_title": "Old title",
+      "project_id": 17,
+      "pull_request_url": "https://gitea.example/studio/weather-station",
+      "ref_action": "Ref action",
+      "ref_comment": {
+        "fixture_model": "Comment"
+      },
+      "ref_commit_sha": "6412ed9b309dbfa094412efae0416bb4815b9852",
+      "ref_issue": {
+        "fixture_model": "Issue"
+      },
+      "removed_assignee": true,
+      "resolve_doer": {
+        "fixture_model": "User"
+      },
+      "review_id": 17,
+      "tracked_time": {
+        "fixture_model": "TrackedTime"
+      },
+      "type": "file",
+      "updated_at": "2026-07-14T09:30:00Z",
+      "user": {
+        "fixture_model": "User"
+      }
+    },
+    "TopicListResponse": {
+      "topics": [
+        {
+          "fixture_model": "TopicResponse"
+        }
+      ]
+    },
+    "TopicName": {
+      "topics": [
+        "Topics"
+      ]
+    },
+    "TopicResponse": {
+      "created": "2026-07-14T09:30:00Z",
+      "id": 17,
+      "repo_count": 2,
+      "topic_name": "Topic name",
+      "updated": "2026-07-14T09:30:00Z"
+    },
+    "TrackedTime": {
+      "created": "2026-07-14T09:30:00Z",
+      "id": 17,
+      "issue": {
+        "fixture_model": "Issue"
+      },
+      "issue_id": 17,
+      "time": 17,
+      "user_id": 17,
+      "user_name": "User name"
+    },
+    "TransferRepoOption": {
+      "new_owner": "New owner",
+      "team_ids": [
+        17
+      ]
+    },
+    "UpdateBranchProtectionPriories": {
+      "ids": [
+        17
+      ]
+    },
+    "UpdateBranchRepoOption": {
+      "force": true,
+      "new_commit_id": "6412ed9b309dbfa094412efae0416bb4815b9852",
+      "old_commit_id": "6412ed9b309dbfa094412efae0416bb4815b9852"
+    },
+    "UpdateFileOptions": {
+      "author": {
+        "fixture_model": "Identity"
+      },
+      "branch": "release/production",
+      "committer": {
+        "fixture_model": "Identity"
+      },
+      "content": "Fixture content for the weather station.",
+      "dates": {
+        "fixture_model": "CommitDateOptions"
+      },
+      "force_push": true,
+      "from_path": "From path",
+      "message": "Add sensor calibration workflow",
+      "new_branch": "New branch",
+      "sha": "6412ed9b309dbfa094412efae0416bb4815b9852",
+      "signoff": true
+    },
+    "UpdateRepoAvatarOption": {
+      "image": "Image"
+    },
+    "UpdateUserAvatarOption": {
+      "image": "Image"
+    },
+    "UpdateVariableOption": {
+      "description": "Weather station dashboard and sensor collector.",
+      "name": "weather-station",
+      "value": "Value"
+    },
+    "User": {
+      "active": true,
+      "avatar_url": "https://gitea.example/studio/weather-station",
+      "created": "2026-07-14T09:30:00Z",
+      "description": "Weather station dashboard and sensor collector.",
+      "email": "morgan@example.invalid",
+      "followers_count": 2,
+      "following_count": 2,
+      "full_name": "Morgan Rivers",
+      "html_url": "https://gitea.example/studio/weather-station",
+      "id": 17,
+      "is_admin": true,
+      "language": "en-US",
+      "last_login": "2026-07-14T09:30:00Z",
+      "location": "Location",
+      "login": "morgan",
+      "login_name": "morgan",
+      "prohibit_login": true,
+      "restricted": true,
+      "source_id": 17,
+      "starred_repos_count": 2,
+      "type": "User",
+      "username": "morgan",
+      "visibility": "public",
+      "website": "https://gitea.example/studio/weather-station"
+    },
+    "UserBadgeOption": {
+      "badge_slugs": [
+        "Badge slugs"
+      ]
+    },
+    "UserHeatmapData": {
+      "contributions": 17,
+      "timestamp": {
+        "fixture_model": "TimeStamp"
+      }
+    },
+    "UserMeta": {
+      "id": 17,
+      "login": "morgan"
+    },
+    "UserSettings": {
+      "description": "Weather station dashboard and sensor collector.",
+      "diff_view_style": "Diff view style",
+      "full_name": "Morgan Rivers",
+      "hide_activity": true,
+      "hide_email": true,
+      "language": "en-US",
+      "location": "Location",
+      "theme": "Theme",
+      "website": "https://gitea.example/studio/weather-station"
+    },
+    "UserSettingsOptions": {
+      "description": "Weather station dashboard and sensor collector.",
+      "diff_view_style": "Diff view style",
+      "full_name": "Morgan Rivers",
+      "hide_activity": true,
+      "hide_email": true,
+      "language": "en-US",
+      "location": "Location",
+      "theme": "Theme",
+      "website": "https://gitea.example/studio/weather-station"
+    },
+    "WatchInfo": {
+      "created_at": "2026-07-14T09:30:00Z",
+      "ignored": true,
+      "reason": null,
+      "repository_url": "https://gitea.example/studio/weather-station",
+      "subscribed": true,
+      "url": "https://gitea.example/studio/weather-station"
+    },
+    "WikiCommit": {
+      "author": {
+        "fixture_model": "CommitUser"
+      },
+      "commiter": {
+        "fixture_model": "CommitUser"
+      },
+      "message": "Add sensor calibration workflow",
+      "sha": "6412ed9b309dbfa094412efae0416bb4815b9852"
+    },
+    "WikiCommitList": {
+      "commits": [
+        {
+          "fixture_model": "WikiCommit"
+        }
+      ],
+      "count": 2
+    },
+    "WikiPage": {
+      "commit_count": 2,
+      "content_base64": "bmFtZTogRGVwbG95Cm9uOiB3b3JrZmxvd19kaXNwYXRjaApqb2JzOiB7fQo=",
+      "footer": "Footer",
+      "html_url": "https://gitea.example/studio/weather-station",
+      "last_commit": {
+        "fixture_model": "WikiCommit"
+      },
+      "sidebar": "Sidebar",
+      "sub_url": "https://gitea.example/studio/weather-station",
+      "title": "Calibrate outdoor sensors"
+    },
+    "WikiPageMetaData": {
+      "html_url": "https://gitea.example/studio/weather-station",
+      "last_commit": {
+        "fixture_model": "WikiCommit"
+      },
+      "sub_url": "https://gitea.example/studio/weather-station",
+      "title": "Calibrate outdoor sensors"
+    }
+  },
+  "requests": {
+    "ActionsDispatchWorkflow": {
+      "fixture_model": "CreateActionWorkflowDispatch"
+    },
+    "adminAddUserBadges": {
+      "fixture_model": "UserBadgeOption"
+    },
+    "adminCreateHook": {
+      "fixture_model": "CreateHookOption"
+    },
+    "adminCreateOrg": {
+      "fixture_model": "CreateOrgOption"
+    },
+    "adminCreatePublicKey": {
+      "fixture_model": "CreateKeyOption"
+    },
+    "adminCreateRepo": {
+      "fixture_model": "CreateRepoOption"
+    },
+    "adminCreateUser": {
+      "fixture_model": "CreateUserOption"
+    },
+    "adminDeleteUserBadges": {
+      "fixture_model": "UserBadgeOption"
+    },
+    "adminEditHook": {
+      "fixture_model": "EditHookOption"
+    },
+    "adminEditUser": {
+      "fixture_model": "EditUserOption"
+    },
+    "adminRenameUser": {
+      "fixture_model": "RenameUserOption"
+    },
+    "createCurrentUserRepo": {
+      "fixture_model": "CreateRepoOption"
+    },
+    "createFork": {
+      "fixture_model": "CreateForkOption"
+    },
+    "createOrgRepo": {
+      "fixture_model": "CreateRepoOption"
+    },
+    "createOrgRepoDeprecated": {
+      "fixture_model": "CreateRepoOption"
+    },
+    "createOrgVariable": {
+      "fixture_model": "CreateVariableOption"
+    },
+    "createRepoVariable": {
+      "fixture_model": "CreateVariableOption"
+    },
+    "createUserVariable": {
+      "fixture_model": "CreateVariableOption"
+    },
+    "generateRepo": {
+      "fixture_model": "GenerateRepoOption"
+    },
+    "issueAddAssignees": {
+      "fixture_model": "IssueAssigneesOption"
+    },
+    "issueAddLabel": {
+      "fixture_model": "IssueLabelsOption"
+    },
+    "issueAddTime": {
+      "fixture_model": "AddTimeOption"
+    },
+    "issueCreateComment": {
+      "fixture_model": "CreateIssueCommentOption"
+    },
+    "issueCreateIssue": {
+      "fixture_model": "CreateIssueOption"
+    },
+    "issueCreateIssueBlocking": {
+      "fixture_model": "IssueMeta"
+    },
+    "issueCreateIssueDependencies": {
+      "fixture_model": "IssueMeta"
+    },
+    "issueCreateLabel": {
+      "fixture_model": "CreateLabelOption"
+    },
+    "issueCreateMilestone": {
+      "fixture_model": "CreateMilestoneOption"
+    },
+    "issueDeleteCommentReaction": {
+      "fixture_model": "EditReactionOption"
+    },
+    "issueDeleteIssueReaction": {
+      "fixture_model": "EditReactionOption"
+    },
+    "issueEditComment": {
+      "fixture_model": "EditIssueCommentOption"
+    },
+    "issueEditCommentDeprecated": {
+      "fixture_model": "EditIssueCommentOption"
+    },
+    "issueEditIssue": {
+      "fixture_model": "EditIssueOption"
+    },
+    "issueEditIssueAttachment": {
+      "fixture_model": "EditAttachmentOptions"
+    },
+    "issueEditIssueCommentAttachment": {
+      "fixture_model": "EditAttachmentOptions"
+    },
+    "issueEditIssueDeadline": {
+      "fixture_model": "EditDeadlineOption"
+    },
+    "issueEditLabel": {
+      "fixture_model": "EditLabelOption"
+    },
+    "issueEditMilestone": {
+      "fixture_model": "EditMilestoneOption"
+    },
+    "issueLockIssue": {
+      "fixture_model": "LockIssueOption"
+    },
+    "issuePostCommentReaction": {
+      "fixture_model": "EditReactionOption"
+    },
+    "issuePostIssueReaction": {
+      "fixture_model": "EditReactionOption"
+    },
+    "issueRemoveAssignees": {
+      "fixture_model": "IssueAssigneesOption"
+    },
+    "issueRemoveIssueBlocking": {
+      "fixture_model": "IssueMeta"
+    },
+    "issueRemoveIssueDependencies": {
+      "fixture_model": "IssueMeta"
+    },
+    "issueReplaceLabels": {
+      "fixture_model": "IssueLabelsOption"
+    },
+    "orgCreate": {
+      "fixture_model": "CreateOrgOption"
+    },
+    "orgCreateHook": {
+      "fixture_model": "CreateHookOption"
+    },
+    "orgCreateLabel": {
+      "fixture_model": "CreateLabelOption"
+    },
+    "orgCreateProject": {
+      "fixture_model": "CreateProjectOption"
+    },
+    "orgCreateProjectColumn": {
+      "fixture_model": "CreateProjectColumnOption"
+    },
+    "orgCreateTeam": {
+      "fixture_model": "CreateTeamOption"
+    },
+    "orgEdit": {
+      "fixture_model": "EditOrgOption"
+    },
+    "orgEditHook": {
+      "fixture_model": "EditHookOption"
+    },
+    "orgEditLabel": {
+      "fixture_model": "EditLabelOption"
+    },
+    "orgEditProject": {
+      "fixture_model": "EditProjectOption"
+    },
+    "orgEditProjectColumn": {
+      "fixture_model": "EditProjectColumnOption"
+    },
+    "orgEditTeam": {
+      "fixture_model": "EditTeamOption"
+    },
+    "orgMoveProjectColumns": {
+      "fixture_model": "MoveProjectColumnsOption"
+    },
+    "orgMoveProjectIssue": {
+      "fixture_model": "MoveProjectIssueOption"
+    },
+    "orgUpdateAvatar": {
+      "fixture_model": "UpdateUserAvatarOption"
+    },
+    "renameOrg": {
+      "fixture_model": "RenameOrgOption"
+    },
+    "renderMarkdown": {
+      "fixture_model": "MarkdownOption"
+    },
+    "renderMarkup": {
+      "fixture_model": "MarkupOption"
+    },
+    "repoAddCollaborator": {
+      "fixture_model": "AddCollaboratorOption"
+    },
+    "repoAddPushMirror": {
+      "fixture_model": "CreatePushMirrorOption"
+    },
+    "repoApplyDiffPatch": {
+      "fixture_model": "ApplyDiffPatchFileOptions"
+    },
+    "repoChangeFiles": {
+      "fixture_model": "ChangeFilesOptions"
+    },
+    "repoCreateBranch": {
+      "fixture_model": "CreateBranchRepoOption"
+    },
+    "repoCreateBranchProtection": {
+      "fixture_model": "CreateBranchProtectionOption"
+    },
+    "repoCreateDeployToken": {
+      "fixture_model": "CreateDeployKeyTokenOption"
+    },
+    "repoCreateFile": {
+      "fixture_model": "CreateFileOptions"
+    },
+    "repoCreateHook": {
+      "fixture_model": "CreateHookOption"
+    },
+    "repoCreateKey": {
+      "fixture_model": "CreateKeyOption"
+    },
+    "repoCreateProject": {
+      "fixture_model": "CreateProjectOption"
+    },
+    "repoCreateProjectColumn": {
+      "fixture_model": "CreateProjectColumnOption"
+    },
+    "repoCreatePullRequest": {
+      "fixture_model": "CreatePullRequestOption"
+    },
+    "repoCreatePullReview": {
+      "fixture_model": "CreatePullReviewOptions"
+    },
+    "repoCreatePullReviewCommentReply": {
+      "fixture_model": "CreatePullReviewCommentReplyOptions"
+    },
+    "repoCreatePullReviewRequests": {
+      "fixture_model": "PullReviewRequestOptions"
+    },
+    "repoCreateRelease": {
+      "fixture_model": "CreateReleaseOption"
+    },
+    "repoCreateStatus": {
+      "fixture_model": "CreateStatusOption"
+    },
+    "repoCreateTag": {
+      "fixture_model": "CreateTagOption"
+    },
+    "repoCreateTagProtection": {
+      "fixture_model": "CreateTagProtectionOption"
+    },
+    "repoCreateWikiPage": {
+      "fixture_model": "CreateWikiPageOptions"
+    },
+    "repoDeleteFile": {
+      "fixture_model": "DeleteFileOptions"
+    },
+    "repoDeletePullReviewRequests": {
+      "fixture_model": "PullReviewRequestOptions"
+    },
+    "repoDismissPullReview": {
+      "fixture_model": "DismissPullReviewOptions"
+    },
+    "repoEdit": {
+      "fixture_model": "EditRepoOption"
+    },
+    "repoEditBranchProtection": {
+      "fixture_model": "EditBranchProtectionOption"
+    },
+    "repoEditGitHook": {
+      "fixture_model": "EditGitHookOption"
+    },
+    "repoEditHook": {
+      "fixture_model": "EditHookOption"
+    },
+    "repoEditProject": {
+      "fixture_model": "EditProjectOption"
+    },
+    "repoEditProjectColumn": {
+      "fixture_model": "EditProjectColumnOption"
+    },
+    "repoEditPullRequest": {
+      "fixture_model": "EditPullRequestOption"
+    },
+    "repoEditRelease": {
+      "fixture_model": "EditReleaseOption"
+    },
+    "repoEditReleaseAttachment": {
+      "fixture_model": "EditAttachmentOptions"
+    },
+    "repoEditTagProtection": {
+      "fixture_model": "EditTagProtectionOption"
+    },
+    "repoEditWikiPage": {
+      "fixture_model": "CreateWikiPageOptions"
+    },
+    "repoGetFileContentsPost": {
+      "fixture_model": "GetFilesOptions"
+    },
+    "repoMergePullRequest": {
+      "fixture_model": "MergePullRequestOption"
+    },
+    "repoMergeUpstream": {
+      "fixture_model": "MergeUpstreamRequest"
+    },
+    "repoMigrate": {
+      "fixture_model": "MigrateRepoOptions"
+    },
+    "repoMoveProjectColumns": {
+      "fixture_model": "MoveProjectColumnsOption"
+    },
+    "repoMoveProjectIssue": {
+      "fixture_model": "MoveProjectIssueOption"
+    },
+    "repoRenameBranch": {
+      "fixture_model": "RenameBranchRepoOption"
+    },
+    "repoSubmitPullReview": {
+      "fixture_model": "SubmitPullReviewOptions"
+    },
+    "repoTransfer": {
+      "fixture_model": "TransferRepoOption"
+    },
+    "repoUpdateAvatar": {
+      "fixture_model": "UpdateRepoAvatarOption"
+    },
+    "repoUpdateBranch": {
+      "fixture_model": "UpdateBranchRepoOption"
+    },
+    "repoUpdateBranchProtectionPriories": {
+      "fixture_model": "UpdateBranchProtectionPriories"
+    },
+    "repoUpdateFile": {
+      "fixture_model": "UpdateFileOptions"
+    },
+    "repoUpdateTopics": {
+      "fixture_model": "RepoTopicOptions"
+    },
+    "updateAdminRunner": {
+      "fixture_model": "EditActionRunnerOption"
+    },
+    "updateOrgRunner": {
+      "fixture_model": "EditActionRunnerOption"
+    },
+    "updateOrgSecret": {
+      "fixture_model": "CreateOrUpdateSecretOption"
+    },
+    "updateOrgVariable": {
+      "fixture_model": "UpdateVariableOption"
+    },
+    "updateRepoRunner": {
+      "fixture_model": "EditActionRunnerOption"
+    },
+    "updateRepoSecret": {
+      "fixture_model": "CreateOrUpdateSecretOption"
+    },
+    "updateRepoVariable": {
+      "fixture_model": "UpdateVariableOption"
+    },
+    "updateUserRunner": {
+      "fixture_model": "EditActionRunnerOption"
+    },
+    "updateUserSecret": {
+      "fixture_model": "CreateOrUpdateSecretOption"
+    },
+    "updateUserSettings": {
+      "fixture_model": "UserSettingsOptions"
+    },
+    "updateUserVariable": {
+      "fixture_model": "UpdateVariableOption"
+    },
+    "userAddEmail": {
+      "fixture_model": "CreateEmailOption"
+    },
+    "userCreateHook": {
+      "fixture_model": "CreateHookOption"
+    },
+    "userCreateOAuth2Application": {
+      "fixture_model": "CreateOAuth2ApplicationOptions"
+    },
+    "userCreateToken": {
+      "fixture_model": "CreateAccessTokenOption"
+    },
+    "userCurrentCreateProject": {
+      "fixture_model": "CreateProjectOption"
+    },
+    "userCurrentCreateProjectColumn": {
+      "fixture_model": "CreateProjectColumnOption"
+    },
+    "userCurrentEditProject": {
+      "fixture_model": "EditProjectOption"
+    },
+    "userCurrentEditProjectColumn": {
+      "fixture_model": "EditProjectColumnOption"
+    },
+    "userCurrentMoveProjectColumns": {
+      "fixture_model": "MoveProjectColumnsOption"
+    },
+    "userCurrentMoveProjectIssue": {
+      "fixture_model": "MoveProjectIssueOption"
+    },
+    "userCurrentPostGPGKey": {
+      "fixture_model": "CreateGPGKeyOption"
+    },
+    "userCurrentPostKey": {
+      "fixture_model": "CreateKeyOption"
+    },
+    "userDeleteEmail": {
+      "fixture_model": "DeleteEmailOption"
+    },
+    "userEditHook": {
+      "fixture_model": "EditHookOption"
+    },
+    "userUpdateAvatar": {
+      "fixture_model": "UpdateUserAvatarOption"
+    },
+    "userUpdateOAuth2Application": {
+      "fixture_model": "CreateOAuth2ApplicationOptions"
+    }
+  },
+  "responses": {
+    "ActionsDispatchWorkflow": {
+      "fixture_model": "RunDetails"
+    },
+    "ActionsGetWorkflow": {
+      "fixture_model": "ActionWorkflow"
+    },
+    "ActionsListRepositoryWorkflows": {
+      "fixture_model": "ActionWorkflowResponse"
+    },
+    "ActionsListWorkflowRuns": {
+      "fixture_model": "ActionWorkflowRunsResponse"
+    },
+    "GetAnnotatedTag": {
+      "fixture_model": "AnnotatedTag"
+    },
+    "GetBlob": {
+      "fixture_model": "GitBlobResponse"
+    },
+    "GetTree": {
+      "fixture_model": "GitTreeResponse"
+    },
+    "GetWorkflowRun": {
+      "fixture_model": "ActionWorkflowRun"
+    },
+    "ListActionTasks": {
+      "fixture_model": "ActionTaskResponse"
+    },
+    "acceptRepoTransfer": {
+      "fixture_model": "Repository"
+    },
+    "adminCreateHook": {
+      "fixture_model": "Hook"
+    },
+    "adminCreateOrg": {
+      "fixture_model": "Organization"
+    },
+    "adminCreatePublicKey": {
+      "fixture_model": "PublicKey"
+    },
+    "adminCreateRepo": {
+      "fixture_model": "Repository"
+    },
+    "adminCreateRunnerRegistrationToken": {
+      "token": "synthetic-runner-registration-token"
+    },
+    "adminCreateUser": {
+      "fixture_model": "User"
+    },
+    "adminCronList": [
+      {
+        "fixture_model": "Cron"
+      }
+    ],
+    "adminEditHook": {
+      "fixture_model": "Hook"
+    },
+    "adminEditUser": {
+      "fixture_model": "User"
+    },
+    "adminGetAllEmails": [
+      {
+        "fixture_model": "Email"
+      }
+    ],
+    "adminGetAllOrgs": [
+      {
+        "fixture_model": "Organization"
+      }
+    ],
+    "adminGetHook": {
+      "fixture_model": "Hook"
+    },
+    "adminListHooks": [
+      {
+        "fixture_model": "Hook"
+      }
+    ],
+    "adminListPackages": [
+      {
+        "fixture_model": "Package"
+      }
+    ],
+    "adminListUserBadges": [
+      {
+        "fixture_model": "Badge"
+      }
+    ],
+    "adminSearchEmails": [
+      {
+        "fixture_model": "Email"
+      }
+    ],
+    "adminSearchUsers": [
+      {
+        "fixture_model": "User"
+      }
+    ],
+    "adminUnadoptedList": [
+      "Response"
+    ],
+    "approveWorkflowRun": {
+      "fixture_model": "ActionWorkflowRun"
+    },
+    "cancelWorkflowRun": {
+      "fixture_model": "ActionWorkflowRun"
+    },
+    "createCurrentUserRepo": {
+      "fixture_model": "Repository"
+    },
+    "createFork": {
+      "fixture_model": "Repository"
+    },
+    "createOrgRepo": {
+      "fixture_model": "Repository"
+    },
+    "createOrgRepoDeprecated": {
+      "fixture_model": "Repository"
+    },
+    "deleteOrgVariable": {
+      "fixture_model": "ActionVariable"
+    },
+    "deleteRepoVariable": {
+      "fixture_model": "ActionVariable"
+    },
+    "forceCancelWorkflowRun": {
+      "fixture_model": "ActionWorkflowRun"
+    },
+    "generateRepo": {
+      "fixture_model": "Repository"
+    },
+    "getAdminRunner": {
+      "fixture_model": "ActionRunner"
+    },
+    "getAdminRunners": {
+      "fixture_model": "ActionRunnersResponse"
+    },
+    "getArtifact": {
+      "fixture_model": "ActionArtifact"
+    },
+    "getArtifacts": {
+      "fixture_model": "ActionArtifactsResponse"
+    },
+    "getArtifactsOfRun": {
+      "fixture_model": "ActionArtifactsResponse"
+    },
+    "getCurrentToken": {
+      "fixture_model": "CurrentAccessToken"
+    },
+    "getGeneralAPISettings": {
+      "fixture_model": "GeneralAPISettings"
+    },
+    "getGeneralAttachmentSettings": {
+      "fixture_model": "GeneralAttachmentSettings"
+    },
+    "getGeneralRepositorySettings": {
+      "fixture_model": "GeneralRepoSettings"
+    },
+    "getGeneralUISettings": {
+      "fixture_model": "GeneralUISettings"
+    },
+    "getGitignoreTemplateInfo": {
+      "fixture_model": "GitignoreTemplateInfo"
+    },
+    "getLabelTemplateInfo": [
+      {
+        "fixture_model": "LabelTemplate"
+      }
+    ],
+    "getLatestPackageVersion": {
+      "fixture_model": "Package"
+    },
+    "getLicenseTemplateInfo": {
+      "fixture_model": "LicenseTemplateInfo"
+    },
+    "getOrgRunner": {
+      "fixture_model": "ActionRunner"
+    },
+    "getOrgRunners": {
+      "fixture_model": "ActionRunnersResponse"
+    },
+    "getOrgVariable": {
+      "fixture_model": "ActionVariable"
+    },
+    "getOrgVariablesList": [
+      {
+        "fixture_model": "ActionVariable"
+      }
+    ],
+    "getOrgWorkflowJobs": {
+      "fixture_model": "ActionWorkflowJobsResponse"
+    },
+    "getOrgWorkflowRuns": {
+      "fixture_model": "ActionWorkflowRunsResponse"
+    },
+    "getPackage": {
+      "fixture_model": "Package"
+    },
+    "getRepoRunner": {
+      "fixture_model": "ActionRunner"
+    },
+    "getRepoRunners": {
+      "fixture_model": "ActionRunnersResponse"
+    },
+    "getRepoVariable": {
+      "fixture_model": "ActionVariable"
+    },
+    "getRepoVariablesList": [
+      {
+        "fixture_model": "ActionVariable"
+      }
+    ],
+    "getUserRunner": {
+      "fixture_model": "ActionRunner"
+    },
+    "getUserRunners": {
+      "fixture_model": "ActionRunnersResponse"
+    },
+    "getUserSettings": {
+      "fixture_model": "UserSettings"
+    },
+    "getUserVariable": {
+      "fixture_model": "ActionVariable"
+    },
+    "getUserVariablesList": [
+      {
+        "fixture_model": "ActionVariable"
+      }
+    ],
+    "getUserWorkflowJobs": {
+      "fixture_model": "ActionWorkflowJobsResponse"
+    },
+    "getUserWorkflowRuns": {
+      "fixture_model": "ActionWorkflowRunsResponse"
+    },
+    "getVersion": {
+      "fixture_model": "ServerVersion"
+    },
+    "getWorkflowJob": {
+      "fixture_model": "ActionWorkflowJob"
+    },
+    "getWorkflowRunAttempt": {
+      "fixture_model": "ActionWorkflowRun"
+    },
+    "getWorkflowRuns": {
+      "fixture_model": "ActionWorkflowRunsResponse"
+    },
+    "issueAddAssignees": {
+      "fixture_model": "Issue"
+    },
+    "issueAddLabel": [
+      {
+        "fixture_model": "Label"
+      }
+    ],
+    "issueAddTime": {
+      "fixture_model": "TrackedTime"
+    },
+    "issueCheckSubscription": {
+      "fixture_model": "WatchInfo"
+    },
+    "issueCreateComment": {
+      "fixture_model": "Comment"
+    },
+    "issueCreateIssue": {
+      "fixture_model": "Issue"
+    },
+    "issueCreateIssueAttachment": {
+      "fixture_model": "Attachment"
+    },
+    "issueCreateIssueBlocking": {
+      "fixture_model": "Issue"
+    },
+    "issueCreateIssueCommentAttachment": {
+      "fixture_model": "Attachment"
+    },
+    "issueCreateIssueDependencies": {
+      "fixture_model": "Issue"
+    },
+    "issueCreateLabel": {
+      "fixture_model": "Label"
+    },
+    "issueCreateMilestone": {
+      "fixture_model": "Milestone"
+    },
+    "issueEditComment": {
+      "fixture_model": "Comment"
+    },
+    "issueEditCommentDeprecated": {
+      "fixture_model": "Comment"
+    },
+    "issueEditIssue": {
+      "fixture_model": "Issue"
+    },
+    "issueEditIssueAttachment": {
+      "fixture_model": "Attachment"
+    },
+    "issueEditIssueCommentAttachment": {
+      "fixture_model": "Attachment"
+    },
+    "issueEditIssueDeadline": {
+      "fixture_model": "IssueDeadline"
+    },
+    "issueEditLabel": {
+      "fixture_model": "Label"
+    },
+    "issueEditMilestone": {
+      "fixture_model": "Milestone"
+    },
+    "issueGetComment": {
+      "fixture_model": "Comment"
+    },
+    "issueGetCommentReactions": [
+      {
+        "fixture_model": "Reaction"
+      }
+    ],
+    "issueGetComments": [
+      {
+        "fixture_model": "Comment"
+      }
+    ],
+    "issueGetCommentsAndTimeline": [
+      {
+        "fixture_model": "TimelineComment"
+      }
+    ],
+    "issueGetIssue": {
+      "fixture_model": "Issue"
+    },
+    "issueGetIssueAttachment": {
+      "fixture_model": "Attachment"
+    },
+    "issueGetIssueCommentAttachment": {
+      "fixture_model": "Attachment"
+    },
+    "issueGetIssueReactions": [
+      {
+        "fixture_model": "Reaction"
+      }
+    ],
+    "issueGetLabel": {
+      "fixture_model": "Label"
+    },
+    "issueGetLabels": [
+      {
+        "fixture_model": "Label"
+      }
+    ],
+    "issueGetMilestone": {
+      "fixture_model": "Milestone"
+    },
+    "issueGetMilestonesList": [
+      {
+        "fixture_model": "Milestone"
+      }
+    ],
+    "issueGetRepoComments": [
+      {
+        "fixture_model": "Comment"
+      }
+    ],
+    "issueListBlocks": [
+      {
+        "fixture_model": "Issue"
+      }
+    ],
+    "issueListIssueAttachments": [
+      {
+        "fixture_model": "Attachment"
+      }
+    ],
+    "issueListIssueCommentAttachments": [
+      {
+        "fixture_model": "Attachment"
+      }
+    ],
+    "issueListIssueDependencies": [
+      {
+        "fixture_model": "Issue"
+      }
+    ],
+    "issueListIssues": [
+      {
+        "fixture_model": "Issue"
+      }
+    ],
+    "issueListLabels": [
+      {
+        "fixture_model": "Label"
+      }
+    ],
+    "issuePostCommentReaction": {
+      "fixture_model": "Reaction"
+    },
+    "issuePostIssueReaction": {
+      "fixture_model": "Reaction"
+    },
+    "issueRemoveAssignees": {
+      "fixture_model": "Issue"
+    },
+    "issueRemoveIssueBlocking": {
+      "fixture_model": "Issue"
+    },
+    "issueRemoveIssueDependencies": {
+      "fixture_model": "Issue"
+    },
+    "issueReplaceLabels": [
+      {
+        "fixture_model": "Label"
+      }
+    ],
+    "issueSearchIssues": [
+      {
+        "fixture_model": "Issue"
+      }
+    ],
+    "issueSubscriptions": [
+      {
+        "fixture_model": "User"
+      }
+    ],
+    "issueTrackedTimes": [
+      {
+        "fixture_model": "TrackedTime"
+      }
+    ],
+    "listAdminWorkflowJobs": {
+      "fixture_model": "ActionWorkflowJobsResponse"
+    },
+    "listAdminWorkflowRuns": {
+      "fixture_model": "ActionWorkflowRunsResponse"
+    },
+    "listForks": [
+      {
+        "fixture_model": "Repository"
+      }
+    ],
+    "listGitignoresTemplates": [
+      "Response"
+    ],
+    "listLabelTemplates": [
+      "Response"
+    ],
+    "listLicenseTemplates": [
+      {
+        "fixture_model": "LicensesTemplateListEntry"
+      }
+    ],
+    "listPackageFiles": [
+      {
+        "fixture_model": "PackageFile"
+      }
+    ],
+    "listPackageVersions": [
+      {
+        "fixture_model": "Package"
+      }
+    ],
+    "listPackages": [
+      {
+        "fixture_model": "Package"
+      }
+    ],
+    "listWorkflowJobs": {
+      "fixture_model": "ActionWorkflowJobsResponse"
+    },
+    "listWorkflowRunAttemptJobs": {
+      "fixture_model": "ActionWorkflowJobsResponse"
+    },
+    "listWorkflowRunJobs": {
+      "fixture_model": "ActionWorkflowJobsResponse"
+    },
+    "notifyGetList": [
+      {
+        "fixture_model": "NotificationThread"
+      }
+    ],
+    "notifyGetRepoList": [
+      {
+        "fixture_model": "NotificationThread"
+      }
+    ],
+    "notifyGetThread": {
+      "fixture_model": "NotificationThread"
+    },
+    "notifyNewAvailable": {
+      "fixture_model": "NotificationCount"
+    },
+    "notifyReadList": [
+      {
+        "fixture_model": "NotificationThread"
+      }
+    ],
+    "notifyReadRepoList": [
+      {
+        "fixture_model": "NotificationThread"
+      }
+    ],
+    "notifyReadThread": {
+      "fixture_model": "NotificationThread"
+    },
+    "orgCreate": {
+      "fixture_model": "Organization"
+    },
+    "orgCreateHook": {
+      "fixture_model": "Hook"
+    },
+    "orgCreateLabel": {
+      "fixture_model": "Label"
+    },
+    "orgCreateProject": {
+      "fixture_model": "Project"
+    },
+    "orgCreateProjectColumn": {
+      "fixture_model": "ProjectColumn"
+    },
+    "orgCreateRunnerRegistrationToken": {
+      "token": "synthetic-runner-registration-token"
+    },
+    "orgCreateTeam": {
+      "fixture_model": "Team"
+    },
+    "orgEdit": {
+      "fixture_model": "Organization"
+    },
+    "orgEditHook": {
+      "fixture_model": "Hook"
+    },
+    "orgEditLabel": {
+      "fixture_model": "Label"
+    },
+    "orgEditProject": {
+      "fixture_model": "Project"
+    },
+    "orgEditProjectColumn": {
+      "fixture_model": "ProjectColumn"
+    },
+    "orgEditTeam": {
+      "fixture_model": "Team"
+    },
+    "orgGet": {
+      "fixture_model": "Organization"
+    },
+    "orgGetAll": [
+      {
+        "fixture_model": "Organization"
+      }
+    ],
+    "orgGetHook": {
+      "fixture_model": "Hook"
+    },
+    "orgGetLabel": {
+      "fixture_model": "Label"
+    },
+    "orgGetProject": {
+      "fixture_model": "Project"
+    },
+    "orgGetProjectColumn": {
+      "fixture_model": "ProjectColumn"
+    },
+    "orgGetTeam": {
+      "fixture_model": "Team"
+    },
+    "orgGetUserPermissions": {
+      "fixture_model": "OrganizationPermissions"
+    },
+    "orgListActionsSecrets": [
+      {
+        "fixture_model": "Secret"
+      }
+    ],
+    "orgListActivityFeeds": [
+      {
+        "fixture_model": "Activity"
+      }
+    ],
+    "orgListCurrentUserOrgs": [
+      {
+        "fixture_model": "Organization"
+      }
+    ],
+    "orgListHooks": [
+      {
+        "fixture_model": "Hook"
+      }
+    ],
+    "orgListLabels": [
+      {
+        "fixture_model": "Label"
+      }
+    ],
+    "orgListMembers": [
+      {
+        "fixture_model": "User"
+      }
+    ],
+    "orgListProjectColumnIssues": [
+      {
+        "fixture_model": "Issue"
+      }
+    ],
+    "orgListProjectColumns": [
+      {
+        "fixture_model": "ProjectColumn"
+      }
+    ],
+    "orgListProjects": [
+      {
+        "fixture_model": "Project"
+      }
+    ],
+    "orgListPublicMembers": [
+      {
+        "fixture_model": "User"
+      }
+    ],
+    "orgListRepos": [
+      {
+        "fixture_model": "Repository"
+      }
+    ],
+    "orgListTeamActivityFeeds": [
+      {
+        "fixture_model": "Activity"
+      }
+    ],
+    "orgListTeamMember": {
+      "fixture_model": "User"
+    },
+    "orgListTeamMembers": [
+      {
+        "fixture_model": "User"
+      }
+    ],
+    "orgListTeamRepo": {
+      "fixture_model": "Repository"
+    },
+    "orgListTeamRepos": [
+      {
+        "fixture_model": "Repository"
+      }
+    ],
+    "orgListTeams": [
+      {
+        "fixture_model": "Team"
+      }
+    ],
+    "orgListUserOrgs": [
+      {
+        "fixture_model": "Organization"
+      }
+    ],
+    "organizationListBlocks": [
+      {
+        "fixture_model": "User"
+      }
+    ],
+    "rejectRepoTransfer": {
+      "fixture_model": "Repository"
+    },
+    "repoAddPushMirror": {
+      "fixture_model": "PushMirror"
+    },
+    "repoApplyDiffPatch": {
+      "fixture_model": "FileResponse"
+    },
+    "repoChangeFiles": {
+      "fixture_model": "FilesResponse"
+    },
+    "repoCheckTeam": {
+      "fixture_model": "Team"
+    },
+    "repoCompareDiff": {
+      "fixture_model": "Compare"
+    },
+    "repoCreateBranch": {
+      "fixture_model": "Branch"
+    },
+    "repoCreateBranchProtection": {
+      "fixture_model": "BranchProtection"
+    },
+    "repoCreateDeployToken": {
+      "fixture_model": "DeployKey"
+    },
+    "repoCreateFile": {
+      "fixture_model": "FileResponse"
+    },
+    "repoCreateHook": {
+      "fixture_model": "Hook"
+    },
+    "repoCreateKey": {
+      "fixture_model": "DeployKey"
+    },
+    "repoCreateProject": {
+      "fixture_model": "Project"
+    },
+    "repoCreateProjectColumn": {
+      "fixture_model": "ProjectColumn"
+    },
+    "repoCreatePullRequest": {
+      "fixture_model": "PullRequest"
+    },
+    "repoCreatePullReview": {
+      "fixture_model": "PullReview"
+    },
+    "repoCreatePullReviewCommentReply": {
+      "fixture_model": "PullReviewComment"
+    },
+    "repoCreatePullReviewRequests": [
+      {
+        "fixture_model": "PullReview"
+      }
+    ],
+    "repoCreateRelease": {
+      "fixture_model": "Release"
+    },
+    "repoCreateRunnerRegistrationToken": {
+      "token": "synthetic-runner-registration-token"
+    },
+    "repoCreateStatus": {
+      "fixture_model": "CommitStatus"
+    },
+    "repoCreateTag": {
+      "fixture_model": "Tag"
+    },
+    "repoCreateTagProtection": {
+      "fixture_model": "TagProtection"
+    },
+    "repoCreateWikiPage": {
+      "fixture_model": "WikiPage"
+    },
+    "repoDeleteFile": {
+      "fixture_model": "FileDeleteResponse"
+    },
+    "repoDismissPullReview": {
+      "fixture_model": "PullReview"
+    },
+    "repoEdit": {
+      "fixture_model": "Repository"
+    },
+    "repoEditBranchProtection": {
+      "fixture_model": "BranchProtection"
+    },
+    "repoEditGitHook": {
+      "fixture_model": "GitHook"
+    },
+    "repoEditHook": {
+      "fixture_model": "Hook"
+    },
+    "repoEditProject": {
+      "fixture_model": "Project"
+    },
+    "repoEditProjectColumn": {
+      "fixture_model": "ProjectColumn"
+    },
+    "repoEditPullRequest": {
+      "fixture_model": "PullRequest"
+    },
+    "repoEditRelease": {
+      "fixture_model": "Release"
+    },
+    "repoEditReleaseAttachment": {
+      "fixture_model": "Attachment"
+    },
+    "repoEditTagProtection": {
+      "fixture_model": "TagProtection"
+    },
+    "repoEditWikiPage": {
+      "fixture_model": "WikiPage"
+    },
+    "repoGet": {
+      "fixture_model": "Repository"
+    },
+    "repoGetAllCommits": [
+      {
+        "fixture_model": "Commit"
+      }
+    ],
+    "repoGetAssignees": [
+      {
+        "fixture_model": "User"
+      }
+    ],
+    "repoGetBranch": {
+      "fixture_model": "Branch"
+    },
+    "repoGetBranchProtection": {
+      "fixture_model": "BranchProtection"
+    },
+    "repoGetByID": {
+      "fixture_model": "Repository"
+    },
+    "repoGetCombinedStatusByRef": {
+      "fixture_model": "CombinedStatus"
+    },
+    "repoGetCommitPullRequest": {
+      "fixture_model": "PullRequest"
+    },
+    "repoGetContents": {
+      "fixture_model": "ContentsResponse"
+    },
+    "repoGetContentsExt": {
+      "fixture_model": "ContentsExtResponse"
+    },
+    "repoGetContentsList": [
+      {
+        "fixture_model": "ContentsResponse"
+      }
+    ],
+    "repoGetFileContents": [
+      {
+        "fixture_model": "ContentsResponse"
+      }
+    ],
+    "repoGetFileContentsPost": [
+      {
+        "fixture_model": "ContentsResponse"
+      }
+    ],
+    "repoGetGitHook": {
+      "fixture_model": "GitHook"
+    },
+    "repoGetHook": {
+      "fixture_model": "Hook"
+    },
+    "repoGetIssueConfig": {
+      "fixture_model": "IssueConfig"
+    },
+    "repoGetIssueTemplates": [
+      {
+        "fixture_model": "IssueTemplate"
+      }
+    ],
+    "repoGetKey": {
+      "fixture_model": "DeployKey"
+    },
+    "repoGetLanguages": {
+      "PHP": 17
+    },
+    "repoGetLatestRelease": {
+      "fixture_model": "Release"
+    },
+    "repoGetLicenses": [
+      "Response"
+    ],
+    "repoGetNote": {
+      "fixture_model": "Note"
+    },
+    "repoGetProject": {
+      "fixture_model": "Project"
+    },
+    "repoGetProjectColumn": {
+      "fixture_model": "ProjectColumn"
+    },
+    "repoGetPullRequest": {
+      "fixture_model": "PullRequest"
+    },
+    "repoGetPullRequestByBaseHead": {
+      "fixture_model": "PullRequest"
+    },
+    "repoGetPullRequestCommits": [
+      {
+        "fixture_model": "Commit"
+      }
+    ],
+    "repoGetPullRequestFiles": [
+      {
+        "fixture_model": "ChangedFile"
+      }
+    ],
+    "repoGetPullReview": {
+      "fixture_model": "PullReview"
+    },
+    "repoGetPullReviewComments": [
+      {
+        "fixture_model": "PullReviewComment"
+      }
+    ],
+    "repoGetPushMirrorByRemoteName": {
+      "fixture_model": "PushMirror"
+    },
+    "repoGetRelease": {
+      "fixture_model": "Release"
+    },
+    "repoGetReleaseAttachment": {
+      "fixture_model": "Attachment"
+    },
+    "repoGetReleaseByTag": {
+      "fixture_model": "Release"
+    },
+    "repoGetRepoPermissions": {
+      "fixture_model": "RepoCollaboratorPermission"
+    },
+    "repoGetReviewers": [
+      {
+        "fixture_model": "User"
+      }
+    ],
+    "repoGetSingleCommit": {
+      "fixture_model": "Commit"
+    },
+    "repoGetTag": {
+      "fixture_model": "Tag"
+    },
+    "repoGetTagProtection": {
+      "fixture_model": "TagProtection"
+    },
+    "repoGetWikiPage": {
+      "fixture_model": "WikiPage"
+    },
+    "repoGetWikiPageRevisions": {
+      "fixture_model": "WikiCommitList"
+    },
+    "repoGetWikiPages": [
+      {
+        "fixture_model": "WikiPageMetaData"
+      }
+    ],
+    "repoListActionsSecrets": [
+      {
+        "fixture_model": "Secret"
+      }
+    ],
+    "repoListActivityFeeds": [
+      {
+        "fixture_model": "Activity"
+      }
+    ],
+    "repoListAllGitRefs": [
+      {
+        "fixture_model": "Reference"
+      }
+    ],
+    "repoListBranchProtection": [
+      {
+        "fixture_model": "BranchProtection"
+      }
+    ],
+    "repoListBranches": [
+      {
+        "fixture_model": "Branch"
+      }
+    ],
+    "repoListCollaborators": [
+      {
+        "fixture_model": "User"
+      }
+    ],
+    "repoListGitHooks": [
+      {
+        "fixture_model": "GitHook"
+      }
+    ],
+    "repoListGitRefs": [
+      {
+        "fixture_model": "Reference"
+      }
+    ],
+    "repoListHooks": [
+      {
+        "fixture_model": "Hook"
+      }
+    ],
+    "repoListKeys": [
+      {
+        "fixture_model": "DeployKey"
+      }
+    ],
+    "repoListPinnedIssues": [
+      {
+        "fixture_model": "Issue"
+      }
+    ],
+    "repoListPinnedPullRequests": [
+      {
+        "fixture_model": "PullRequest"
+      }
+    ],
+    "repoListProjectColumnIssues": [
+      {
+        "fixture_model": "Issue"
+      }
+    ],
+    "repoListProjectColumns": [
+      {
+        "fixture_model": "ProjectColumn"
+      }
+    ],
+    "repoListProjects": [
+      {
+        "fixture_model": "Project"
+      }
+    ],
+    "repoListPullRequests": [
+      {
+        "fixture_model": "PullRequest"
+      }
+    ],
+    "repoListPullReviews": [
+      {
+        "fixture_model": "PullReview"
+      }
+    ],
+    "repoListPushMirrors": [
+      {
+        "fixture_model": "PushMirror"
+      }
+    ],
+    "repoListReleaseAttachments": [
+      {
+        "fixture_model": "Attachment"
+      }
+    ],
+    "repoListReleases": [
+      {
+        "fixture_model": "Release"
+      }
+    ],
+    "repoListStargazers": [
+      {
+        "fixture_model": "User"
+      }
+    ],
+    "repoListStatuses": [
+      {
+        "fixture_model": "CommitStatus"
+      }
+    ],
+    "repoListStatusesByRef": [
+      {
+        "fixture_model": "CommitStatus"
+      }
+    ],
+    "repoListSubscribers": [
+      {
+        "fixture_model": "User"
+      }
+    ],
+    "repoListTagProtection": [
+      {
+        "fixture_model": "TagProtection"
+      }
+    ],
+    "repoListTags": [
+      {
+        "fixture_model": "Tag"
+      }
+    ],
+    "repoListTeams": [
+      {
+        "fixture_model": "Team"
+      }
+    ],
+    "repoListTopics": {
+      "fixture_model": "TopicName"
+    },
+    "repoMergeUpstream": {
+      "fixture_model": "MergeUpstreamResponse"
+    },
+    "repoMigrate": {
+      "fixture_model": "Repository"
+    },
+    "repoNewPinAllowed": {
+      "fixture_model": "NewIssuePinsAllowed"
+    },
+    "repoSearch": {
+      "fixture_model": "SearchResults"
+    },
+    "repoSubmitPullReview": {
+      "fixture_model": "PullReview"
+    },
+    "repoTrackedTimes": [
+      {
+        "fixture_model": "TrackedTime"
+      }
+    ],
+    "repoTransfer": {
+      "fixture_model": "Repository"
+    },
+    "repoUnDismissPullReview": {
+      "fixture_model": "PullReview"
+    },
+    "repoUpdateFile": {
+      "fixture_model": "FileResponse"
+    },
+    "repoValidateIssueConfig": {
+      "fixture_model": "IssueConfigValidation"
+    },
+    "rerunWorkflowJob": {
+      "fixture_model": "ActionWorkflowJob"
+    },
+    "rerunWorkflowRun": {
+      "fixture_model": "ActionWorkflowRun"
+    },
+    "teamSearch": {
+      "data": [
+        {
+          "fixture_model": "Team"
+        }
+      ],
+      "ok": true
+    },
+    "topicSearch": {
+      "fixture_model": "TopicListResponse"
+    },
+    "updateAdminRunner": {
+      "fixture_model": "ActionRunner"
+    },
+    "updateOrgRunner": {
+      "fixture_model": "ActionRunner"
+    },
+    "updateRepoRunner": {
+      "fixture_model": "ActionRunner"
+    },
+    "updateUserRunner": {
+      "fixture_model": "ActionRunner"
+    },
+    "updateUserSettings": {
+      "fixture_model": "UserSettings"
+    },
+    "userAddEmail": [
+      {
+        "fixture_model": "Email"
+      }
+    ],
+    "userCreateHook": {
+      "fixture_model": "Hook"
+    },
+    "userCreateOAuth2Application": {
+      "fixture_model": "OAuth2Application"
+    },
+    "userCreateRunnerRegistrationToken": {
+      "token": "synthetic-runner-registration-token"
+    },
+    "userCreateToken": {
+      "fixture_model": "AccessToken"
+    },
+    "userCurrentCheckSubscription": {
+      "fixture_model": "WatchInfo"
+    },
+    "userCurrentCreateProject": {
+      "fixture_model": "Project"
+    },
+    "userCurrentCreateProjectColumn": {
+      "fixture_model": "ProjectColumn"
+    },
+    "userCurrentEditProject": {
+      "fixture_model": "Project"
+    },
+    "userCurrentEditProjectColumn": {
+      "fixture_model": "ProjectColumn"
+    },
+    "userCurrentGetGPGKey": {
+      "fixture_model": "GPGKey"
+    },
+    "userCurrentGetKey": {
+      "fixture_model": "PublicKey"
+    },
+    "userCurrentGetProject": {
+      "fixture_model": "Project"
+    },
+    "userCurrentGetProjectColumn": {
+      "fixture_model": "ProjectColumn"
+    },
+    "userCurrentListFollowers": [
+      {
+        "fixture_model": "User"
+      }
+    ],
+    "userCurrentListFollowing": [
+      {
+        "fixture_model": "User"
+      }
+    ],
+    "userCurrentListGPGKeys": [
+      {
+        "fixture_model": "GPGKey"
+      }
+    ],
+    "userCurrentListKeys": [
+      {
+        "fixture_model": "PublicKey"
+      }
+    ],
+    "userCurrentListProjectColumnIssues": [
+      {
+        "fixture_model": "Issue"
+      }
+    ],
+    "userCurrentListProjectColumns": [
+      {
+        "fixture_model": "ProjectColumn"
+      }
+    ],
+    "userCurrentListProjects": [
+      {
+        "fixture_model": "Project"
+      }
+    ],
+    "userCurrentListRepos": [
+      {
+        "fixture_model": "Repository"
+      }
+    ],
+    "userCurrentListStarred": [
+      {
+        "fixture_model": "Repository"
+      }
+    ],
+    "userCurrentListSubscriptions": [
+      {
+        "fixture_model": "Repository"
+      }
+    ],
+    "userCurrentPostGPGKey": {
+      "fixture_model": "GPGKey"
+    },
+    "userCurrentPostKey": {
+      "fixture_model": "PublicKey"
+    },
+    "userCurrentPutSubscription": {
+      "fixture_model": "WatchInfo"
+    },
+    "userCurrentTrackedTimes": [
+      {
+        "fixture_model": "TrackedTime"
+      }
+    ],
+    "userEditHook": {
+      "fixture_model": "Hook"
+    },
+    "userGet": {
+      "fixture_model": "User"
+    },
+    "userGetCurrent": {
+      "fixture_model": "User"
+    },
+    "userGetHeatmapData": [
+      {
+        "fixture_model": "UserHeatmapData"
+      }
+    ],
+    "userGetHook": {
+      "fixture_model": "Hook"
+    },
+    "userGetOAuth2Application": {
+      "fixture_model": "OAuth2Application"
+    },
+    "userGetOauth2Application": [
+      {
+        "fixture_model": "OAuth2Application"
+      }
+    ],
+    "userGetStopWatches": [
+      {
+        "fixture_model": "StopWatch"
+      }
+    ],
+    "userGetTokens": [
+      {
+        "fixture_model": "AccessToken"
+      }
+    ],
+    "userListActivityFeeds": [
+      {
+        "fixture_model": "Activity"
+      }
+    ],
+    "userListBlocks": [
+      {
+        "fixture_model": "User"
+      }
+    ],
+    "userListEmails": [
+      {
+        "fixture_model": "Email"
+      }
+    ],
+    "userListFollowers": [
+      {
+        "fixture_model": "User"
+      }
+    ],
+    "userListFollowing": [
+      {
+        "fixture_model": "User"
+      }
+    ],
+    "userListGPGKeys": [
+      {
+        "fixture_model": "GPGKey"
+      }
+    ],
+    "userListHooks": [
+      {
+        "fixture_model": "Hook"
+      }
+    ],
+    "userListKeys": [
+      {
+        "fixture_model": "PublicKey"
+      }
+    ],
+    "userListProjects": [
+      {
+        "fixture_model": "Project"
+      }
+    ],
+    "userListRepos": [
+      {
+        "fixture_model": "Repository"
+      }
+    ],
+    "userListStarred": [
+      {
+        "fixture_model": "Repository"
+      }
+    ],
+    "userListSubscriptions": [
+      {
+        "fixture_model": "Repository"
+      }
+    ],
+    "userListTeams": [
+      {
+        "fixture_model": "Team"
+      }
+    ],
+    "userSearch": {
+      "data": [
+        {
+          "fixture_model": "User"
+        }
+      ],
+      "ok": true
+    },
+    "userTrackedTimes": [
+      {
+        "fixture_model": "TrackedTime"
+      }
+    ],
+    "userUpdateOAuth2Application": {
+      "fixture_model": "OAuth2Application"
+    },
+    "userVerifyGPGKey": {
+      "fixture_model": "GPGKey"
+    }
+  }
+}

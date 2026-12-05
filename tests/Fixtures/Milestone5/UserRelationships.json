@@ -1,0 +1,202 @@
+{
+  "userCurrentListFollowers": [
+    "userRelationships",
+    "followers",
+    [{"page": 2, "limit": 10}],
+    "GET",
+    "/git/api/v1/user/followers?page=2&limit=10",
+    null,
+    200,
+    [{"id": 17, "login": "fixture", "full_name": "fixture"}]
+  ],
+  "userCurrentListFollowing": [
+    "userRelationships",
+    "following",
+    [{"page": 2, "limit": 10}],
+    "GET",
+    "/git/api/v1/user/following?page=2&limit=10",
+    null,
+    200,
+    [{"id": 17, "login": "fixture", "full_name": "fixture"}]
+  ],
+  "userCurrentCheckFollowing": [
+    "userRelationships",
+    "checkFollowing",
+    ["fixture"],
+    "GET",
+    "/git/api/v1/user/following/fixture",
+    null,
+    204,
+    null
+  ],
+  "userCurrentPutFollow": [
+    "userRelationships",
+    "follow",
+    ["fixture"],
+    "PUT",
+    "/git/api/v1/user/following/fixture",
+    null,
+    204,
+    null
+  ],
+  "userCurrentDeleteFollow": [
+    "userRelationships",
+    "unfollow",
+    ["fixture"],
+    "DELETE",
+    "/git/api/v1/user/following/fixture",
+    null,
+    204,
+    null
+  ],
+  "userListFollowers": [
+    "userRelationships",
+    "followersOf",
+    ["fixture", {"page": 2, "limit": 10}],
+    "GET",
+    "/git/api/v1/users/fixture/followers?page=2&limit=10",
+    null,
+    200,
+    [{"id": 17, "login": "fixture", "full_name": "fixture"}]
+  ],
+  "userListFollowing": [
+    "userRelationships",
+    "followingOf",
+    ["fixture", {"page": 2, "limit": 10}],
+    "GET",
+    "/git/api/v1/users/fixture/following?page=2&limit=10",
+    null,
+    200,
+    [{"id": 17, "login": "fixture", "full_name": "fixture"}]
+  ],
+  "userCheckFollowing": [
+    "userRelationships",
+    "checkFollowingOf",
+    ["fixture", "fixture"],
+    "GET",
+    "/git/api/v1/users/fixture/following/fixture",
+    null,
+    204,
+    null
+  ],
+  "userCurrentListStarred": [
+    "userRelationships",
+    "starred",
+    [{"page": 2, "limit": 10}],
+    "GET",
+    "/git/api/v1/user/starred?page=2&limit=10",
+    null,
+    200,
+    [{"id": 17, "name": "fixture", "full_name": "fixture", "owner": {"id": 17, "login": "fixture", "full_name": "fixture"}}]
+  ],
+  "userListStarred": [
+    "userRelationships",
+    "starredBy",
+    ["fixture", {"page": 2, "limit": 10}],
+    "GET",
+    "/git/api/v1/users/fixture/starred?page=2&limit=10",
+    null,
+    200,
+    [{"id": 17, "name": "fixture", "full_name": "fixture", "owner": {"id": 17, "login": "fixture", "full_name": "fixture"}}]
+  ],
+  "userCurrentCheckStarring": [
+    "userRelationships",
+    "checkStar",
+    ["fixture", "fixture"],
+    "GET",
+    "/git/api/v1/user/starred/fixture/fixture",
+    null,
+    204,
+    null
+  ],
+  "userCurrentPutStar": [
+    "userRelationships",
+    "star",
+    ["fixture", "fixture"],
+    "PUT",
+    "/git/api/v1/user/starred/fixture/fixture",
+    null,
+    204,
+    null
+  ],
+  "userCurrentDeleteStar": [
+    "userRelationships",
+    "unstar",
+    ["fixture", "fixture"],
+    "DELETE",
+    "/git/api/v1/user/starred/fixture/fixture",
+    null,
+    204,
+    null
+  ],
+  "repoListStargazers": [
+    "userRelationships",
+    "stargazers",
+    ["example-owner", "example", {"page": 2, "limit": 10}],
+    "GET",
+    "/git/api/v1/repos/example-owner/example/stargazers?page=2&limit=10",
+    null,
+    200,
+    [{"id": 17, "login": "fixture", "full_name": "fixture"}]
+  ],
+  "userCurrentListSubscriptions": [
+    "userRelationships",
+    "watched",
+    [{"page": 2, "limit": 10}],
+    "GET",
+    "/git/api/v1/user/subscriptions?page=2&limit=10",
+    null,
+    200,
+    [{"id": 17, "name": "fixture", "full_name": "fixture", "owner": {"id": 17, "login": "fixture", "full_name": "fixture"}}]
+  ],
+  "userListSubscriptions": [
+    "userRelationships",
+    "watchedBy",
+    ["fixture", {"page": 2, "limit": 10}],
+    "GET",
+    "/git/api/v1/users/fixture/subscriptions?page=2&limit=10",
+    null,
+    200,
+    [{"id": 17, "name": "fixture", "full_name": "fixture", "owner": {"id": 17, "login": "fixture", "full_name": "fixture"}}]
+  ],
+  "repoListSubscribers": [
+    "userRelationships",
+    "watchers",
+    ["example-owner", "example", {"page": 2, "limit": 10}],
+    "GET",
+    "/git/api/v1/repos/example-owner/example/subscribers?page=2&limit=10",
+    null,
+    200,
+    [{"id": 17, "login": "fixture", "full_name": "fixture"}]
+  ],
+  "userCurrentCheckSubscription": [
+    "userRelationships",
+    "watchStatus",
+    ["example-owner", "example"],
+    "GET",
+    "/git/api/v1/repos/example-owner/example/subscription",
+    null,
+    200,
+    {"created_at": "2026-02-01T10:00:00Z", "ignored": true}
+  ],
+  "userCurrentPutSubscription": [
+    "userRelationships",
+    "watch",
+    ["example-owner", "example"],
+    "PUT",
+    "/git/api/v1/repos/example-owner/example/subscription",
+    null,
+    200,
+    {"created_at": "2026-02-01T10:00:00Z", "ignored": true}
+  ],
+  "userCurrentDeleteSubscription": [
+    "userRelationships",
+    "unwatch",
+    ["example-owner", "example"],
+    "DELETE",
+    "/git/api/v1/repos/example-owner/example/subscription",
+    null,
+    204,
+    null
+  ]
+}

@@ -1,0 +1,62 @@
+{
+  "repoGetWikiPages": [
+    "wiki",
+    "pages",
+    ["example-owner", "example", {"page": 2, "limit": 10}],
+    "GET",
+    "/git/api/v1/repos/example-owner/example/wiki/pages?page=2&limit=10",
+    null,
+    200,
+    [{"title": "fixture"}]
+  ],
+  "repoGetWikiPage": [
+    "wiki",
+    "show",
+    ["example-owner", "example", "Guide Notes"],
+    "GET",
+    "/git/api/v1/repos/example-owner/example/wiki/page/Guide%20Notes",
+    null,
+    200,
+    {"title": "fixture", "content_base64": "Zml4dHVyZQo="}
+  ],
+  "repoGetWikiPageRevisions": [
+    "wiki",
+    "revisions",
+    ["example-owner", "example", "Guide Notes", {"page": 2}],
+    "GET",
+    "/git/api/v1/repos/example-owner/example/wiki/revisions/Guide%20Notes?page=2",
+    null,
+    200,
+    {"commits": [{"message": "fixture"}], "count": 17}
+  ],
+  "repoCreateWikiPage": [
+    "wiki",
+    "create",
+    ["example-owner", "example", {"title": "fixture", "content_base64": "Zml4dHVyZQo=", "message": "fixture"}],
+    "POST",
+    "/git/api/v1/repos/example-owner/example/wiki/new",
+    {"title": "fixture", "content_base64": "Zml4dHVyZQo=", "message": "fixture"},
+    201,
+    {"title": "fixture", "content_base64": "Zml4dHVyZQo="}
+  ],
+  "repoEditWikiPage": [
+    "wiki",
+    "update",
+    ["example-owner", "example", "Guide Notes", {"title": "fixture", "content_base64": "Zml4dHVyZQo=", "message": "fixture"}],
+    "PATCH",
+    "/git/api/v1/repos/example-owner/example/wiki/page/Guide%20Notes",
+    {"title": "fixture", "content_base64": "Zml4dHVyZQo=", "message": "fixture"},
+    200,
+    {"title": "fixture", "content_base64": "Zml4dHVyZQo="}
+  ],
+  "repoDeleteWikiPage": [
+    "wiki",
+    "delete",
+    ["example-owner", "example", "Guide Notes"],
+    "DELETE",
+    "/git/api/v1/repos/example-owner/example/wiki/page/Guide%20Notes",
+    null,
+    204,
+    null
+  ]
+}

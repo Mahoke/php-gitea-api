@@ -1,0 +1,19 @@
+{
+  "total_count": 2,
+  "jobs": [
+    {
+      "id": 102,
+      "name": "deploy-staging",
+      "run_id": 43,
+      "status": "completed",
+      "conclusion": "success"
+    },
+    {
+      "id": 103,
+      "name": "deploy-production",
+      "run_id": 43,
+      "status": "completed",
+      "conclusion": "failure"
+    }
+  ]
+}

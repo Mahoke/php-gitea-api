@@ -1,0 +1,302 @@
+{
+  "orgGetAll": [
+    "organizations",
+    "all",
+    [{"page": 2, "limit": 10}],
+    "GET",
+    "/git/api/v1/orgs?page=2&limit=10",
+    null,
+    200,
+    [{"id": 17, "name": "fixture", "username": "fixture", "full_name": "fixture"}]
+  ],
+  "orgGet": [
+    "organizations",
+    "show",
+    ["fixture"],
+    "GET",
+    "/git/api/v1/orgs/fixture",
+    null,
+    200,
+    {"id": 17, "name": "fixture", "username": "fixture", "full_name": "fixture"}
+  ],
+  "orgCreate": [
+    "organizations",
+    "create",
+    [{"username": "fixture", "full_name": "fixture"}],
+    "POST",
+    "/git/api/v1/orgs",
+    {"username": "fixture", "full_name": "fixture"},
+    201,
+    {"id": 17, "name": "fixture", "username": "fixture", "full_name": "fixture"}
+  ],
+  "orgEdit": [
+    "organizations",
+    "update",
+    ["fixture", {"full_name": "fixture"}],
+    "PATCH",
+    "/git/api/v1/orgs/fixture",
+    {"full_name": "fixture"},
+    200,
+    {"id": 17, "name": "fixture", "username": "fixture", "full_name": "fixture"}
+  ],
+  "renameOrg": [
+    "organizations",
+    "rename",
+    ["fixture", {"new_name": "fixture"}],
+    "POST",
+    "/git/api/v1/orgs/fixture/rename",
+    {"new_name": "fixture"},
+    204,
+    null
+  ],
+  "orgDelete": [
+    "organizations",
+    "delete",
+    ["fixture"],
+    "DELETE",
+    "/git/api/v1/orgs/fixture",
+    null,
+    204,
+    null
+  ],
+  "orgListCurrentUserOrgs": [
+    "organizations",
+    "forCurrentUser",
+    [{"page": 2, "limit": 10}],
+    "GET",
+    "/git/api/v1/user/orgs?page=2&limit=10",
+    null,
+    200,
+    [{"id": 17, "name": "fixture", "username": "fixture", "full_name": "fixture"}]
+  ],
+  "orgListUserOrgs": [
+    "organizations",
+    "forUser",
+    ["fixture", {"page": 2, "limit": 10}],
+    "GET",
+    "/git/api/v1/users/fixture/orgs?page=2&limit=10",
+    null,
+    200,
+    [{"id": 17, "name": "fixture", "username": "fixture", "full_name": "fixture"}]
+  ],
+  "orgGetUserPermissions": [
+    "organizations",
+    "userPermissions",
+    ["fixture", "fixture"],
+    "GET",
+    "/git/api/v1/users/fixture/orgs/fixture/permissions",
+    null,
+    200,
+    {"can_create_repository": true, "can_read": true}
+  ],
+  "orgListActivityFeeds": [
+    "organizations",
+    "activity",
+    ["fixture", {"page": 2, "limit": 10}],
+    "GET",
+    "/git/api/v1/orgs/fixture/activities/feeds?page=2&limit=10",
+    null,
+    200,
+    [{"id": 17, "content": "fixture"}]
+  ],
+  "orgUpdateAvatar": [
+    "organizations",
+    "updateAvatar",
+    ["fixture", {"image": "fixture"}],
+    "POST",
+    "/git/api/v1/orgs/fixture/avatar",
+    {"image": "fixture"},
+    204,
+    null
+  ],
+  "orgDeleteAvatar": [
+    "organizations",
+    "deleteAvatar",
+    ["fixture"],
+    "DELETE",
+    "/git/api/v1/orgs/fixture/avatar",
+    null,
+    204,
+    null
+  ],
+  "orgListMembers": [
+    "organizations",
+    "members",
+    ["fixture", {"page": 2, "limit": 10}],
+    "GET",
+    "/git/api/v1/orgs/fixture/members?page=2&limit=10",
+    null,
+    200,
+    [{"id": 17, "login": "fixture", "full_name": "fixture"}]
+  ],
+  "orgIsMember": [
+    "organizations",
+    "checkMember",
+    ["fixture", "fixture"],
+    "GET",
+    "/git/api/v1/orgs/fixture/members/fixture",
+    null,
+    204,
+    null
+  ],
+  "orgDeleteMember": [
+    "organizations",
+    "removeMember",
+    ["fixture", "fixture"],
+    "DELETE",
+    "/git/api/v1/orgs/fixture/members/fixture",
+    null,
+    204,
+    null
+  ],
+  "orgListPublicMembers": [
+    "organizations",
+    "publicMembers",
+    ["fixture", {"page": 2, "limit": 10}],
+    "GET",
+    "/git/api/v1/orgs/fixture/public_members?page=2&limit=10",
+    null,
+    200,
+    [{"id": 17, "login": "fixture", "full_name": "fixture"}]
+  ],
+  "orgIsPublicMember": [
+    "organizations",
+    "checkPublicMember",
+    ["fixture", "fixture"],
+    "GET",
+    "/git/api/v1/orgs/fixture/public_members/fixture",
+    null,
+    204,
+    null
+  ],
+  "orgPublicizeMember": [
+    "organizations",
+    "publicizeMember",
+    ["fixture", "fixture"],
+    "PUT",
+    "/git/api/v1/orgs/fixture/public_members/fixture",
+    null,
+    204,
+    null
+  ],
+  "orgConcealMember": [
+    "organizations",
+    "concealMember",
+    ["fixture", "fixture"],
+    "DELETE",
+    "/git/api/v1/orgs/fixture/public_members/fixture",
+    null,
+    204,
+    null
+  ],
+  "organizationListBlocks": [
+    "organizations",
+    "blocks",
+    ["fixture", {"page": 2, "limit": 10}],
+    "GET",
+    "/git/api/v1/orgs/fixture/blocks?page=2&limit=10",
+    null,
+    200,
+    [{"id": 17, "login": "fixture", "full_name": "fixture"}]
+  ],
+  "organizationCheckUserBlock": [
+    "organizations",
+    "checkBlock",
+    ["fixture", "fixture"],
+    "GET",
+    "/git/api/v1/orgs/fixture/blocks/fixture",
+    null,
+    204,
+    null
+  ],
+  "organizationBlockUser": [
+    "organizations",
+    "block",
+    ["fixture", "fixture", {}],
+    "PUT",
+    "/git/api/v1/orgs/fixture/blocks/fixture",
+    null,
+    204,
+    null
+  ],
+  "organizationUnblockUser": [
+    "organizations",
+    "unblock",
+    ["fixture", "fixture"],
+    "DELETE",
+    "/git/api/v1/orgs/fixture/blocks/fixture",
+    null,
+    204,
+    null
+  ],
+  "orgListHooks": [
+    "organizations",
+    "hooks",
+    ["fixture", {"page": 2, "limit": 10}],
+    "GET",
+    "/git/api/v1/orgs/fixture/hooks?page=2&limit=10",
+    null,
+    200,
+    [{"id": 17, "name": "fixture"}]
+  ],
+  "orgGetHook": [
+    "organizations",
+    "hook",
+    ["fixture", 17],
+    "GET",
+    "/git/api/v1/orgs/fixture/hooks/17",
+    null,
+    200,
+    {"id": 17, "name": "fixture"}
+  ],
+  "orgCreateHook": [
+    "organizations",
+    "createHook",
+    ["fixture", {"type": "dingtalk", "config": {}, "name": "fixture"}],
+    "POST",
+    "/git/api/v1/orgs/fixture/hooks",
+    {"type": "dingtalk", "config": {}, "name": "fixture"},
+    201,
+    {"id": 17, "name": "fixture"}
+  ],
+  "orgEditHook": [
+    "organizations",
+    "updateHook",
+    ["fixture", 17, {"name": "fixture"}],
+    "PATCH",
+    "/git/api/v1/orgs/fixture/hooks/17",
+    {"name": "fixture"},
+    200,
+    {"id": 17, "name": "fixture"}
+  ],
+  "orgDeleteHook": [
+    "organizations",
+    "deleteHook",
+    ["fixture", 17],
+    "DELETE",
+    "/git/api/v1/orgs/fixture/hooks/17",
+    null,
+    204,
+    null
+  ],
+  "createOrgRepoDeprecated": [
+    "organizations",
+    "createRepositoryLegacy",
+    ["fixture", {"name": "fixture"}],
+    "POST",
+    "/git/api/v1/org/fixture/repos",
+    {"name": "fixture"},
+    201,
+    {"id": 17, "name": "fixture", "full_name": "fixture", "owner": {"id": 17, "login": "fixture", "full_name": "fixture"}}
+  ],
+  "orgDeleteRepos": [
+    "organizations",
+    "deleteRepositories",
+    ["fixture"],
+    "DELETE",
+    "/git/api/v1/orgs/fixture/repos",
+    null,
+    202,
+    null
+  ]
+}

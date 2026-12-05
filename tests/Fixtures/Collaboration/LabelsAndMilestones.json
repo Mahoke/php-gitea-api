@@ -1,0 +1,152 @@
+{
+  "issueListLabels": [
+    "labelsAndMilestones",
+    "labels",
+    ["example-owner", "example", {"page": 2, "limit": 10}],
+    "GET",
+    "/git/api/v1/repos/example-owner/example/labels?page=2&limit=10",
+    null,
+    200,
+    [{"id": 17, "name": "fixture"}]
+  ],
+  "issueGetLabel": [
+    "labelsAndMilestones",
+    "label",
+    ["example-owner", "example", 17],
+    "GET",
+    "/git/api/v1/repos/example-owner/example/labels/17",
+    null,
+    200,
+    {"id": 17, "name": "fixture"}
+  ],
+  "issueCreateLabel": [
+    "labelsAndMilestones",
+    "createLabel",
+    ["example-owner", "example", {"name": "fixture", "color": "fixture"}],
+    "POST",
+    "/git/api/v1/repos/example-owner/example/labels",
+    {"name": "fixture", "color": "fixture"},
+    201,
+    {"id": 17, "name": "fixture"}
+  ],
+  "issueEditLabel": [
+    "labelsAndMilestones",
+    "updateLabel",
+    ["example-owner", "example", 17, {"name": "fixture"}],
+    "PATCH",
+    "/git/api/v1/repos/example-owner/example/labels/17",
+    {"name": "fixture"},
+    200,
+    {"id": 17, "name": "fixture"}
+  ],
+  "issueDeleteLabel": [
+    "labelsAndMilestones",
+    "deleteLabel",
+    ["example-owner", "example", 17],
+    "DELETE",
+    "/git/api/v1/repos/example-owner/example/labels/17",
+    null,
+    204,
+    null
+  ],
+  "orgListLabels": [
+    "labelsAndMilestones",
+    "organizationLabels",
+    ["example-org", {"page": 2, "limit": 10}],
+    "GET",
+    "/git/api/v1/orgs/example-org/labels?page=2&limit=10",
+    null,
+    200,
+    [{"id": 17, "name": "fixture"}]
+  ],
+  "orgGetLabel": [
+    "labelsAndMilestones",
+    "organizationLabel",
+    ["example-org", 17],
+    "GET",
+    "/git/api/v1/orgs/example-org/labels/17",
+    null,
+    200,
+    {"id": 17, "name": "fixture"}
+  ],
+  "orgCreateLabel": [
+    "labelsAndMilestones",
+    "createOrganizationLabel",
+    ["example-org", {"name": "fixture", "color": "fixture"}],
+    "POST",
+    "/git/api/v1/orgs/example-org/labels",
+    {"name": "fixture", "color": "fixture"},
+    201,
+    {"id": 17, "name": "fixture"}
+  ],
+  "orgEditLabel": [
+    "labelsAndMilestones",
+    "updateOrganizationLabel",
+    ["example-org", 17, {"name": "fixture"}],
+    "PATCH",
+    "/git/api/v1/orgs/example-org/labels/17",
+    {"name": "fixture"},
+    200,
+    {"id": 17, "name": "fixture"}
+  ],
+  "orgDeleteLabel": [
+    "labelsAndMilestones",
+    "deleteOrganizationLabel",
+    ["example-org", 17],
+    "DELETE",
+    "/git/api/v1/orgs/example-org/labels/17",
+    null,
+    204,
+    null
+  ],
+  "issueGetMilestonesList": [
+    "labelsAndMilestones",
+    "milestones",
+    ["example-owner", "example", {"page": 2, "limit": 10, "state": "all"}],
+    "GET",
+    "/git/api/v1/repos/example-owner/example/milestones?page=2&limit=10&state=all",
+    null,
+    200,
+    [{"id": 17, "title": "fixture", "state": "open"}]
+  ],
+  "issueGetMilestone": [
+    "labelsAndMilestones",
+    "milestone",
+    ["example-owner", "example", "fixture"],
+    "GET",
+    "/git/api/v1/repos/example-owner/example/milestones/fixture",
+    null,
+    200,
+    {"id": 17, "title": "fixture", "state": "open"}
+  ],
+  "issueCreateMilestone": [
+    "labelsAndMilestones",
+    "createMilestone",
+    ["example-owner", "example", {"title": "fixture", "state": "open"}],
+    "POST",
+    "/git/api/v1/repos/example-owner/example/milestones",
+    {"title": "fixture", "state": "open"},
+    201,
+    {"id": 17, "title": "fixture", "state": "open"}
+  ],
+  "issueEditMilestone": [
+    "labelsAndMilestones",
+    "updateMilestone",
+    ["example-owner", "example", "fixture", {"title": "fixture", "state": "open"}],
+    "PATCH",
+    "/git/api/v1/repos/example-owner/example/milestones/fixture",
+    {"title": "fixture", "state": "open"},
+    200,
+    {"id": 17, "title": "fixture", "state": "open"}
+  ],
+  "issueDeleteMilestone": [
+    "labelsAndMilestones",
+    "deleteMilestone",
+    ["example-owner", "example", "fixture"],
+    "DELETE",
+    "/git/api/v1/repos/example-owner/example/milestones/fixture",
+    null,
+    204,
+    null
+  ]
+}

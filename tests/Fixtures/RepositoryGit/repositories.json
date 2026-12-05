@@ -1,0 +1,290 @@
+{
+  "repoGetByID": [
+    "byId",
+    [17],
+    "GET",
+    "/git/api/v1/repositories/17",
+    null,
+    200,
+    {"id": 17, "name": "fixture", "topics": ["fixture"], "size": 17}
+  ],
+  "repoSearch": [
+    "search",
+    [{"page": 2, "limit": 10, "q": "test filter"}],
+    "GET",
+    "/git/api/v1/repos/search?page=2&limit=10&q=test%20filter",
+    null,
+    200,
+    {"data": [{"id": 17, "name": "fixture", "topics": [], "size": 17}], "ok": true}
+  ],
+  "userCurrentListRepos": [
+    "forCurrentUser",
+    [{"page": 2, "limit": 10}],
+    "GET",
+    "/git/api/v1/user/repos?page=2&limit=10",
+    null,
+    200,
+    [{"id": 17, "name": "fixture", "topics": ["fixture"], "size": 17}]
+  ],
+  "orgListRepos": [
+    "forOrganization",
+    ["fixture", {"page": 2, "limit": 10}],
+    "GET",
+    "/git/api/v1/orgs/fixture/repos?page=2&limit=10",
+    null,
+    200,
+    [{"id": 17, "name": "fixture", "topics": ["fixture"], "size": 17}]
+  ],
+  "repoListActivityFeeds": [
+    "activity",
+    ["test owner", "example", {"page": 2, "limit": 10}],
+    "GET",
+    "/git/api/v1/repos/test%20owner/example/activities/feeds?page=2&limit=10",
+    null,
+    200,
+    [{"id": 17, "content": "Zml4dHVyZQo="}]
+  ],
+  "listForks": [
+    "forks",
+    ["test owner", "example", {"page": 2, "limit": 10}],
+    "GET",
+    "/git/api/v1/repos/test%20owner/example/forks?page=2&limit=10",
+    null,
+    200,
+    [{"id": 17, "name": "fixture", "topics": ["fixture"], "size": 17}]
+  ],
+  "repoGetLanguages": [
+    "languages",
+    ["test owner", "example"],
+    "GET",
+    "/git/api/v1/repos/test%20owner/example/languages",
+    null,
+    200,
+    {}
+  ],
+  "repoGetLicenses": [
+    "licenses",
+    ["test owner", "example"],
+    "GET",
+    "/git/api/v1/repos/test%20owner/example/licenses",
+    null,
+    200,
+    ["fixture"]
+  ],
+  "repoListTopics": [
+    "topics",
+    ["test owner", "example", {"page": 2, "limit": 10}],
+    "GET",
+    "/git/api/v1/repos/test%20owner/example/topics?page=2&limit=10",
+    null,
+    200,
+    {"topics": ["fixture"]}
+  ],
+  "topicSearch": [
+    "searchTopics",
+    ["fixtures", {"page": 2, "limit": 10}],
+    "GET",
+    "/git/api/v1/topics/search?q=fixtures&page=2&limit=10",
+    null,
+    200,
+    {"topics": [{"id": 17}]}
+  ],
+  "repoListPushMirrors": [
+    "pushMirrors",
+    ["test owner", "example", {"page": 2, "limit": 10}],
+    "GET",
+    "/git/api/v1/repos/test%20owner/example/push_mirrors?page=2&limit=10",
+    null,
+    200,
+    [{"created": "fixture", "interval": "fixture"}]
+  ],
+  "repoGetPushMirrorByRemoteName": [
+    "pushMirror",
+    ["test owner", "example", "fixture"],
+    "GET",
+    "/git/api/v1/repos/test%20owner/example/push_mirrors/fixture",
+    null,
+    200,
+    {"created": "fixture", "interval": "fixture"}
+  ],
+  "createCurrentUserRepo": [
+    "create",
+    [{"name": "fixture"}],
+    "POST",
+    "/git/api/v1/user/repos",
+    {"name": "fixture"},
+    201,
+    {"id": 17, "name": "fixture", "topics": ["fixture"], "size": 17}
+  ],
+  "createOrgRepo": [
+    "createForOrganization",
+    ["fixture", {"name": "fixture"}],
+    "POST",
+    "/git/api/v1/orgs/fixture/repos",
+    {"name": "fixture"},
+    201,
+    {"id": 17, "name": "fixture", "topics": ["fixture"], "size": 17}
+  ],
+  "repoEdit": [
+    "update",
+    ["test owner", "example", {"name": "fixture"}],
+    "PATCH",
+    "/git/api/v1/repos/test%20owner/example",
+    {"name": "fixture"},
+    200,
+    {"id": 17, "name": "fixture", "topics": ["fixture"], "size": 17}
+  ],
+  "repoDelete": [
+    "delete",
+    ["test owner", "example"],
+    "DELETE",
+    "/git/api/v1/repos/test%20owner/example",
+    null,
+    204,
+    null
+  ],
+  "repoMigrate": [
+    "migrate",
+    [{"clone_addr": "fixture", "repo_name": "fixture"}],
+    "POST",
+    "/git/api/v1/repos/migrate",
+    {"clone_addr": "fixture", "repo_name": "fixture"},
+    201,
+    {"id": 17, "name": "fixture", "topics": ["fixture"], "size": 17}
+  ],
+  "generateRepo": [
+    "fromTemplate",
+    ["fixture", "fixture", {"owner": "fixture", "name": "fixture", "topics": true}],
+    "POST",
+    "/git/api/v1/repos/fixture/fixture/generate",
+    {"owner": "fixture", "name": "fixture", "topics": true},
+    201,
+    {"id": 17, "name": "fixture", "topics": ["fixture"], "size": 17}
+  ],
+  "createFork": [
+    "createFork",
+    ["test owner", "example", {"name": "fixture"}],
+    "POST",
+    "/git/api/v1/repos/test%20owner/example/forks",
+    {"name": "fixture"},
+    202,
+    {"id": 17, "name": "fixture", "topics": ["fixture"], "size": 17}
+  ],
+  "repoMergeUpstream": [
+    "mergeUpstream",
+    ["test owner", "example", {"branch": "fixture", "ff_only": true}],
+    "POST",
+    "/git/api/v1/repos/test%20owner/example/merge-upstream",
+    {"branch": "fixture", "ff_only": true},
+    200,
+    {"merge_type": "fixture"}
+  ],
+  "repoUpdateAvatar": [
+    "updateAvatar",
+    ["test owner", "example", {"image": "fixture"}],
+    "POST",
+    "/git/api/v1/repos/test%20owner/example/avatar",
+    {"image": "fixture"},
+    204,
+    null
+  ],
+  "repoDeleteAvatar": [
+    "deleteAvatar",
+    ["test owner", "example"],
+    "DELETE",
+    "/git/api/v1/repos/test%20owner/example/avatar",
+    null,
+    204,
+    null
+  ],
+  "repoMirrorSync": [
+    "syncMirror",
+    ["test owner", "example"],
+    "POST",
+    "/git/api/v1/repos/test%20owner/example/mirror-sync",
+    null,
+    200,
+    null
+  ],
+  "repoAddPushMirror": [
+    "addPushMirror",
+    ["test owner", "example", {"interval": "fixture", "remote_address": "fixture"}],
+    "POST",
+    "/git/api/v1/repos/test%20owner/example/push_mirrors",
+    {"interval": "fixture", "remote_address": "fixture"},
+    200,
+    {"created": "fixture", "interval": "fixture"}
+  ],
+  "repoDeletePushMirror": [
+    "deletePushMirror",
+    ["test owner", "example", "fixture"],
+    "DELETE",
+    "/git/api/v1/repos/test%20owner/example/push_mirrors/fixture",
+    null,
+    204,
+    null
+  ],
+  "repoPushMirrorSync": [
+    "syncPushMirrors",
+    ["test owner", "example"],
+    "POST",
+    "/git/api/v1/repos/test%20owner/example/push_mirrors-sync",
+    null,
+    200,
+    null
+  ],
+  "repoUpdateTopics": [
+    "replaceTopics",
+    ["test owner", "example", {"topics": ["fixture"]}],
+    "PUT",
+    "/git/api/v1/repos/test%20owner/example/topics",
+    {"topics": ["fixture"]},
+    204,
+    null
+  ],
+  "repoAddTopic": [
+    "addTopic",
+    ["test owner", "example", "fixture"],
+    "PUT",
+    "/git/api/v1/repos/test%20owner/example/topics/fixture",
+    null,
+    204,
+    null
+  ],
+  "repoDeleteTopic": [
+    "deleteTopic",
+    ["test owner", "example", "fixture"],
+    "DELETE",
+    "/git/api/v1/repos/test%20owner/example/topics/fixture",
+    null,
+    204,
+    null
+  ],
+  "repoTransfer": [
+    "transfer",
+    ["test owner", "example", {"new_owner": "fixture"}],
+    "POST",
+    "/git/api/v1/repos/test%20owner/example/transfer",
+    {"new_owner": "fixture"},
+    202,
+    {"id": 17, "name": "fixture", "topics": ["fixture"], "size": 17}
+  ],
+  "acceptRepoTransfer": [
+    "acceptTransfer",
+    ["test owner", "example"],
+    "POST",
+    "/git/api/v1/repos/test%20owner/example/transfer/accept",
+    null,
+    202,
+    {"id": 17, "name": "fixture", "topics": ["fixture"], "size": 17}
+  ],
+  "rejectRepoTransfer": [
+    "rejectTransfer",
+    ["test owner", "example"],
+    "POST",
+    "/git/api/v1/repos/test%20owner/example/transfer/reject",
+    null,
+    200,
+    {"id": 17, "name": "fixture", "topics": ["fixture"], "size": 17}
+  ]
+}

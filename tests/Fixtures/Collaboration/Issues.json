@@ -1,0 +1,502 @@
+{
+  "issueSearchIssues": [
+    "issues",
+    "search",
+    [{"page": 2, "limit": 10, "q": "fixture search", "state": "all", "since": "2026-01-01T00:00:00Z"}],
+    "GET",
+    "/git/api/v1/repos/issues/search?page=2&limit=10&q=fixture%20search&state=all&since=2026-01-01T00%3A00%3A00Z",
+    null,
+    200,
+    [{"id": 17, "number": 17, "title": "fixture", "body": "fixture", "state": "open"}]
+  ],
+  "issueListIssues": [
+    "issues",
+    "all",
+    ["example-owner", "example", {"page": 2, "limit": 10, "q": "fixture search", "state": "all", "since": "2026-01-01T00:00:00Z"}],
+    "GET",
+    "/git/api/v1/repos/example-owner/example/issues?page=2&limit=10&q=fixture%20search&state=all&since=2026-01-01T00%3A00%3A00Z",
+    null,
+    200,
+    [{"id": 17, "number": 17, "title": "fixture", "body": "fixture", "state": "open"}]
+  ],
+  "issueGetIssue": [
+    "issues",
+    "show",
+    ["example-owner", "example", 17],
+    "GET",
+    "/git/api/v1/repos/example-owner/example/issues/17",
+    null,
+    200,
+    {"id": 17, "number": 17, "title": "fixture", "body": "fixture", "state": "open"}
+  ],
+  "repoListPinnedIssues": [
+    "issues",
+    "pinned",
+    ["example-owner", "example"],
+    "GET",
+    "/git/api/v1/repos/example-owner/example/issues/pinned",
+    null,
+    200,
+    [{"id": 17, "number": 17, "title": "fixture", "body": "fixture", "state": "open"}]
+  ],
+  "repoNewPinAllowed": [
+    "issues",
+    "pinAllowance",
+    ["example-owner", "example"],
+    "GET",
+    "/git/api/v1/repos/example-owner/example/new_pin_allowed",
+    null,
+    200,
+    {"issues": true}
+  ],
+  "repoGetAssignees": [
+    "issues",
+    "availableAssignees",
+    ["example-owner", "example"],
+    "GET",
+    "/git/api/v1/repos/example-owner/example/assignees",
+    null,
+    200,
+    [{"id": 17, "login": "fixture"}]
+  ],
+  "repoCheckAssignee": [
+    "issues",
+    "checkAvailableAssignee",
+    ["example-owner", "example", "fixture"],
+    "GET",
+    "/git/api/v1/repos/example-owner/example/assignees/fixture",
+    null,
+    204,
+    null
+  ],
+  "repoGetIssueConfig": [
+    "issues",
+    "configuration",
+    ["example-owner", "example"],
+    "GET",
+    "/git/api/v1/repos/example-owner/example/issue_config",
+    null,
+    200,
+    {"blank_issues_enabled": true}
+  ],
+  "repoValidateIssueConfig": [
+    "issues",
+    "validateConfiguration",
+    ["example-owner", "example"],
+    "GET",
+    "/git/api/v1/repos/example-owner/example/issue_config/validate",
+    null,
+    200,
+    {"message": "fixture"}
+  ],
+  "repoGetIssueTemplates": [
+    "issues",
+    "templates",
+    ["example-owner", "example"],
+    "GET",
+    "/git/api/v1/repos/example-owner/example/issue_templates",
+    null,
+    200,
+    [{"title": "fixture", "name": "fixture", "body": [{}], "content": "fixture"}]
+  ],
+  "issueGetLabels": [
+    "issues",
+    "labels",
+    ["example-owner", "example", 17],
+    "GET",
+    "/git/api/v1/repos/example-owner/example/issues/17/labels",
+    null,
+    200,
+    [{"id": 17, "name": "fixture"}]
+  ],
+  "issueCheckAssignee": [
+    "issues",
+    "checkAssignee",
+    ["example-owner", "example", 17, "fixture"],
+    "GET",
+    "/git/api/v1/repos/example-owner/example/issues/17/assignees/fixture",
+    null,
+    204,
+    null
+  ],
+  "issueListBlocks": [
+    "issues",
+    "blocks",
+    ["example-owner", "example", 17, {"page": 2, "limit": 10}],
+    "GET",
+    "/git/api/v1/repos/example-owner/example/issues/17/blocks?page=2&limit=10",
+    null,
+    200,
+    [{"id": 17, "number": 17, "title": "fixture", "body": "fixture", "state": "open"}]
+  ],
+  "issueListIssueDependencies": [
+    "issues",
+    "dependencies",
+    ["example-owner", "example", 17, {"page": 2, "limit": 10}],
+    "GET",
+    "/git/api/v1/repos/example-owner/example/issues/17/dependencies?page=2&limit=10",
+    null,
+    200,
+    [{"id": 17, "number": 17, "title": "fixture", "body": "fixture", "state": "open"}]
+  ],
+  "issueGetIssueReactions": [
+    "issues",
+    "reactions",
+    ["example-owner", "example", 17, {"page": 2, "limit": 10}],
+    "GET",
+    "/git/api/v1/repos/example-owner/example/issues/17/reactions?page=2&limit=10",
+    null,
+    200,
+    [{"content": "fixture"}]
+  ],
+  "issueSubscriptions": [
+    "issues",
+    "subscribers",
+    ["example-owner", "example", 17, {"page": 2, "limit": 10}],
+    "GET",
+    "/git/api/v1/repos/example-owner/example/issues/17/subscriptions?page=2&limit=10",
+    null,
+    200,
+    [{"id": 17, "login": "fixture"}]
+  ],
+  "issueCheckSubscription": [
+    "issues",
+    "subscription",
+    ["example-owner", "example", 17],
+    "GET",
+    "/git/api/v1/repos/example-owner/example/issues/17/subscriptions/check",
+    null,
+    200,
+    {"created_at": "2026-02-01T10:00:00Z"}
+  ],
+  "issueTrackedTimes": [
+    "issues",
+    "trackedTimes",
+    ["example-owner", "example", 17, {"page": 2, "limit": 10, "since": "2026-01-01T00:00:00Z"}],
+    "GET",
+    "/git/api/v1/repos/example-owner/example/issues/17/times?page=2&limit=10&since=2026-01-01T00%3A00%3A00Z",
+    null,
+    200,
+    [{"id": 17}]
+  ],
+  "repoTrackedTimes": [
+    "issues",
+    "repositoryTrackedTimes",
+    ["example-owner", "example", {"page": 2, "limit": 10, "since": "2026-01-01T00:00:00Z"}],
+    "GET",
+    "/git/api/v1/repos/example-owner/example/times?page=2&limit=10&since=2026-01-01T00%3A00%3A00Z",
+    null,
+    200,
+    [{"id": 17}]
+  ],
+  "userTrackedTimes": [
+    "issues",
+    "repositoryUserTrackedTimes",
+    ["example-owner", "example", "fixture"],
+    "GET",
+    "/git/api/v1/repos/example-owner/example/times/fixture",
+    null,
+    200,
+    [{"id": 17}]
+  ],
+  "userCurrentTrackedTimes": [
+    "issues",
+    "currentUserTrackedTimes",
+    [{"page": 2, "limit": 10, "since": "2026-01-01T00:00:00Z"}],
+    "GET",
+    "/git/api/v1/user/times?page=2&limit=10&since=2026-01-01T00%3A00%3A00Z",
+    null,
+    200,
+    [{"id": 17}]
+  ],
+  "issueCreateIssue": [
+    "issues",
+    "create",
+    ["example-owner", "example", {"title": "fixture", "body": "fixture", "due_date": "2026-02-01T10:00:00Z"}],
+    "POST",
+    "/git/api/v1/repos/example-owner/example/issues",
+    {"title": "fixture", "body": "fixture", "due_date": "2026-02-01T10:00:00Z"},
+    201,
+    {"id": 17, "number": 17, "title": "fixture", "body": "fixture", "state": "open"}
+  ],
+  "issueEditIssue": [
+    "issues",
+    "update",
+    ["example-owner", "example", 17, {"title": "fixture", "body": "fixture", "state": "fixture", "due_date": "2026-02-01T10:00:00Z"}],
+    "PATCH",
+    "/git/api/v1/repos/example-owner/example/issues/17",
+    {"title": "fixture", "body": "fixture", "state": "fixture", "due_date": "2026-02-01T10:00:00Z"},
+    201,
+    {"id": 17, "number": 17, "title": "fixture", "body": "fixture", "state": "open"}
+  ],
+  "issueDelete": [
+    "issues",
+    "delete",
+    ["example-owner", "example", 17],
+    "DELETE",
+    "/git/api/v1/repos/example-owner/example/issues/17",
+    null,
+    204,
+    null
+  ],
+  "issueAddAssignees": [
+    "issues",
+    "addAssignees",
+    ["example-owner", "example", 17, {"assignees": ["fixture"]}],
+    "POST",
+    "/git/api/v1/repos/example-owner/example/issues/17/assignees",
+    {"assignees": ["fixture"]},
+    201,
+    {"id": 17, "number": 17, "title": "fixture", "body": "fixture", "state": "open"}
+  ],
+  "issueRemoveAssignees": [
+    "issues",
+    "removeAssignees",
+    ["example-owner", "example", 17, {"assignees": ["fixture"]}],
+    "DELETE",
+    "/git/api/v1/repos/example-owner/example/issues/17/assignees",
+    {"assignees": ["fixture"]},
+    200,
+    {"id": 17, "number": 17, "title": "fixture", "body": "fixture", "state": "open"}
+  ],
+  "issueCreateIssueBlocking": [
+    "issues",
+    "addBlock",
+    ["example-owner", "example", 17, {"index": 17}],
+    "POST",
+    "/git/api/v1/repos/example-owner/example/issues/17/blocks",
+    {"index": 17},
+    201,
+    {"id": 17, "number": 17, "title": "fixture", "body": "fixture", "state": "open"}
+  ],
+  "issueRemoveIssueBlocking": [
+    "issues",
+    "removeBlock",
+    ["example-owner", "example", 17, {"index": 17}],
+    "DELETE",
+    "/git/api/v1/repos/example-owner/example/issues/17/blocks",
+    {"index": 17},
+    200,
+    {"id": 17, "number": 17, "title": "fixture", "body": "fixture", "state": "open"}
+  ],
+  "issueCreateIssueDependencies": [
+    "issues",
+    "addDependency",
+    ["example-owner", "example", 17, {"index": 17}],
+    "POST",
+    "/git/api/v1/repos/example-owner/example/issues/17/dependencies",
+    {"index": 17},
+    201,
+    {"id": 17, "number": 17, "title": "fixture", "body": "fixture", "state": "open"}
+  ],
+  "issueRemoveIssueDependencies": [
+    "issues",
+    "removeDependency",
+    ["example-owner", "example", 17, {"index": 17}],
+    "DELETE",
+    "/git/api/v1/repos/example-owner/example/issues/17/dependencies",
+    {"index": 17},
+    200,
+    {"id": 17, "number": 17, "title": "fixture", "body": "fixture", "state": "open"}
+  ],
+  "issueEditIssueDeadline": [
+    "issues",
+    "updateDeadline",
+    ["example-owner", "example", 17, {"due_date": "2026-02-01T10:00:00Z"}],
+    "POST",
+    "/git/api/v1/repos/example-owner/example/issues/17/deadline",
+    {"due_date": "2026-02-01T10:00:00Z"},
+    201,
+    {"due_date": "2026-02-01T10:00:00Z"}
+  ],
+  "issueReplaceLabels": [
+    "issues",
+    "replaceLabels",
+    ["example-owner", "example", 17, {"labels": ["fixture"]}],
+    "PUT",
+    "/git/api/v1/repos/example-owner/example/issues/17/labels",
+    {"labels": ["fixture"]},
+    200,
+    [{"id": 17, "name": "fixture"}]
+  ],
+  "issueAddLabel": [
+    "issues",
+    "addLabels",
+    ["example-owner", "example", 17, {"labels": ["fixture"]}],
+    "POST",
+    "/git/api/v1/repos/example-owner/example/issues/17/labels",
+    {"labels": ["fixture"]},
+    200,
+    [{"id": 17, "name": "fixture"}]
+  ],
+  "issueClearLabels": [
+    "issues",
+    "clearLabels",
+    ["example-owner", "example", 17],
+    "DELETE",
+    "/git/api/v1/repos/example-owner/example/issues/17/labels",
+    null,
+    204,
+    null
+  ],
+  "issueRemoveLabel": [
+    "issues",
+    "removeLabel",
+    ["example-owner", "example", 17, 17],
+    "DELETE",
+    "/git/api/v1/repos/example-owner/example/issues/17/labels/17",
+    null,
+    204,
+    null
+  ],
+  "issueLockIssue": [
+    "issues",
+    "lock",
+    ["example-owner", "example", 17, {"lock_reason": "fixture"}],
+    "PUT",
+    "/git/api/v1/repos/example-owner/example/issues/17/lock",
+    {"lock_reason": "fixture"},
+    204,
+    null
+  ],
+  "issueUnlockIssue": [
+    "issues",
+    "unlock",
+    ["example-owner", "example", 17],
+    "DELETE",
+    "/git/api/v1/repos/example-owner/example/issues/17/lock",
+    null,
+    204,
+    null
+  ],
+  "pinIssue": [
+    "issues",
+    "pin",
+    ["example-owner", "example", 17],
+    "POST",
+    "/git/api/v1/repos/example-owner/example/issues/17/pin",
+    null,
+    204,
+    null
+  ],
+  "unpinIssue": [
+    "issues",
+    "unpin",
+    ["example-owner", "example", 17],
+    "DELETE",
+    "/git/api/v1/repos/example-owner/example/issues/17/pin",
+    null,
+    204,
+    null
+  ],
+  "moveIssuePin": [
+    "issues",
+    "movePin",
+    ["example-owner", "example", 17, 0],
+    "PATCH",
+    "/git/api/v1/repos/example-owner/example/issues/17/pin/0",
+    null,
+    204,
+    null
+  ],
+  "issuePostIssueReaction": [
+    "issues",
+    "addReaction",
+    ["example-owner", "example", 17, {"content": "fixture"}],
+    "POST",
+    "/git/api/v1/repos/example-owner/example/issues/17/reactions",
+    {"content": "fixture"},
+    200,
+    {"content": "fixture"}
+  ],
+  "issueDeleteIssueReaction": [
+    "issues",
+    "removeReaction",
+    ["example-owner", "example", 17, {"content": "fixture"}],
+    "DELETE",
+    "/git/api/v1/repos/example-owner/example/issues/17/reactions",
+    {"content": "fixture"},
+    204,
+    null
+  ],
+  "issueStartStopWatch": [
+    "issues",
+    "startStopwatch",
+    ["example-owner", "example", 17],
+    "POST",
+    "/git/api/v1/repos/example-owner/example/issues/17/stopwatch/start",
+    null,
+    201,
+    null
+  ],
+  "issueStopStopWatch": [
+    "issues",
+    "stopStopwatch",
+    ["example-owner", "example", 17],
+    "POST",
+    "/git/api/v1/repos/example-owner/example/issues/17/stopwatch/stop",
+    null,
+    201,
+    null
+  ],
+  "issueDeleteStopWatch": [
+    "issues",
+    "deleteStopwatch",
+    ["example-owner", "example", 17],
+    "DELETE",
+    "/git/api/v1/repos/example-owner/example/issues/17/stopwatch/delete",
+    null,
+    204,
+    null
+  ],
+  "issueAddSubscription": [
+    "issues",
+    "subscribe",
+    ["example-owner", "example", 17, "fixture"],
+    "PUT",
+    "/git/api/v1/repos/example-owner/example/issues/17/subscriptions/fixture",
+    null,
+    200,
+    null
+  ],
+  "issueDeleteSubscription": [
+    "issues",
+    "unsubscribe",
+    ["example-owner", "example", 17, "fixture"],
+    "DELETE",
+    "/git/api/v1/repos/example-owner/example/issues/17/subscriptions/fixture",
+    null,
+    200,
+    null
+  ],
+  "issueAddTime": [
+    "issues",
+    "addTime",
+    ["example-owner", "example", 17, {"time": 17}],
+    "POST",
+    "/git/api/v1/repos/example-owner/example/issues/17/times",
+    {"time": 17},
+    200,
+    {"id": 17}
+  ],
+  "issueResetTime": [
+    "issues",
+    "resetTime",
+    ["example-owner", "example", 17],
+    "DELETE",
+    "/git/api/v1/repos/example-owner/example/issues/17/times",
+    null,
+    204,
+    null
+  ],
+  "issueDeleteTime": [
+    "issues",
+    "deleteTime",
+    ["example-owner", "example", 17, 17],
+    "DELETE",
+    "/git/api/v1/repos/example-owner/example/issues/17/times/17",
+    null,
+    204,
+    null
+  ]
+}

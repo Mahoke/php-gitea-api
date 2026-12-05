@@ -1,0 +1,236 @@
+{
+  "repoListCollaborators": [
+    "collaborators",
+    ["test owner", "example", {"page": 2, "limit": 10}],
+    "GET",
+    "/git/api/v1/repos/test%20owner/example/collaborators?page=2&limit=10",
+    null,
+    200,
+    [{"id": 17, "login": "fixture", "active": true}]
+  ],
+  "repoCheckCollaborator": [
+    "checkCollaborator",
+    ["test owner", "example", "fixture"],
+    "GET",
+    "/git/api/v1/repos/test%20owner/example/collaborators/fixture",
+    null,
+    204,
+    null
+  ],
+  "repoGetRepoPermissions": [
+    "collaboratorPermission",
+    ["test owner", "example", "fixture"],
+    "GET",
+    "/git/api/v1/repos/test%20owner/example/collaborators/fixture/permission",
+    null,
+    200,
+    {"permission": "none"}
+  ],
+  "repoListTeams": [
+    "teams",
+    ["test owner", "example"],
+    "GET",
+    "/git/api/v1/repos/test%20owner/example/teams",
+    null,
+    200,
+    [{"id": 17, "name": "fixture", "permission": "none"}]
+  ],
+  "repoCheckTeam": [
+    "team",
+    ["test owner", "example", "fixture"],
+    "GET",
+    "/git/api/v1/repos/test%20owner/example/teams/fixture",
+    null,
+    200,
+    {"id": 17, "name": "fixture", "permission": "none"}
+  ],
+  "repoListKeys": [
+    "deployKeys",
+    ["test owner", "example", {"page": 2, "limit": 10}],
+    "GET",
+    "/git/api/v1/repos/test%20owner/example/keys?page=2&limit=10",
+    null,
+    200,
+    [{"id": 17}]
+  ],
+  "repoGetKey": [
+    "deployKey",
+    ["test owner", "example", 17],
+    "GET",
+    "/git/api/v1/repos/test%20owner/example/keys/17",
+    null,
+    200,
+    {"id": 17}
+  ],
+  "repoListHooks": [
+    "hooks",
+    ["test owner", "example", {"page": 2, "limit": 10}],
+    "GET",
+    "/git/api/v1/repos/test%20owner/example/hooks?page=2&limit=10",
+    null,
+    200,
+    [{"id": 17, "name": "fixture", "active": true}]
+  ],
+  "repoGetHook": [
+    "hook",
+    ["test owner", "example", 17],
+    "GET",
+    "/git/api/v1/repos/test%20owner/example/hooks/17",
+    null,
+    200,
+    {"id": 17, "name": "fixture", "active": true}
+  ],
+  "repoListGitHooks": [
+    "gitHooks",
+    ["test owner", "example"],
+    "GET",
+    "/git/api/v1/repos/test%20owner/example/hooks/git",
+    null,
+    200,
+    [{"name": "fixture", "content": "Zml4dHVyZQo="}]
+  ],
+  "repoGetGitHook": [
+    "gitHook",
+    ["test owner", "example", "fixture"],
+    "GET",
+    "/git/api/v1/repos/test%20owner/example/hooks/git/fixture",
+    null,
+    200,
+    {"name": "fixture", "content": "Zml4dHVyZQo="}
+  ],
+  "repoSigningKey": [
+    "signingGpgKey",
+    ["test owner", "example"],
+    "GET",
+    "/git/api/v1/repos/test%20owner/example/signing-key.gpg",
+    null,
+    200,
+    "text fixture"
+  ],
+  "repoSigningKeySSH": [
+    "signingSshKey",
+    ["test owner", "example"],
+    "GET",
+    "/git/api/v1/repos/test%20owner/example/signing-key.pub",
+    null,
+    200,
+    "text fixture"
+  ],
+  "repoAddCollaborator": [
+    "addCollaborator",
+    ["test owner", "example", "fixture", {"permission": "read"}],
+    "PUT",
+    "/git/api/v1/repos/test%20owner/example/collaborators/fixture",
+    {"permission": "read"},
+    204,
+    null
+  ],
+  "repoDeleteCollaborator": [
+    "removeCollaborator",
+    ["test owner", "example", "fixture"],
+    "DELETE",
+    "/git/api/v1/repos/test%20owner/example/collaborators/fixture",
+    null,
+    204,
+    null
+  ],
+  "repoAddTeam": [
+    "addTeam",
+    ["test owner", "example", "fixture"],
+    "PUT",
+    "/git/api/v1/repos/test%20owner/example/teams/fixture",
+    null,
+    204,
+    null
+  ],
+  "repoDeleteTeam": [
+    "removeTeam",
+    ["test owner", "example", "fixture"],
+    "DELETE",
+    "/git/api/v1/repos/test%20owner/example/teams/fixture",
+    null,
+    204,
+    null
+  ],
+  "repoCreateKey": [
+    "createDeployKey",
+    ["test owner", "example", {"title": "fixture", "key": "fixture"}],
+    "POST",
+    "/git/api/v1/repos/test%20owner/example/keys",
+    {"title": "fixture", "key": "fixture"},
+    201,
+    {"id": 17}
+  ],
+  "repoDeleteKey": [
+    "deleteDeployKey",
+    ["test owner", "example", 17],
+    "DELETE",
+    "/git/api/v1/repos/test%20owner/example/keys/17",
+    null,
+    204,
+    null
+  ],
+  "repoCreateDeployToken": [
+    "createDeployToken",
+    ["test owner", "example", {"title": "fixture"}],
+    "POST",
+    "/git/api/v1/repos/test%20owner/example/keys/tokens",
+    {"title": "fixture"},
+    201,
+    {"id": 17}
+  ],
+  "repoCreateHook": [
+    "createHook",
+    ["test owner", "example", {"type": "dingtalk", "config": {}, "name": "fixture", "active": true}],
+    "POST",
+    "/git/api/v1/repos/test%20owner/example/hooks",
+    {"type": "dingtalk", "config": {}, "name": "fixture", "active": true},
+    201,
+    {"id": 17, "name": "fixture", "active": true}
+  ],
+  "repoEditHook": [
+    "updateHook",
+    ["test owner", "example", 17, {"name": "fixture", "active": true}],
+    "PATCH",
+    "/git/api/v1/repos/test%20owner/example/hooks/17",
+    {"name": "fixture", "active": true},
+    200,
+    {"id": 17, "name": "fixture", "active": true}
+  ],
+  "repoDeleteHook": [
+    "deleteHook",
+    ["test owner", "example", 17],
+    "DELETE",
+    "/git/api/v1/repos/test%20owner/example/hooks/17",
+    null,
+    204,
+    null
+  ],
+  "repoTestHook": [
+    "testHook",
+    ["test owner", "example", 17, {"ref": "release/production"}],
+    "POST",
+    "/git/api/v1/repos/test%20owner/example/hooks/17/tests?ref=release%2Fproduction",
+    null,
+    204,
+    null
+  ],
+  "repoEditGitHook": [
+    "updateGitHook",
+    ["test owner", "example", "fixture", {"content": "Zml4dHVyZQo="}],
+    "PATCH",
+    "/git/api/v1/repos/test%20owner/example/hooks/git/fixture",
+    {"content": "Zml4dHVyZQo="},
+    200,
+    {"name": "fixture", "content": "Zml4dHVyZQo="}
+  ],
+  "repoDeleteGitHook": [
+    "deleteGitHook",
+    ["test owner", "example", "fixture"],
+    "DELETE",
+    "/git/api/v1/repos/test%20owner/example/hooks/git/fixture",
+    null,
+    204,
+    null
+  ]
+}

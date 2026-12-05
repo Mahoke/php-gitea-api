@@ -1,0 +1,72 @@
+{
+  "notifyGetList": [
+    "notifications",
+    "all",
+    [{"page": 2, "limit": 10, "status-types": ["unread", "pinned"], "subject-type": ["issue", "pull"], "all": true}],
+    "GET",
+    "/git/api/v1/notifications?page=2&limit=10&status-types=unread&status-types=pinned&subject-type=issue&subject-type=pull&all=true",
+    null,
+    200,
+    [{"id": 17}]
+  ],
+  "notifyGetRepoList": [
+    "notifications",
+    "forRepository",
+    ["example-owner", "example", {"page": 2, "limit": 10, "status-types": ["unread", "pinned"], "subject-type": ["issue", "pull"], "all": true}],
+    "GET",
+    "/git/api/v1/repos/example-owner/example/notifications?page=2&limit=10&status-types=unread&status-types=pinned&subject-type=issue&subject-type=pull&all=true",
+    null,
+    200,
+    [{"id": 17}]
+  ],
+  "notifyNewAvailable": [
+    "notifications",
+    "unreadCount",
+    [],
+    "GET",
+    "/git/api/v1/notifications/new",
+    null,
+    200,
+    {"new": 17}
+  ],
+  "notifyGetThread": [
+    "notifications",
+    "thread",
+    ["fixture"],
+    "GET",
+    "/git/api/v1/notifications/threads/fixture",
+    null,
+    200,
+    {"id": 17}
+  ],
+  "notifyReadList": [
+    "notifications",
+    "mark",
+    [{"status-types": ["unread", "pinned"], "all": true, "to-status": "read"}],
+    "PUT",
+    "/git/api/v1/notifications?status-types=unread&status-types=pinned&all=true&to-status=read",
+    null,
+    205,
+    [{"id": 17}]
+  ],
+  "notifyReadRepoList": [
+    "notifications",
+    "markForRepository",
+    ["example-owner", "example", {"status-types": ["unread", "pinned"], "all": true, "to-status": "read"}],
+    "PUT",
+    "/git/api/v1/repos/example-owner/example/notifications?status-types=unread&status-types=pinned&all=true&to-status=read",
+    null,
+    205,
+    [{"id": 17}]
+  ],
+  "notifyReadThread": [
+    "notifications",
+    "markThread",
+    ["fixture", {"to-status": "read"}],
+    "PATCH",
+    "/git/api/v1/notifications/threads/fixture?to-status=read",
+    null,
+    205,
+    {"id": 17}
+  ]
+}
