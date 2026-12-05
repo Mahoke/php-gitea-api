@@ -69,7 +69,7 @@ class Client
         $builder->addPlugin(new ExceptionThrower());
         $builder->addPlugin(new HistoryPlugin($this->responseHistory));
         $builder->addPlugin(new HeaderDefaultsPlugin([
-            'User-Agent' => 'mahoke-php-gitea-api/0.1',
+            'User-Agent' => 'mahoke-php-gitea-api/1.0.0',
             'Accept' => 'application/json',
         ]));
         $builder->addPlugin(new ReadRedirect($builder->getUriFactory(), $builder->getStreamFactory()));

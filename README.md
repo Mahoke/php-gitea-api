@@ -5,7 +5,7 @@ Actions, organizations, packages, and more through a consistent API.
 
 The client returns Gitea's response data as PHP arrays, supports pagination, and
 works with any PSR-18 HTTP client. It has no framework dependency. For Laravel
-applications, see [Laravel Gitea](https://github.com/Mahoke/laravel-gitea).
+applications, see [Gitea for Laravel](https://github.com/Mahoke/gitea-bridge).
 
 ## Requirements
 
