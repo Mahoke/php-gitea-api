@@ -8,6 +8,7 @@ jobs:
     strategy:
       matrix:
         php: ['8.3', '8.4', '8.5', '8.6']
+        guzzle: ['^7.9.2', '^8.0']
     steps:
       - uses: actions/checkout@v6
       - uses: shivammathur/setup-php@v2
@@ -16,7 +17,7 @@ jobs:
           coverage: none
           tools: composer:v2
       - run: composer validate --strict
-      - run: composer update --no-interaction --prefer-dist
+      - run: composer update --with="guzzlehttp/guzzle:${{ matrix.guzzle }}" --no-interaction --prefer-dist
       - name: Run PHPUnit
         run: composer test
       - name: Check formatting with PHP CS Fixer
