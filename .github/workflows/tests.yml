@@ -17,7 +17,14 @@ jobs:
           coverage: none
           tools: composer:v2
       - run: composer validate --strict
-      - run: composer update --with="guzzlehttp/guzzle:${{ matrix.guzzle }}" --no-interaction --prefer-dist
+      - name: Install dependencies
+        env:
+          PHPUNIT_VERSION: ${{ matrix.php == '8.3' && '^12.5' || '^13.0' }}
+        run: >-
+          composer update
+          --with="guzzlehttp/guzzle:${{ matrix.guzzle }}"
+          --with="phpunit/phpunit:$PHPUNIT_VERSION"
+          --no-interaction --prefer-dist
       - name: Run PHPUnit
         run: composer test
       - name: Check formatting with PHP CS Fixer

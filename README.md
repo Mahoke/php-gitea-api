@@ -177,10 +177,14 @@ composer validate --strict
 composer check
 ```
 
-The checks run PHPUnit, PHP CS Fixer, and PHPStan. Use PHP 8.3–8.5 for the full
-check and `composer fix` to apply formatting. Tests use a mock HTTP transport, so
-no Gitea instance or token is needed. See [CHANGELOG.md](CHANGELOG.md) for release
-history.
+CI runs PHPUnit 12.5 on PHP 8.3 and PHPUnit 13 on PHP 8.4–8.6, each with
+Guzzle 7 and 8. Tests use a mock HTTP transport, so no Gitea instance or token
+is needed.
+
+Use PHP 8.3–8.5 for the full `composer check` and `composer fix` because
+PHP CS Fixer currently supports syntax through PHP 8.5. On PHP 8.6, run
+`composer test` and `composer analyse` separately. See [CHANGELOG.md](CHANGELOG.md)
+for release history.
 
 ## Credits and license
 
